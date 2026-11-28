@@ -121,7 +121,9 @@ header.small .nav{max-width:920px;padding:6px 6px 6px 18px;box-shadow:inset 0 1.
 .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
 .htitle{display:flex;margin:26px 0 6px}
 .htitle b{font:600 12px/1 "DM Sans",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:linear-gradient(180deg,#e46b93,#c8436d);padding:7px 12px;border-radius:99px;box-shadow:0 6px 14px -8px rgba(200,67,109,.8)}
-.socials{display:flex;gap:6px;margin-top:20px;margin-left:-8px}
+.socrow{display:flex;align-items:center;flex-wrap:wrap;gap:4px 14px;margin-top:20px}
+.socials{display:flex;gap:6px;margin-left:-8px}
+.ftotal{margin:0;font-size:15px;color:var(--mute)}.ftotal b{font:600 20px/1 "Fraunces",Georgia,serif;color:var(--ink);margin-right:4px}
 .soc{position:relative;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;color:var(--ink);transition:color .3s,background .3s}
 .soc svg{width:21px;height:21px}
 .soc:hover,.soc:focus-visible{color:var(--rose);background:rgba(255,255,255,.55)}
@@ -457,7 +459,7 @@ dialog::backdrop{background:rgba(30,10,20,.6)}
       <h1 class="name rv">Lili <span>Magaña</span></h1>
       <p class="htitle rv"><b>UGC &amp; Paid Ad Creator</b></p>
       <p class="lede rv" data-t="lede">Beauty and live-event creator. I turn launches, race weekends, hotels and dinners into short videos people actually watch to the end.</p>
-      <div class="socials rv" id="socials" aria-label="Social accounts"></div>
+      <div class="socrow rv"><div class="socials" id="socials" aria-label="Social accounts"></div><p class="ftotal" id="ftotal" hidden></p></div>
       <div class="cta rv">
         <a class="btn" href="#contact" data-t="ctaWork">Work with me</a>
         <a class="btn ghost" href="#work" data-t="ctaReels">Watch my reels</a>
@@ -709,6 +711,8 @@ dialog::backdrop{background:rgba(30,10,20,.6)}
     <p>Your inquiry is used only to reply to you about a possible collaboration. We never sell, rent or share it for marketing, and we don't add you to a mailing list.</p>
     <h3>How your inquiry is delivered</h3>
     <p>When you press "Send inquiry", the form is delivered to Lili's email inbox through <a href="https://web3forms.com/privacy" target="_blank" rel="noopener">Web3Forms</a>, a form-to-email service. After that, it is kept in Lili's email account for as long as needed to follow up on the inquiry.</p>
+    <h3>Connected accounts</h3>
+    <p>The statistics and videos on this site come from Lili's own Instagram, YouTube and TikTok accounts, read with her permission through each platform's official tools and refreshed once a day. They are used only to display her own content and results on this site. No information about visitors is collected from these platforms. YouTube data is provided through YouTube API Services, under the <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">YouTube Terms of Service</a> and the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>. Lili can disconnect any account at any time from that platform's settings.</p>
     <h3>Cookies and tracking</h3>
     <p>This site does not use cookies, analytics or advertising trackers. It remembers your language choice in your own browser so the page opens in the same language next time; that setting never leaves your device.</p>
     <h3>Other services the site uses</h3>
@@ -738,11 +742,11 @@ dialog::backdrop{background:rgba(30,10,20,.6)}
     <h3>Brand names and trademarks</h3>
     <p>Brand names and logos shown on this site belong to their respective owners. They are used only to describe past collaborations and do not imply ongoing endorsement or partnership.</p>
     <h3>Statistics</h3>
-    <p>Audience and performance figures come from Instagram and are updated automatically each day. They are provided for general information, may differ slightly from what the Instagram app shows at a given moment, and are not a guarantee of future results.</p>
+    <p>Audience and performance figures come from Instagram, YouTube and TikTok and are updated automatically each day. They are provided for general information, may differ slightly from what the Instagram app shows at a given moment, and are not a guarantee of future results.</p>
     <h3>Testimonials</h3>
     <p>Brand testimonials are excerpts from messages brands sent after working with Lili. Individual results vary by campaign.</p>
     <h3>Links to other sites</h3>
-    <p>This site links to Instagram and other websites that we don't control. We're not responsible for their content or practices.</p>
+    <p>This site links to Instagram, YouTube, TikTok and other websites that we don't control. We're not responsible for their content or practices.</p>
     <h3>No warranty</h3>
     <p>The site is provided "as is". We do our best to keep it accurate and available, but we can't promise it will always be error-free or online.</p>
     <h3>Changes</h3>
@@ -1020,8 +1024,8 @@ $("l-en").addEventListener("click",()=>setLang("en"));
 /* her social accounts: paste a link in to switch one on (empty = shown with a "coming soon" note) */
 const SOCIAL=[
   {name:"Instagram",url:"https://www.instagram.com/lilimagana16/",icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="3" width="18" height="18" rx="5.2"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.4" cy="6.6" r="1.05" fill="currentColor" stroke="none"/></svg>'},
-  {name:"YouTube",url:"",icon:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 7.2a2.6 2.6 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.6 2.6 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.6 2.6 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.6 2.6 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3z"/></svg>'},
-  {name:"TikTok",url:"",icon:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.7 5.6A4.4 4.4 0 0 1 15.6 2.5h-3.2v12.6a2.7 2.7 0 1 1-2.7-2.7c.3 0 .6 0 .8.1V9.3a6 6 0 1 0 5.1 5.8V8.8a7.4 7.4 0 0 0 4.4 1.4V7a4.4 4.4 0 0 1-3.3-1.4z"/></svg>'}
+  {name:"YouTube",url:"https://www.youtube.com/@Lilimagana19",icon:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 7.2a2.6 2.6 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.6 2.6 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.6 2.6 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.6 2.6 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3z"/></svg>'},
+  {name:"TikTok",url:"https://www.tiktok.com/@lilimagana16",icon:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.7 5.6A4.4 4.4 0 0 1 15.6 2.5h-3.2v12.6a2.7 2.7 0 1 1-2.7-2.7c.3 0 .6 0 .8.1V9.3a6 6 0 1 0 5.1 5.8V8.8a7.4 7.4 0 0 0 4.4 1.4V7a4.4 4.4 0 0 1-3.3-1.4z"/></svg>'}
 ];
 $("socials").innerHTML=SOCIAL.map((x,i)=>x.url
   ?`<a class="soc" href="${esc(x.url)}" target="_blank" rel="noopener" aria-label="${x.name}">${x.icon}</a>`
@@ -1081,7 +1085,7 @@ function renderKit(){
   const t=T[lang],A=(LIVE&&LIVE.audience)||{},hl=(LIVE&&LIVE.headline)||{},l30=(LIVE&&LIVE.last_30_days)||{},prof=(LIVE&&LIVE.profile)||{};
   const pct=n=>{try{return new Intl.NumberFormat(lang,{maximumFractionDigits:2}).format(+n)+"%"}catch(e){return n+"%"}};
   $("mkImg").src=photoPath("p01.jpg");
-  const st=[[prof.followers!=null?fmt(prof.followers):STATS[0],"Followers"],[hl.avg_reel_views!=null?fmt(hl.avg_reel_views):STATS[1],"Avg. views per reel"],
+  const st=[[prof.followers!=null?fmt(prof.followers):STATS[0],"Instagram followers"],[hl.avg_reel_views!=null?fmt(hl.avg_reel_views):STATS[1],"Avg. views per reel"],
     [hl.engagement_rate_pct!=null?pct(hl.engagement_rate_pct):STATS[2],"Engagement rate"],[l30.views!=null?fmt(l30.views):STATS[4],"Views, last 30 days"],
     [l30.reach!=null?fmt(l30.reach):STATS[5],"Reach, last 30 days"],[hl.posts_per_month!=null?fmt(hl.posts_per_month):STATS[3],"Posts per month"]];
   $("mkStats").innerHTML=st.map(x=>`<div><b>${esc(x[0])}</b><span>${esc(x[1])}</span></div>`).join("");
@@ -1113,6 +1117,16 @@ $("mkPrint").addEventListener("click",()=>{
 
 /* category links elsewhere on the site (e.g. About → "Hospitality") open the reel grid on that tab */
 document.addEventListener("click",e=>{const a=e.target.closest("a[data-cat]");if(!a)return;filt=a.dataset.cat;render();});
+/* total following across her platforms (Instagram now; YouTube/TikTok join automatically once connected) */
+function renderTotal(){
+  const P=LIVE&&LIVE.platforms,el=$("ftotal");if(!P){el.hidden=true;return;}
+  const names={instagram:"Instagram",tiktok:"TikTok",youtube:"YouTube"},on=Object.keys(names).filter(k=>P[k]&&+P[k].followers>0);
+  if(!on.length){el.hidden=true;return;}
+  const total=LIVE.total_followers||on.reduce((a,k)=>a+(+P[k].followers||0),0);
+  const lf=(()=>{try{return new Intl.ListFormat(lang,{type:"conjunction"})}catch(e){return{format:a=>a.join(", ")}}})();
+  el.innerHTML=`<b>${fmt(total)}</b>${on.length>1?"total followers":"followers on Instagram"}`;
+  el.title=on.map(k=>names[k]+": "+Number(P[k].followers).toLocaleString(lang)).join(" · ");el.hidden=false;
+}
 /* ----- page switching: #photos and #testimonials are their own pages; every other link goes to the home page ----- */
 const PAGES=["photos","testimonials","about","media-kit","privacy","terms"];
 function route(){
@@ -1281,7 +1295,7 @@ hero();render();
 const getJSON=u=>fetch(u,{cache:"no-store"}).then(r=>r.ok?r.json():null).catch(()=>null);
 Promise.all([getJSON("stats.json"),getJSON("categories.json")]).then(([st,cm])=>{
   if(cm&&typeof cm==="object")CATMAP=cm;
-  if(st&&st.profile){LIVE=st;render();hero();{const v=document.body.dataset.view;if(v==="photos"){renderPhotos();watch();}if(v==="media-kit")renderKit();if(v==="about")renderAbout();}}
+  if(st&&st.profile){LIVE=st;render();hero();renderTotal();{const v=document.body.dataset.view;if(v==="photos"){renderPhotos();watch();}if(v==="media-kit")renderKit();if(v==="about")renderAbout();}}
 });
 }
 </script>

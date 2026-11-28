@@ -113,10 +113,14 @@ CAMPAIGNS = load_campaigns()
 PINNED = load_pinned()
 HIDDEN = load_hidden()
 def post_key(value):
-    """A post ID stays as is; an Instagram link (…/p/ABC123/?igsh=…) becomes its code, ABC123."""
+    """A post ID stays as is; a link becomes its code: Instagram …/reel/ABC123/ -> ABC123,
+    YouTube watch?v=ID / shorts/ID / youtu.be/ID -> ID, TikTok …/video/123 -> 123."""
     v = str(value).strip()
-    parts = [x for x in v.split("?")[0].split("/") if x]
-    return parts[-1] if "instagram.com" in v and parts else v
+    m = re.search(r"[?&]v=([\w-]{6,})", v) if ("youtube.com" in v or "youtu.be" in v) else None
+    if m:
+        return m.group(1)
+    parts = [x for x in v.split("?")[0].split("#")[0].split("/") if x]
+    return parts[-1] if parts and any(d in v for d in ("instagram.com", "youtube.com", "youtu.be", "tiktok.com")) else v
 
 
 def load_shown():
@@ -489,12 +493,163 @@ if CORRECTIONS:
 
 posts = public_posts[:DISPLAY_POSTS]  # what the website shows: newest posts that are actually on her profile
 
+# ---------- 4f. YouTube and TikTok: account numbers + every video (they join the same categories as her reels) ----------
+# YouTube switches on with the YT_API_KEY + YT_HANDLE secrets; TikTok with TIKTOK_CLIENT_KEY / _SECRET / _REFRESH_TOKEN.
+# If a platform can't be reached, it's skipped for the day and the rest of the run carries on.
+other_accounts, other_posts = {}, []
+# Brendan, 2026-11-28: for now the site shows only the combined follower total from YouTube/TikTok; reels and brand
+# results stay Instagram-only. Everything is still pulled and saved to history/ daily for future trend charts.
+# Set this to True to let YouTube/TikTok videos join the reel categories and brand results.
+SHOW_OTHER_PLATFORM_VIDEOS = False
+
+
+def yt_seconds(d):
+    """YouTube durations look like PT1M5S -> 65 seconds."""
+    m = re.fullmatch(r"P(?:(\d+)D)?T?(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", d or "")
+    return sum(int(x or 0) * k for x, k in zip(m.groups(), (86400, 3600, 60, 1))) if m else 0
+
+
+def pull_youtube():
+    key, handle = os.environ.get("YT_API_KEY", "").strip(), os.environ.get("YT_HANDLE", "").strip().lstrip("@")
+    if not (key and handle):
+        return
+    YT = "https://www.googleapis.com/youtube/v3"
+    r = requests.get(f"{YT}/channels", params={"part": "snippet,statistics,contentDetails", "forHandle": handle, "key": key}, timeout=30).json()
+    if not r.get("items"):
+        print(f"  ! YouTube: {(r.get('error') or {}).get('message', 'no channel found for @' + handle)}; skipped today")
+        return
+    ch = r["items"][0]
+    st = ch["statistics"]
+    ids, page = [], None
+    while True:
+        pl = requests.get(f"{YT}/playlistItems", params={"part": "contentDetails", "maxResults": 50, "key": key,
+                                                       "playlistId": ch["contentDetails"]["relatedPlaylists"]["uploads"],
+                                                       **({"pageToken": page} if page else {})}, timeout=30).json()
+        ids += [i["contentDetails"]["videoId"] for i in pl.get("items", [])]
+        page = pl.get("nextPageToken")
+        if not page:
+            break
+    vids = []
+    for i in range(0, len(ids), 50):
+        vids += requests.get(f"{YT}/videos", params={"part": "snippet,statistics,contentDetails,status", "id": ",".join(ids[i:i + 50]),
+                                                     "key": key}, timeout=30).json().get("items", [])
+    for v in vids:
+        if (v.get("status") or {}).get("privacyStatus", "public") != "public":
+            continue
+        s, sn, secs = v.get("statistics", {}), v["snippet"], yt_seconds(v["contentDetails"].get("duration"))
+        short = secs <= 180
+        likes, comments = int(s.get("likeCount", 0)), int(s.get("commentCount", 0))
+        other_posts.append({
+            "id": f"yt_{v['id']}", "shortcode": v["id"], "platform": "youtube", "type": "SHORT" if short else "VIDEO", "media_type": "VIDEO",
+            "title": (sn.get("title") or "").split("\n")[0][:90], "caption": ((sn.get("title") or "") + "\n" + (sn.get("description") or "")).strip(),
+            "permalink": f"https://www.youtube.com/{'shorts/' + v['id'] if short else 'watch?v=' + v['id']}",
+            "embed": f"https://www.youtube-nocookie.com/embed/{v['id']}?autoplay=1&playsinline=1&rel=0",
+            "posted": sn.get("publishedAt"), "thumb": None, "_turl": f"https://i.ytimg.com/vi/{v['id']}/hqdefault.jpg", "video": None,
+            "views": int(s.get("viewCount", 0)), "likes": likes, "comments": comments, "shares": 0, "interactions": likes + comments,
+            "duration_s": secs})
+    mine = [p for p in other_posts if p["platform"] == "youtube"]
+    other_accounts["youtube"] = {
+        "followers": 0 if st.get("hiddenSubscriberCount") else int(st.get("subscriberCount", 0)),  # YouTube rounds this to 3 digits
+        "views": int(st.get("viewCount", 0)), "videos": int(st.get("videoCount", 0)), "url": f"https://www.youtube.com/@{handle}",
+        "avg_views": round(sum(p["views"] for p in mine[:24]) / len(mine[:24])) if mine else 0}
+    print(f"  YouTube @{handle}: {other_accounts['youtube']['followers']:,} subscribers, {len(mine)} public videos")
+
+
+def pull_tiktok():
+    ck, cs, rt = (os.environ.get(n, "").strip() for n in ("TIKTOK_CLIENT_KEY", "TIKTOK_CLIENT_SECRET", "TIKTOK_REFRESH_TOKEN"))
+    if not (ck and cs and rt):
+        return
+    TT = "https://open.tiktokapis.com/v2"
+    tok = requests.post(f"{TT}/oauth/token/", headers={"Content-Type": "application/x-www-form-urlencoded"}, timeout=30,
+                        data={"client_key": ck, "client_secret": cs, "grant_type": "refresh_token", "refresh_token": rt}).json()
+    if not tok.get("access_token"):
+        print(f"  ! TikTok sign-in failed ({tok.get('error_description') or tok.get('error')}); skipped today. "
+              "If this keeps happening, Lili re-connects at lilimagana.com/tiktok-connect.html")
+        return
+    days_left = int(tok.get("refresh_expires_in", 0)) // 86400
+    if days_left < 30:
+        print(f"  ! TikTok connection expires in {days_left} days: Lili should re-connect at lilimagana.com/tiktok-connect.html")
+    H = {"Authorization": f"Bearer {tok['access_token']}"}
+    u = requests.get(f"{TT}/user/info/", headers=H, timeout=30,
+                     params={"fields": "open_id,display_name,username,follower_count,following_count,likes_count,video_count"}).json()
+    usr = (u.get("data") or {}).get("user") or {}
+    if not usr:
+        print(f"  ! TikTok profile: {(u.get('error') or {}).get('message')}; skipped today")
+        return
+    handle = usr.get("username") or "lilimagana16"
+    vids, cursor = [], None
+    for _ in range(50):  # 20 per page; up to 1,000 videos
+        vr = requests.post(f"{TT}/video/list/", headers={**H, "Content-Type": "application/json"}, timeout=30,
+                           json={"max_count": 20, **({"cursor": cursor} if cursor else {})},
+                           params={"fields": "id,title,video_description,duration,cover_image_url,embed_link,view_count,like_count,comment_count,share_count,create_time"}).json()
+        d = vr.get("data") or {}
+        vids += d.get("videos", [])
+        cursor = d.get("cursor")
+        if not d.get("has_more"):
+            break
+    for v in vids:
+        likes, comments, shares = v.get("like_count", 0), v.get("comment_count", 0), v.get("share_count", 0)
+        text = (v.get("title") or v.get("video_description") or "").strip()
+        other_posts.append({
+            "id": f"tt_{v['id']}", "shortcode": str(v["id"]), "platform": "tiktok", "type": "TIKTOK", "media_type": "VIDEO",
+            "title": text.split("\n")[0][:90], "caption": (v.get("video_description") or text),
+            "permalink": f"https://www.tiktok.com/@{handle}/video/{v['id']}",  # clean link (no tracking tags)
+            "embed": f"https://www.tiktok.com/player/v1/{v['id']}?autoplay=1&music_info=0&description=0&rel=0",
+            "posted": datetime.fromtimestamp(v["create_time"], timezone.utc).isoformat() if v.get("create_time") else None,
+            "thumb": None, "_turl": v.get("cover_image_url"), "video": None,
+            "views": v.get("view_count", 0), "likes": likes, "comments": comments, "shares": shares,
+            "interactions": likes + comments + shares, "duration_s": v.get("duration", 0)})
+    mine = [p for p in other_posts if p["platform"] == "tiktok"]
+    other_accounts["tiktok"] = {
+        "followers": usr.get("follower_count", 0), "likes": usr.get("likes_count", 0), "videos": usr.get("video_count", 0),
+        "views": sum(p["views"] for p in mine), "url": f"https://www.tiktok.com/@{handle}",
+        "avg_views": round(sum(p["views"] for p in mine[:24]) / len(mine[:24])) if mine else 0}
+    print(f"  TikTok @{handle}: {other_accounts['tiktok']['followers']:,} followers, {len(mine)} videos")
+
+
+print("Pulling YouTube and TikTok...")
+for fn in (pull_youtube, pull_tiktok):
+    try:
+        fn()
+    except Exception as e:
+        print(f"  ! {fn.__name__.split('_')[1].title()} could not be reached ({e}); skipped today")
+
+# their videos join the same categories: Lili's picks (YouTube/TikTok links work in reels.json) or caption guesses
+for p in (other_posts if SHOW_OTHER_PLATFORM_VIDEOS else []):
+    k = p["shortcode"]
+    if k in picked or p["id"] in picked:
+        c = picked.get(k, picked.get(p["id"]))
+        if c != "none":
+            reel_cat[p["id"]], reel_cat_source[p["id"]] = c, "Lili"
+    elif use_guesses:
+        c = guess_cat(p["caption"])
+        if c and c not in only_picks:
+            reel_cat[p["id"]], reel_cat_source[p["id"]] = c, "guess"
+
 # ---------- 4b. brand campaigns: every matching post on her profile, added up per brand ----------
 by_id = {p["id"]: p for p in all_posts}
 SUM = ("views", "reach", "likes", "comments", "saves", "shares", "interactions")
 campaigns = []
+def other_hits(c):
+    """TikTok / YouTube videos for a brand: listed by link in "posts", or captions naming it (hashtags ignored unless listed with #)."""
+    named = {post_key(x) for x in c.get("posts", [])}
+    skip = {post_key(x) for x in c.get("exclude", [])}
+    terms = [t.lower() for t in c.get("match", []) if t]
+    out = []
+    for p in other_posts:
+        if p["shortcode"] in skip:
+            continue
+        full = (p["caption"] or "").lower()
+        text = re.sub(r"#[^\s#]+", " ", full)
+        hit = lambda t: (t in full) if t.startswith("#") else (
+            re.search(r"(?<![a-z0-9_.])@?" + re.escape(t[1:]) + r"(?![a-z0-9_])", text) is not None if t.startswith("@") else t in text)
+        if p["shortcode"] in named or (not named and any(hit(t) for t in terms)):
+            out.append(p)
+    return out
+
+
 for c, ids in zip(CAMPAIGNS, campaign_ids):
-    ps = [by_id[i] for i in ids if i in by_id]
+    ps = [by_id[i] for i in ids if i in by_id] + (other_hits(c) if SHOW_OTHER_PLATFORM_VIDEOS else [])
     if not ps:
         print(f"  ! {c['brand']}: no posts on her profile matched {c.get('match') or c.get('posts')}; left off the site")
         continue
@@ -504,6 +659,7 @@ for c, ids in zip(CAMPAIGNS, campaign_ids):
         "brand": c["brand"], "category": c.get("category", ""), "en": c.get("en", ""), "es": c.get("es", ""),
         "post_count": len(ps),
         "first_posted": dates[0] if dates else None, "last_posted": dates[-1] if dates else None,
+        "platforms": sorted({p.get("platform", "instagram") for p in ps}),
         "id": top["id"], "permalink": top["permalink"], "thumb": top["thumb"], "video": top["video"],  # the best-performing post represents the card
         **{k: sum(p[k] or 0 for p in ps) for k in SUM},
         "post_links": [p["permalink"] for p in sorted(ps, key=lambda p: p["views"], reverse=True)],
@@ -515,7 +671,16 @@ used_covers = set()
 for c in campaigns:
     pick = next((p for p in c["_posts"] if p["id"] not in used_covers), c["_posts"][0])
     used_covers.add(pick["id"])
-    c.update({"id": pick["id"], "permalink": pick["permalink"], "thumb": pick["thumb"], "video": pick["video"]})
+    if not pick["thumb"] and pick.get("_turl"):  # TikTok / YouTube cover
+        try:
+            img = requests.get(pick["_turl"], timeout=30)
+            if img.ok:
+                pick["thumb"] = f"thumbs/{pick['id']}.jpg"
+                Path(pick["thumb"]).write_bytes(img.content)
+        except Exception:
+            pass
+    c.update({"id": pick["id"], "permalink": pick["permalink"], "thumb": pick["thumb"], "video": pick["video"],
+              "platform": pick.get("platform", "instagram"), "embed": pick.get("embed")})
 # total across all brand campaigns, counting a post tagged with two brands only once
 campaigns_total_views = sum(p["views"] or 0 for p in {p["id"]: p for c in campaigns for p in c["_posts"]}.values())
 print(f"  {len(campaigns)} of {len(CAMPAIGNS)} campaigns found")
@@ -562,11 +727,15 @@ SHELF_MAX = 12
 followers_now = profile.get("followers_count", 0) or 0
 shelves, shelf_posts = {}, []
 for c in CATS:
-    ps = sorted((p for p in all_posts if reel_cat.get(p["id"]) == c), key=lambda p: p["views"], reverse=True)
+    ps = sorted((p for p in all_posts + other_posts if reel_cat.get(p["id"]) == c), key=lambda p: p["views"], reverse=True)
     if not ps:
         continue
-    top = ps[:SHELF_MAX]
+    top = list({p["id"]: p for p in ps[:SHELF_MAX] + [q for pl in ("instagram", "tiktok", "youtube")
+                                                           for q in [x for x in ps if x.get("platform", "instagram") == pl][:SHELF_MAX]]}.values())
+    top.sort(key=lambda p: p["views"], reverse=True)
     for p in top:
+        if not p["thumb"] and Path(f"thumbs/{p['id']}.jpg").exists():
+            p["thumb"] = f"thumbs/{p['id']}.jpg"  # cover saved on an earlier day
         if not p["thumb"] and p.get("_turl"):
             try:
                 img = requests.get(p["_turl"], timeout=30)
@@ -576,12 +745,16 @@ for c in CATS:
             except Exception:
                 pass
     shelf_posts += top
-    inter = sum(p["interactions"] for p in ps) / len(ps)
+    # engagement: each video's interactions against the followers of the platform it was posted on
+    fol = {"instagram": followers_now, **{k: v.get("followers", 0) for k, v in other_accounts.items()}}
+    rates = [p["interactions"] / fol[p.get("platform", "instagram")] * 100 for p in ps if fol.get(p.get("platform", "instagram"))]
     shelves[c] = {
         "count": len(ps), "views": sum(p["views"] for p in ps), "avg_views": round(sum(p["views"] for p in ps) / len(ps)),
-        "engagement_pct": round(inter / followers_now * 100, 2) if followers_now else 0,
+        "engagement_pct": round(sum(rates) / len(rates), 2) if rates else 0,
+        "platforms": {pl: sum(1 for p in ps if p.get("platform", "instagram") == pl) for pl in ("instagram", "tiktok", "youtube")},
         "items": [{k: p[k] for k in ("id", "permalink", "thumb", "video", "title", "views", "likes", "comments", "posted", "type", "media_type")}
-                  | {"caption": p["caption"][:600], "picked": reel_cat_source.get(p["id"]) == "Lili", "format": format_of(p)} for p in top],
+                  | {"caption": p["caption"][:600], "picked": reel_cat_source.get(p["id"]) == "Lili", "format": format_of(p),
+                     "platform": p.get("platform", "instagram"), "embed": p.get("embed")} for p in top],
     }
 
 # remove cover images for posts that dropped off the website
@@ -597,12 +770,17 @@ print(f"  {len(tagged)} tagged posts" if tagged else "  none returned (this need
 
 # ---------- 5. figures for the website ----------
 followers = profile.get("followers_count", 0) or 0
+
+# ---------- 5a. all platforms: follower totals for the top of the site ----------
+platforms = {"instagram": {"followers": followers, "url": f"https://www.instagram.com/{profile.get('username')}/"}, **other_accounts}
+total_followers = sum(v.get("followers", 0) for v in platforms.values())
 reels = [p for p in posts if p["type"] == "REELS"]
 avg_reel_views = round(sum(p["views"] for p in reels) / len(reels)) if reels else 0
 avg_interactions = (sum(p["interactions"] for p in posts) / len(posts)) if posts else 0
 timed = [p for p in reels if p["avg_watch_s"]]
 avg_watch_s = round(sum(p["avg_watch_s"] for p in timed) / len(timed), 1) if timed else 0
 engagement_rate = round(avg_interactions / followers * 100, 2) if followers else 0
+platforms["instagram"]["avg_views"] = avg_reel_views
 
 # posts per month, averaged over the last 90 days
 recent_count = sum(1 for p in public_posts if p["posted"] and
@@ -611,6 +789,8 @@ posts_per_month = round(recent_count / (RECENT_DAYS / 30), 1)
 
 stats_out = {
     "updated": now.isoformat(timespec="seconds"),
+    "platforms": platforms,
+    "total_followers": total_followers,
     "profile": {
         "username": profile.get("username"),
         "name": profile.get("name"),
@@ -715,6 +895,15 @@ upsert_csv(HISTORY_DIR / "daily_posts.csv", [{
 } for p in all_posts if p["refreshed"]], ["date", "post_id"])
 
 # 4) one row per country per day
+# 3b) one row per platform per day (followers, likes, views) and one row per YouTube/TikTok video per day
+upsert_csv(HISTORY_DIR / "daily_platforms.csv", [
+    {"date": today, "platform": k, **{f: v.get(f, "") for f in ("followers", "likes", "views", "videos", "avg_views")}}
+    for k, v in platforms.items()], ["date", "platform"])
+upsert_csv(HISTORY_DIR / "daily_videos.csv", [
+    {"date": today, "platform": p["platform"], "video_id": p["shortcode"], "posted": p["posted"], "type": p["type"],
+     "views": p["views"], "likes": p["likes"], "comments": p["comments"], "shares": p["shares"], "duration_s": p["duration_s"],
+     "permalink": p["permalink"], "title": p["title"]} for p in other_posts], ["date", "platform", "video_id"])
+
 upsert_csv(HISTORY_DIR / "daily_countries.csv",
     [{"date": today, "audience": "engaged", **r} for r in engaged_by_country]
     + [{"date": today, "audience": "followers", **r} for r in followers_by_country],
@@ -776,7 +965,7 @@ for c in CATS:
         sh = shelves[c]
         print(f"    {c}: {sh['count']} reels, {sh['views']:,} views, avg {sh['avg_views']:,}, engagement {sh['engagement_pct']}%")
         for it in sh["items"]:
-            print(f"      {'*' if it['picked'] else ' '} {it['permalink']}  {it['views']:,} views{'  [' + it['format'] + ']' if it['format'] else ''}  — {it['title'][:50]}")
+            print(f"      {'*' if it['picked'] else ' '} [{it['platform'][:2].upper()}] {it['permalink']}  {it['views']:,} views{'  [' + it['format'] + ']' if it['format'] else ''}  — {it['title'][:50]}")
     else:
         print(f"    {c}: no reels yet")
 no_vid = [it for c in CATS if c in shelves for it in shelves[c]["items"] if not it["video"] and it["media_type"] == "VIDEO"]
