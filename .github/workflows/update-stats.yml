@@ -27,6 +27,11 @@ jobs:
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_ID: ${{ secrets.IG_ID }}
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
+          YT_HANDLE: ${{ secrets.YT_HANDLE }}
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
         run: python pull_instagram_stats.py
 
       - name: Make the media kit PDF
