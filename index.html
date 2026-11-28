@@ -691,9 +691,9 @@ dialog::backdrop{background:rgba(30,10,20,.6)}
         <div><h3>Services</h3><ul class="ticks" id="mkSvc"></ul><p class="mk-sub mk-incl"><b>Every video includes:</b> an angle picked for your customer · soft, flattering light · an opening that stops the scroll (plus versions to test) · honest before-and-after storytelling · ad-ready edits.</p></div>
         <div><h3>Rates</h3><p class="mk-rates">Available on request. Every partnership is tailored to the brand, deliverables and timeline.</p>
           <h3 class="mk-ch" style="margin-top:20px">Contact</h3>
-          <p class="mk-contact"><a href="mailto:Lilimagana19@gmail.com">Lilimagana19@gmail.com</a><br><a href="https://lilimagana.com">lilimagana.com</a><br><a href="https://www.instagram.com/lilimagana16/">instagram.com/lilimagana16</a></p></div>
+          <p class="mk-contact"><a href="mailto:Lilimagana19@gmail.com">Lilimagana19@gmail.com</a><br><a href="https://lilimagana.com">lilimagana.com</a><br><a href="https://www.instagram.com/lilimagana16/">instagram.com/lilimagana16</a><br><a href="https://www.linkedin.com/in/liliana-maga%C3%B1a-8ab36b395/">linkedin.com/in/liliana-magaña</a></p></div>
       </section>
-      <p class="mk-printcontact" style="display:none">Lilimagana19@gmail.com · lilimagana.com · instagram.com/lilimagana16</p>
+      <p class="mk-printcontact" style="display:none">Lilimagana19@gmail.com · lilimagana.com · instagram.com/lilimagana16 · linkedin.com/in/liliana-magaña</p>
       <p class="mk-foot" id="mkUpd">Figures update daily from Instagram.</p>
     </article>
   </div>
@@ -1025,7 +1025,8 @@ $("l-en").addEventListener("click",()=>setLang("en"));
 const SOCIAL=[
   {name:"Instagram",url:"https://www.instagram.com/lilimagana16/",icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="3" width="18" height="18" rx="5.2"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.4" cy="6.6" r="1.05" fill="currentColor" stroke="none"/></svg>'},
   {name:"YouTube",url:"https://www.youtube.com/@Lilimagana19",icon:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 7.2a2.6 2.6 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.6 2.6 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.6 2.6 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.6 2.6 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3z"/></svg>'},
-  {name:"TikTok",url:"https://www.tiktok.com/@lilimagana16",icon:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.7 5.6A4.4 4.4 0 0 1 15.6 2.5h-3.2v12.6a2.7 2.7 0 1 1-2.7-2.7c.3 0 .6 0 .8.1V9.3a6 6 0 1 0 5.1 5.8V8.8a7.4 7.4 0 0 0 4.4 1.4V7a4.4 4.4 0 0 1-3.3-1.4z"/></svg>'}
+  {name:"TikTok",url:"https://www.tiktok.com/@lilimagana16",icon:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.7 5.6A4.4 4.4 0 0 1 15.6 2.5h-3.2v12.6a2.7 2.7 0 1 1-2.7-2.7c.3 0 .6 0 .8.1V9.3a6 6 0 1 0 5.1 5.8V8.8a7.4 7.4 0 0 0 4.4 1.4V7a4.4 4.4 0 0 1-3.3-1.4z"/></svg>'},
+  {name:"LinkedIn",url:"https://www.linkedin.com/in/liliana-maga%C3%B1a-8ab36b395/",icon:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zM9.5 9.75h3.8v1.6h.06c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.77 2.5 4.77 5.75v5.6h-4v-4.95c0-1.18-.02-2.7-1.7-2.7-1.7 0-1.96 1.28-1.96 2.6v5.05h-4z"/></svg>'}
 ];
 $("socials").innerHTML=SOCIAL.map((x,i)=>x.url
   ?`<a class="soc" href="${esc(x.url)}" target="_blank" rel="noopener" aria-label="${x.name}">${x.icon}</a>`
