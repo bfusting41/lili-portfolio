@@ -1,0 +1,27 @@
+name: Platform check
+
+# Run by hand only (Actions -> Platform check -> Run workflow).
+# Reads YouTube and TikTok and prints what it finds. Saves nothing; the website doesn't change.
+on:
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install requests
+
+      - name: Check YouTube and TikTok
+        env:
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
+          YT_HANDLE: ${{ secrets.YT_HANDLE }}
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
+        run: python check_platforms.py
