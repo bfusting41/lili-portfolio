@@ -1231,6 +1231,8 @@ function startPreview(tile){
   if(!v.dataset.started){v.dataset.started="1";}else if(v.muted&&navigator.userActivation&&navigator.userActivation.hasBeenActive){v.muted=false;v.volume=v.volume||1;}
   v.play().catch(()=>{v.muted=true;v.play().catch(()=>{});});
 }
+/* the first click, tap or key press anywhere lets the browser play sound: turn it on for the reel that is playing right then */
+["pointerdown","keydown"].forEach(t=>addEventListener(t,()=>{document.querySelectorAll("#grid .tile video").forEach(v=>{if(!v.paused&&v.muted){v.muted=false;v.volume=1;}});},{capture:true,once:true}));
 function stopPreview(tile){const v=tile&&tile.querySelector("video");if(v){v.pause();v.classList.remove("on");}}
 $("grid").addEventListener("mouseover",e=>{
   const tile=e.target.closest(".tile");if(!tile||!canHover||RM)return;
@@ -1297,12 +1299,6 @@ Promise.all([getJSON("stats.json"),getJSON("categories.json")]).then(([st,cm])=>
 });
 }
 
-/* iPhone Dynamic Island / lock screen: give playing reels pink artwork so the audio waves show in her pink, not grey */
-document.addEventListener("play",e=>{
-  if(!("mediaSession" in navigator)||!(e.target instanceof HTMLVideoElement)||typeof MediaMetadata==="undefined")return;
-  try{navigator.mediaSession.metadata=new MediaMetadata({title:"Lili Magaña",artist:"UGC & Paid Ad Creator",
-    artwork:[{src:new URL("now-playing.png",location.href).href,sizes:"512x512",type:"image/png"}]});}catch(_){}
-},true);
 </script>
 </body>
 </html>
