@@ -1296,6 +1296,13 @@ Promise.all([getJSON("stats.json"),getJSON("categories.json")]).then(([st,cm])=>
   if(st&&st.profile){LIVE=st;render();hero();renderTotal();{const v=document.body.dataset.view;if(v==="photos"){renderPhotos();watch();}if(v==="media-kit")renderKit();if(v==="about")renderAbout();}}
 });
 }
+
+/* iPhone Dynamic Island / lock screen: give playing reels pink artwork so the audio waves show in her pink, not grey */
+document.addEventListener("play",e=>{
+  if(!("mediaSession" in navigator)||!(e.target instanceof HTMLVideoElement)||typeof MediaMetadata==="undefined")return;
+  try{navigator.mediaSession.metadata=new MediaMetadata({title:"Lili Magaña",artist:"UGC & Paid Ad Creator",
+    artwork:[{src:new URL("now-playing.png",location.href).href,sizes:"512x512",type:"image/png"}]});}catch(_){}
+},true);
 </script>
 </body>
 </html>
