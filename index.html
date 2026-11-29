@@ -581,6 +581,7 @@ dialog::backdrop{background:rgba(30,10,20,.6)}
       <h2 id="phH" data-t="phH">Photos</h2>
       <p data-t="phP">A few favorites: beauty, style, food and the places in between.</p>
     </div>
+    <div class="chips" id="pchips" role="toolbar" aria-label="Photo categories"></div>
     <div class="pgrid" id="pgrid"></div>
   </div>
 </section>
@@ -1020,13 +1021,32 @@ mPan.addEventListener("click",e=>{
 document.addEventListener("click",()=>{if(mBtn.getAttribute("aria-expanded")==="true")setMenu(false);});
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&mBtn.getAttribute("aria-expanded")==="true"){setMenu(false);mBtn.focus();}});
 /* ----- Photos page: files in photos/ (the daily script lists the folder; this list is the fallback) ----- */
-const PHOTOS=["p01.jpg","p02.jpg","p03.jpg","p04.jpg","p05.jpg","p06.jpg","p07.jpg","p08.jpg","p09.jpg","p10.jpg"];
-const photoList=()=>((LIVE&&Array.isArray(LIVE.photos)&&LIVE.photos.length)?LIVE.photos:PHOTOS).filter(f=>/^([\w.-]+\/){0,3}[\w.-]+\.(jpe?g|png|webp)$/i.test(f));
+const PHOTOS=["food-01.jpg","food-02.jpg","food-03.jpg","food-04.jpg","food-05.jpg","food-06.jpg","food-07.jpg","food-08.jpg","food-09.jpg","hospitality-01.jpg","hospitality-02.jpg","hospitality-03.jpg","hospitality-04.jpg","hospitality-05.jpg","hospitality-06.jpg","hospitality-07.jpg","hospitality-08.jpg","hospitality-09.jpg","hospitality-10.jpg","me+product-showcase-09.jpg","me+product-showcase-10.jpg","me-02.jpg","me-03.jpg","me-05.jpg","me-07.jpg","me-08.jpg","me-11.jpg","me-12.jpg","me-13.jpg","me-14.jpg","product-showcase-01.jpg","product-showcase-02.jpg","product-showcase-03.jpg","product-showcase-04.jpg","product-showcase-05.jpg","product-showcase-06.jpg","product-showcase-07.jpg","product-showcase-08.jpg","product-showcase-09.jpg","product-showcase-10.jpg","product-showcase-11.jpg","product-showcase-12.jpg","product-showcase-13.jpg","product-showcase-14.jpg","product-showcase-15.jpg","product-showcase-16.jpg","product-showcase-17.jpg"];
+const photoList=()=>((LIVE&&Array.isArray(LIVE.photos)&&LIVE.photos.length)?LIVE.photos:PHOTOS).filter(f=>/^([\w.-]+\/){0,3}[\w.+-]+\.(jpe?g|png|webp)$/i.test(f));
+/* photo categories come from the file name (food-01.jpg) or a folder (photos/food/…); order = tab order */
+const PCATS=[["food","Food","Comida"],["product-showcase","PR Packages & Products","Paquetes PR y productos"],["hospitality","Hospitality & Ambiance","Hotelería y ambiente"],["me","Me","Yo"]];
+/* category comes from the folder or the start of the file name; join several with "+" (me+product-showcase-01.jpg shows in both tabs) */
+const pcatOf=f=>{const parts=f.toLowerCase().split("/"),name=parts.pop(),out=[];
+  for(const d of parts){const c=PCATS.find(c=>c[0]===d);if(c)out.push(c[0]);}
+  const keys=PCATS.map(c=>c[0]).sort((a,b)=>b.length-a.length);
+  name.split("+").forEach(seg=>{const k=keys.find(k=>seg===k||seg.startsWith(k+"-")||seg.startsWith(k+"_"));if(k&&!out.includes(k))out.push(k);});
+  return out.length?out:[""];};
+let pfilt="all",shownPhotos=[];
 function renderPhotos(){
-  $("pgrid").innerHTML=photoList().map((f,i)=>`<button class="ph rv" data-i="${i}" aria-label="${T[lang].photoL} ${i+1}"><img src="photos/${f}" alt="" loading="lazy" decoding="async"></button>`).join("");
+  const L=photoList(),by={};L.forEach(f=>pcatOf(f).forEach(c=>(by[c]=by[c]||[]).push(f)));
+  const cats=PCATS.filter(c=>by[c[0]]);
+  if(pfilt!=="all"&&!by[pfilt])pfilt="all";
+  $("pchips").hidden=cats.length<2;
+  $("pchips").innerHTML=[["all",T[lang].all,T[lang].all],...cats].map(c=>`<button class="chip" data-c="${c[0]}" aria-pressed="${pfilt===c[0]}">${esc(lang==="es"?c[2]:c[1])}</button>`).join("");
+  if(pfilt==="all"){ /* mix the categories so "All" isn't one long run of the same kind */
+    const lists=Object.keys(by).map(k=>by[k].slice());shownPhotos=[];
+    const seen=new Set();while(lists.some(l=>l.length))lists.forEach(l=>{const f=l.shift();if(f&&!seen.has(f)){seen.add(f);shownPhotos.push(f);}});
+  }else shownPhotos=by[pfilt].slice();
+  $("pgrid").innerHTML=shownPhotos.map((f,i)=>`<button class="ph rv" data-i="${i}" aria-label="${T[lang].photoL} ${i+1}"><img src="photos/${f}" alt="" loading="lazy" decoding="async"></button>`).join("");
 }
+$("pchips").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;pfilt=b.dataset.c;renderPhotos();watch();});
 let lbI=0;
-function lbShow(i){const L=photoList();lbI=(i+L.length)%L.length;$("lbImg").src="photos/"+L[lbI];$("lbCount").textContent=`${lbI+1} / ${L.length}`;}
+function lbShow(i){const L=shownPhotos.length?shownPhotos:photoList();lbI=(i+L.length)%L.length;$("lbImg").src="photos/"+L[lbI];$("lbCount").textContent=`${lbI+1} / ${L.length}`;}
 $("pgrid").addEventListener("click",e=>{const b=e.target.closest(".ph");if(!b)return;lbShow(+b.dataset.i);$("lb").showModal();});
 $("lbPrev").addEventListener("click",()=>lbShow(lbI-1));$("lbNext").addEventListener("click",()=>lbShow(lbI+1));
 $("lbClose").addEventListener("click",()=>$("lb").close());
@@ -1054,11 +1074,11 @@ function renderQuotes(){
 
 /* ----- About + Media Kit (live numbers from the daily script) ----- */
 const photoPath=name=>{const f=photoList().find(x=>x.split("/").pop()===name)||name;return "photos/"+f;};
-function renderAbout(){$("aboutImg").src=photoPath("p05.jpg");}
+function renderAbout(){$("aboutImg").src=photoPath("me-03.jpg");}
 function renderKit(){
   const t=T[lang],A=(LIVE&&LIVE.audience)||{},hl=(LIVE&&LIVE.headline)||{},l30=(LIVE&&LIVE.last_30_days)||{},prof=(LIVE&&LIVE.profile)||{};
   const pct=n=>{try{return new Intl.NumberFormat(lang,{maximumFractionDigits:2}).format(+n)+"%"}catch(e){return n+"%"}};
-  $("mkImg").src=photoPath("p01.jpg");
+  $("mkImg").src=photoPath("product-showcase-15.jpg");
   const st=[[prof.followers!=null?fmt(prof.followers):STATS[0],"Instagram followers"],[hl.avg_reel_views!=null?fmt(hl.avg_reel_views):STATS[1],"Avg. views per reel"],
     [hl.engagement_rate_pct!=null?pct(hl.engagement_rate_pct):STATS[2],"Engagement rate"],[l30.views!=null?fmt(l30.views):STATS[4],"Views, last 30 days"],
     [l30.reach!=null?fmt(l30.reach):STATS[5],"Reach, last 30 days"],[hl.posts_per_month!=null?fmt(hl.posts_per_month):STATS[3],"Posts per month"]];
