@@ -1299,6 +1299,13 @@ Promise.all([getJSON("stats.json"),getJSON("categories.json")]).then(([st,cm])=>
 });
 }
 
+
+/* iPhone Dynamic Island / lock screen: show her LM tab icon as the cover art while a reel plays */
+document.addEventListener("play",e=>{
+  if(!("mediaSession" in navigator)||!(e.target instanceof HTMLVideoElement)||typeof MediaMetadata==="undefined")return;
+  try{navigator.mediaSession.metadata=new MediaMetadata({title:"Lili Magaña",artist:"UGC & Paid Ad Creator",
+    artwork:[{src:new URL("apple-touch-icon.png",location.href).href,sizes:"180x180",type:"image/png"}]});}catch(_){}
+},true);
 </script>
 </body>
 </html>
