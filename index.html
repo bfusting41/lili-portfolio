@@ -201,6 +201,8 @@ header.small .nav{max-width:920px;padding:6px 6px 6px 18px;box-shadow:inset 0 1.
 .track{display:flex;width:max-content;animation:slide 80s linear infinite}
 .track.rev{animation-direction:reverse;animation-duration:95s}
 .marquee:hover .track{animation-play-state:paused}
+.brandband{margin:0 0 56px}.brandband .marquee{margin-top:12px}
+.brandlbl{text-align:center;font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;opacity:.65;margin:0}
 .track span{display:flex;align-items:center;gap:28px;padding:12px 14px;white-space:nowrap;font:600 clamp(22px,2.6vw,30px)/1 "Fraunces",Georgia,serif;font-variation-settings:"opsz" 30,"SOFT" 60;color:var(--ink);opacity:.82}
 .track span:nth-child(3n+2){font-style:italic;color:var(--rose);opacity:1}
 .track span::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--pink)}
@@ -477,6 +479,10 @@ dialog::backdrop{background:rgba(30,10,20,.6)}
 <section class="band wv" id="work">
   <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H1440V38C1260 78 1080 82 900 58S540 6 360 22 120 70 0 52Z" fill="#fbe1e9"/></svg>
   <div class="wrap">
+    <div class="brandband rv">
+      <p class="brandlbl" data-t="brandsH">Brands and venues she has worked with</p>
+      <div class="marquee" id="marquee"></div>
+    </div>
     <div class="head rv">
       <h2 data-t="workH">Selected work</h2>
       <p data-t="workP">Pick a category to filter. Her best-performing reels show first; tap any reel to see the details.</p>
@@ -526,8 +532,6 @@ dialog::backdrop{background:rgba(30,10,20,.6)}
       <p data-t="svcP">Every partnership is tailored. Rates are shared on request.</p>
     </div>
     <div class="svc rv-kids" id="svc"></div>
-    <h3 class="rv" style="font-size:24px;margin-top:48px" data-t="brandsH">Brands and venues she has worked with</h3>
-    <div class="marquee rv" id="marquee"></div>
   </div>
 </section>
 
@@ -1021,7 +1025,7 @@ mPan.addEventListener("click",e=>{
 document.addEventListener("click",()=>{if(mBtn.getAttribute("aria-expanded")==="true")setMenu(false);});
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&mBtn.getAttribute("aria-expanded")==="true"){setMenu(false);mBtn.focus();}});
 /* ----- Photos page: files in photos/ (the daily script lists the folder; this list is the fallback) ----- */
-const PHOTOS=["food-01.jpg","food-02.jpg","food-03.jpg","food-04.jpg","food-05.jpg","food-06.jpg","food-07.jpg","food-08.jpg","food-09.jpg","hospitality-01.jpg","hospitality-02.jpg","hospitality-03.jpg","hospitality-04.jpg","hospitality-05.jpg","hospitality-06.jpg","hospitality-07.jpg","hospitality-08.jpg","hospitality-09.jpg","hospitality-10.jpg","me+product-showcase-09.jpg","me+product-showcase-10.jpg","me-02.jpg","me-03.jpg","me-05.jpg","me-07.jpg","me-08.jpg","me-11.jpg","me-12.jpg","me-13.jpg","me-14.jpg","product-showcase-01.jpg","product-showcase-02.jpg","product-showcase-03.jpg","product-showcase-04.jpg","product-showcase-05.jpg","product-showcase-06.jpg","product-showcase-07.jpg","product-showcase-08.jpg","product-showcase-09.jpg","product-showcase-10.jpg","product-showcase-11.jpg","product-showcase-12.jpg","product-showcase-13.jpg","product-showcase-14.jpg","product-showcase-15.jpg","product-showcase-16.jpg","product-showcase-17.jpg"];
+const PHOTOS=["food-02.jpg","food-03.jpg","food-04.jpg","food-05.jpg","food-06.jpg","food-07.jpg","food-08.jpg","food-09.jpg","hospitality-01.jpg","hospitality-02.jpg","hospitality-03.jpg","hospitality-04.jpg","hospitality-05.jpg","hospitality-06.jpg","hospitality-07.jpg","hospitality-08.jpg","hospitality-09.jpg","hospitality-10.jpg","me-02.jpg","me-03.jpg","me-07.jpg","me-08.jpg","me-09.jpg","me-10.jpg","me-11.jpg","me-12.jpg","me-13.jpg","me-14.jpg","product-showcase-01.jpg","product-showcase-02.jpg","product-showcase-03.jpg","product-showcase-04.jpg","product-showcase-05.jpg","product-showcase-06.jpg","product-showcase-07.jpg","product-showcase-08.jpg","product-showcase-09.jpg","product-showcase-10.jpg","product-showcase-11.jpg","product-showcase-12.jpg","product-showcase-13.jpg","product-showcase-14.jpg","product-showcase-15.jpg","product-showcase-16.jpg","product-showcase-17.jpg"];
 const photoList=()=>((LIVE&&Array.isArray(LIVE.photos)&&LIVE.photos.length)?LIVE.photos:PHOTOS).filter(f=>/^([\w.-]+\/){0,3}[\w.+-]+\.(jpe?g|png|webp)$/i.test(f));
 /* photo categories come from the file name (food-01.jpg) or a folder (photos/food/…); order = tab order */
 const PCATS=[["food","Food","Comida"],["product-showcase","PR Packages & Products","Paquetes PR y productos"],["hospitality","Hospitality & Ambiance","Hotelería y ambiente"],["me","Me","Yo"]];
