@@ -666,7 +666,7 @@ dialog::backdrop{background:rgba(30,10,20,.6)}
       <section class="mk-sec"><h3>Brand partnerships</h3><div class="mk-brands" id="mkBrands"></div><p class="mk-sub" id="mkAlso"></p></section>
       <section class="mk-sec"><h3>What brands say</h3><div class="mk-quotes" id="mkQuotes"></div></section>
       <section class="mk-sec mk-grid2">
-        <div><h3>Services</h3><ul class="ticks" id="mkSvc"></ul><p class="mk-sub mk-incl"><b>Every video includes:</b> an angle picked for your customer · soft, flattering light · an opening that stops the scroll (plus versions to test) · honest before-and-after storytelling · ad-ready edits.</p></div>
+        <div><h3>Services</h3><ul class="ticks" id="mkSvc"></ul></div>
         <div><h3>Rates</h3><p class="mk-rates">Available on request. Every partnership is tailored to the brand, deliverables and timeline.</p>
           <h3 class="mk-ch" style="margin-top:20px">Contact</h3>
           <p class="mk-contact"><a href="mailto:Lilimagana19@gmail.com">Lilimagana19@gmail.com</a><br><a href="https://lilimagana.com">lilimagana.com</a><br><a href="https://www.instagram.com/lilimagana16/">instagram.com/lilimagana16</a><br><a href="https://www.linkedin.com/in/liliana-maga%C3%B1a-8ab36b395/">linkedin.com/in/liliana-magaña</a></p></div>
@@ -1300,12 +1300,6 @@ Promise.all([getJSON("stats.json"),getJSON("categories.json")]).then(([st,cm])=>
 }
 
 
-/* iPhone Dynamic Island / lock screen: show her LM tab icon as the cover art while a reel plays */
-document.addEventListener("play",e=>{
-  if(!("mediaSession" in navigator)||!(e.target instanceof HTMLVideoElement)||typeof MediaMetadata==="undefined")return;
-  try{navigator.mediaSession.metadata=new MediaMetadata({title:"Lili Magaña",artist:"UGC & Paid Ad Creator",
-    artwork:[{src:new URL("apple-touch-icon.png",location.href).href,sizes:"180x180",type:"image/png"}]});}catch(_){}
-},true);
 </script>
 </body>
 </html>
