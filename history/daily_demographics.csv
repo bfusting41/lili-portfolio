@@ -1107,3 +1107,113 @@ date,audience,dimension,value,count,share
 2026-12-05,engaged,city,"Manor, Texas",6,0.6
 2026-12-05,engaged,city,"Klein, Texas",6,0.6
 2026-12-05,engaged,city,"San Diego, California",6,0.6
+2026-12-06,followers,age,25-34,3003,54.7
+2026-12-06,followers,age,35-44,1456,26.5
+2026-12-06,followers,age,45-54,511,9.3
+2026-12-06,followers,age,18-24,311,5.7
+2026-12-06,followers,age,55-64,139,2.5
+2026-12-06,followers,age,65+,63,1.1
+2026-12-06,followers,age,13-17,8,0.1
+2026-12-06,followers,gender,M,3274,59.6
+2026-12-06,followers,gender,F,1395,25.4
+2026-12-06,followers,gender,U,822,15.0
+2026-12-06,followers,city,"San Salvador, San Salvador Department",1016,37.2
+2026-12-06,followers,city,"Santa Tecla, La Libertad Department",306,11.2
+2026-12-06,followers,city,"Antiguo Cuscatlán, La Libertad Department",148,5.4
+2026-12-06,followers,city,"Mejicanos, San Salvador Department",94,3.4
+2026-12-06,followers,city,"Austin, Texas",89,3.3
+2026-12-06,followers,city,"New York, New York",83,3.0
+2026-12-06,followers,city,"San Juan, San Juan",70,2.6
+2026-12-06,followers,city,"Los Angeles, California",53,1.9
+2026-12-06,followers,city,"Colón, La Libertad Department",53,1.9
+2026-12-06,followers,city,"Houston, Texas",50,1.8
+2026-12-06,followers,city,"Soyapango, San Salvador Department",49,1.8
+2026-12-06,followers,city,"Santa Ana, Santa Ana Department",44,1.6
+2026-12-06,followers,city,"Washington D.C., Washington, District of Columbia",43,1.6
+2026-12-06,followers,city,"San Miguel, San Miguel Department",40,1.5
+2026-12-06,followers,city,"Apopa, San Salvador Department",34,1.2
+2026-12-06,followers,city,"Bayamon, Bayamón",31,1.1
+2026-12-06,followers,city,"Chicago, Illinois",31,1.1
+2026-12-06,followers,city,"Opico, La Libertad Department",30,1.1
+2026-12-06,followers,city,"San José Villanueva, La Libertad Department",28,1.0
+2026-12-06,followers,city,"Delgado, San Salvador Department",27,1.0
+2026-12-06,followers,city,"San Antonio, Texas",27,1.0
+2026-12-06,followers,city,"Ponce, Ponce",24,0.9
+2026-12-06,followers,city,"Arlington, Virginia",23,0.8
+2026-12-06,followers,city,"Dallas, Texas",23,0.8
+2026-12-06,followers,city,"Nuevo Cuscatlán, La Libertad Department",23,0.8
+2026-12-06,followers,city,"Guatemala City, Guatemala Department",23,0.8
+2026-12-06,followers,city,"Zaragoza, La Libertad Department",23,0.8
+2026-12-06,followers,city,"Madrid, Comunidad de Madrid",21,0.8
+2026-12-06,followers,city,"Philadelphia, Pennsylvania",19,0.7
+2026-12-06,followers,city,"San Marcos, San Salvador Department",19,0.7
+2026-12-06,followers,city,"Panama City, Panamá Province",18,0.7
+2026-12-06,followers,city,"Escalón, San Salvador Department",16,0.6
+2026-12-06,followers,city,"Carolina, Carolina",15,0.5
+2026-12-06,followers,city,"Ilopango, San Salvador Department",15,0.5
+2026-12-06,followers,city,"Fort Worth, Texas",13,0.5
+2026-12-06,followers,city,"Caguas, Caguas",13,0.5
+2026-12-06,followers,city,"Tegucigalpa, Francisco Morazán Department",13,0.5
+2026-12-06,followers,city,"Ahuachapán, Ahuachapán Department",12,0.4
+2026-12-06,followers,city,"Vega Alta, Vega Alta",11,0.4
+2026-12-06,followers,city,"Mexico City, Distrito Federal",11,0.4
+2026-12-06,followers,city,"Miami, Florida",11,0.4
+2026-12-06,followers,city,"Conchagua, La Unión Department",10,0.4
+2026-12-06,followers,city,"Sonsonate, Sonsonate Department",10,0.4
+2026-12-06,followers,city,"El Paso, Texas",10,0.4
+2026-12-06,followers,city,"San Jose, California",10,0.4
+2026-12-06,engaged,age,25-34,1416,49.6
+2026-12-06,engaged,age,35-44,599,21.0
+2026-12-06,engaged,age,18-24,462,16.2
+2026-12-06,engaged,age,45-54,192,6.7
+2026-12-06,engaged,age,13-17,99,3.5
+2026-12-06,engaged,age,55-64,54,1.9
+2026-12-06,engaged,age,65+,30,1.1
+2026-12-06,engaged,gender,M,1227,43.0
+2026-12-06,engaged,gender,F,1129,39.6
+2026-12-06,engaged,gender,U,496,17.4
+2026-12-06,engaged,city,"Austin, Texas",256,23.5
+2026-12-06,engaged,city,"San Salvador, San Salvador Department",174,16.0
+2026-12-06,engaged,city,"San Juan, San Juan",49,4.5
+2026-12-06,engaged,city,"Santa Tecla, La Libertad Department",48,4.4
+2026-12-06,engaged,city,"Houston, Texas",48,4.4
+2026-12-06,engaged,city,"Washington D.C., Washington, District of Columbia",44,4.0
+2026-12-06,engaged,city,"Los Angeles, California",43,3.9
+2026-12-06,engaged,city,"New York, New York",37,3.4
+2026-12-06,engaged,city,"Antiguo Cuscatlán, La Libertad Department",32,2.9
+2026-12-06,engaged,city,"San Antonio, Texas",27,2.5
+2026-12-06,engaged,city,"Round Rock, Texas",22,2.0
+2026-12-06,engaged,city,"Leander, Texas",17,1.6
+2026-12-06,engaged,city,"Caguas, Caguas",16,1.5
+2026-12-06,engaged,city,"Carolina, Carolina",16,1.5
+2026-12-06,engaged,city,"Dallas, Texas",16,1.5
+2026-12-06,engaged,city,"Mejicanos, San Salvador Department",13,1.2
+2026-12-06,engaged,city,"Fort Worth, Texas",11,1.0
+2026-12-06,engaged,city,"Hutto, Texas",11,1.0
+2026-12-06,engaged,city,"Pflugerville, Texas",11,1.0
+2026-12-06,engaged,city,"Buda, Texas",10,0.9
+2026-12-06,engaged,city,"Miami, Florida",10,0.9
+2026-12-06,engaged,city,"Bayamon, Bayamón",9,0.8
+2026-12-06,engaged,city,"Chicago, Illinois",9,0.8
+2026-12-06,engaged,city,"Dessau, Texas",9,0.8
+2026-12-06,engaged,city,"Phoenix, Arizona",8,0.7
+2026-12-06,engaged,city,"Liberty Hill, Texas",8,0.7
+2026-12-06,engaged,city,"Del Valle, Texas",8,0.7
+2026-12-06,engaged,city,"Arlington, Virginia",8,0.7
+2026-12-06,engaged,city,"Mexico City, Distrito Federal",8,0.7
+2026-12-06,engaged,city,"Guatemala City, Guatemala Department",8,0.7
+2026-12-06,engaged,city,"Apopa, San Salvador Department",7,0.6
+2026-12-06,engaged,city,"Trujillo Alto, Trujillo Alto",7,0.6
+2026-12-06,engaged,city,"Manor, Texas",7,0.6
+2026-12-06,engaged,city,"Montreal, Quebec",7,0.6
+2026-12-06,engaged,city,"Klein, Texas",7,0.6
+2026-12-06,engaged,city,"Cedar Park, Texas",7,0.6
+2026-12-06,engaged,city,"Corpus Christi, Texas",7,0.6
+2026-12-06,engaged,city,"Mustang Ridge, Texas",7,0.6
+2026-12-06,engaged,city,"Dripping Springs, Texas",7,0.6
+2026-12-06,engaged,city,"Baltimore, Maryland",7,0.6
+2026-12-06,engaged,city,"Toronto, Ontario",7,0.6
+2026-12-06,engaged,city,"San José Villanueva, La Libertad Department",7,0.6
+2026-12-06,engaged,city,"Bengaluru, Karnataka",7,0.6
+2026-12-06,engaged,city,"Kyle, Texas",7,0.6
+2026-12-06,engaged,city,"Guaynabo, Guaynabo",6,0.6
