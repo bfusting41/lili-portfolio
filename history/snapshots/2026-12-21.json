@@ -1,0 +1,3333 @@
+{
+  "updated": "2026-12-21T20:17:42+00:00",
+  "platforms": {
+    "instagram": {
+      "followers": 5734,
+      "url": "https://www.instagram.com/lilimagana16/",
+      "avg_views": 2334
+    },
+    "youtube": {
+      "followers": 13300,
+      "views": 37241,
+      "videos": 62,
+      "url": "https://www.youtube.com/@Lilimagana19",
+      "avg_views": 635
+    },
+    "tiktok": {
+      "followers": 3074,
+      "likes": 79955,
+      "videos": 115,
+      "views": 1061758,
+      "url": "https://www.tiktok.com/@lilimagana16",
+      "avg_views": 2260
+    }
+  },
+  "total_followers": 22108,
+  "profile": {
+    "username": "lilimagana16",
+    "name": "Lili Magaña",
+    "bio": "Austin, texas 🇺🇸🇸🇻\n•Lifestyle •Travel • Spanglish\n📧: lilimagana19@gmail.com",
+    "followers": 5734,
+    "following": 2044,
+    "posts": 281
+  },
+  "headline": {
+    "followers": 5734,
+    "avg_reel_views": 2334,
+    "engagement_rate_pct": 2.56,
+    "posts_per_month": 16.3,
+    "avg_reel_watch_s": 6.3
+  },
+  "last_30_days": {
+    "views": 195391,
+    "reach": 64738,
+    "accounts_engaged": 2738,
+    "total_interactions": 5736,
+    "likes": 4243,
+    "comments": 371,
+    "shares": 441,
+    "saves": 396,
+    "profile_views": 7510,
+    "profile_links_taps": 0
+  },
+  "audience": {
+    "engaged_by_country": [
+      {
+        "country": "US",
+        "count": 1676,
+        "share": 59.1
+      },
+      {
+        "country": "SV",
+        "count": 328,
+        "share": 11.6
+      },
+      {
+        "country": "MX",
+        "count": 154,
+        "share": 5.4
+      },
+      {
+        "country": "PR",
+        "count": 147,
+        "share": 5.2
+      },
+      {
+        "country": "IN",
+        "count": 79,
+        "share": 2.8
+      },
+      {
+        "country": "ES",
+        "count": 47,
+        "share": 1.7
+      },
+      {
+        "country": "CA",
+        "count": 43,
+        "share": 1.5
+      },
+      {
+        "country": "AR",
+        "count": 38,
+        "share": 1.3
+      },
+      {
+        "country": "CL",
+        "count": 26,
+        "share": 0.9
+      },
+      {
+        "country": "BR",
+        "count": 24,
+        "share": 0.8
+      },
+      {
+        "country": "CO",
+        "count": 24,
+        "share": 0.8
+      },
+      {
+        "country": "DE",
+        "count": 19,
+        "share": 0.7
+      },
+      {
+        "country": "GB",
+        "count": 16,
+        "share": 0.6
+      },
+      {
+        "country": "GT",
+        "count": 15,
+        "share": 0.5
+      },
+      {
+        "country": "EC",
+        "count": 14,
+        "share": 0.5
+      },
+      {
+        "country": "IT",
+        "count": 13,
+        "share": 0.5
+      },
+      {
+        "country": "PH",
+        "count": 13,
+        "share": 0.5
+      },
+      {
+        "country": "AU",
+        "count": 12,
+        "share": 0.4
+      },
+      {
+        "country": "HN",
+        "count": 10,
+        "share": 0.4
+      },
+      {
+        "country": "ZA",
+        "count": 9,
+        "share": 0.3
+      },
+      {
+        "country": "PK",
+        "count": 9,
+        "share": 0.3
+      },
+      {
+        "country": "CR",
+        "count": 8,
+        "share": 0.3
+      },
+      {
+        "country": "PE",
+        "count": 8,
+        "share": 0.3
+      },
+      {
+        "country": "FR",
+        "count": 7,
+        "share": 0.2
+      },
+      {
+        "country": "ID",
+        "count": 7,
+        "share": 0.2
+      },
+      {
+        "country": "IR",
+        "count": 7,
+        "share": 0.2
+      },
+      {
+        "country": "CH",
+        "count": 6,
+        "share": 0.2
+      },
+      {
+        "country": "PA",
+        "count": 6,
+        "share": 0.2
+      },
+      {
+        "country": "NL",
+        "count": 6,
+        "share": 0.2
+      },
+      {
+        "country": "TR",
+        "count": 6,
+        "share": 0.2
+      },
+      {
+        "country": "DZ",
+        "count": 5,
+        "share": 0.2
+      },
+      {
+        "country": "CN",
+        "count": 5,
+        "share": 0.2
+      },
+      {
+        "country": "RO",
+        "count": 5,
+        "share": 0.2
+      },
+      {
+        "country": "TT",
+        "count": 4,
+        "share": 0.1
+      },
+      {
+        "country": "NP",
+        "count": 4,
+        "share": 0.1
+      },
+      {
+        "country": "BO",
+        "count": 4,
+        "share": 0.1
+      },
+      {
+        "country": "SK",
+        "count": 4,
+        "share": 0.1
+      },
+      {
+        "country": "IE",
+        "count": 4,
+        "share": 0.1
+      },
+      {
+        "country": "UY",
+        "count": 4,
+        "share": 0.1
+      },
+      {
+        "country": "AT",
+        "count": 4,
+        "share": 0.1
+      },
+      {
+        "country": "BD",
+        "count": 3,
+        "share": 0.1
+      },
+      {
+        "country": "JP",
+        "count": 3,
+        "share": 0.1
+      },
+      {
+        "country": "DO",
+        "count": 3,
+        "share": 0.1
+      },
+      {
+        "country": "MA",
+        "count": 3,
+        "share": 0.1
+      },
+      {
+        "country": "TN",
+        "count": 3,
+        "share": 0.1
+      }
+    ],
+    "followers_by_country": [
+      {
+        "country": "US",
+        "count": 2281,
+        "share": 41.5
+      },
+      {
+        "country": "SV",
+        "count": 2166,
+        "share": 39.4
+      },
+      {
+        "country": "PR",
+        "count": 459,
+        "share": 8.4
+      },
+      {
+        "country": "MX",
+        "count": 92,
+        "share": 1.7
+      },
+      {
+        "country": "ES",
+        "count": 59,
+        "share": 1.1
+      },
+      {
+        "country": "GT",
+        "count": 52,
+        "share": 0.9
+      },
+      {
+        "country": "CA",
+        "count": 48,
+        "share": 0.9
+      },
+      {
+        "country": "HN",
+        "count": 35,
+        "share": 0.6
+      },
+      {
+        "country": "PA",
+        "count": 26,
+        "share": 0.5
+      },
+      {
+        "country": "DE",
+        "count": 21,
+        "share": 0.4
+      },
+      {
+        "country": "CR",
+        "count": 21,
+        "share": 0.4
+      },
+      {
+        "country": "EC",
+        "count": 17,
+        "share": 0.3
+      },
+      {
+        "country": "CO",
+        "count": 17,
+        "share": 0.3
+      },
+      {
+        "country": "FR",
+        "count": 16,
+        "share": 0.3
+      },
+      {
+        "country": "IT",
+        "count": 15,
+        "share": 0.3
+      },
+      {
+        "country": "AR",
+        "count": 13,
+        "share": 0.2
+      },
+      {
+        "country": "BR",
+        "count": 11,
+        "share": 0.2
+      },
+      {
+        "country": "IN",
+        "count": 10,
+        "share": 0.2
+      },
+      {
+        "country": "PE",
+        "count": 10,
+        "share": 0.2
+      },
+      {
+        "country": "PK",
+        "count": 9,
+        "share": 0.2
+      },
+      {
+        "country": "BO",
+        "count": 8,
+        "share": 0.1
+      },
+      {
+        "country": "GB",
+        "count": 8,
+        "share": 0.1
+      },
+      {
+        "country": "NI",
+        "count": 8,
+        "share": 0.1
+      },
+      {
+        "country": "IE",
+        "count": 7,
+        "share": 0.1
+      },
+      {
+        "country": "NG",
+        "count": 7,
+        "share": 0.1
+      },
+      {
+        "country": "CL",
+        "count": 6,
+        "share": 0.1
+      },
+      {
+        "country": "CN",
+        "count": 6,
+        "share": 0.1
+      },
+      {
+        "country": "VE",
+        "count": 6,
+        "share": 0.1
+      },
+      {
+        "country": "TR",
+        "count": 6,
+        "share": 0.1
+      },
+      {
+        "country": "DO",
+        "count": 5,
+        "share": 0.1
+      },
+      {
+        "country": "EG",
+        "count": 5,
+        "share": 0.1
+      },
+      {
+        "country": "AE",
+        "count": 5,
+        "share": 0.1
+      },
+      {
+        "country": "AU",
+        "count": 5,
+        "share": 0.1
+      },
+      {
+        "country": "NL",
+        "count": 5,
+        "share": 0.1
+      },
+      {
+        "country": "JP",
+        "count": 3,
+        "share": 0.1
+      },
+      {
+        "country": "QA",
+        "count": 3,
+        "share": 0.1
+      },
+      {
+        "country": "MA",
+        "count": 3,
+        "share": 0.1
+      },
+      {
+        "country": "IR",
+        "count": 3,
+        "share": 0.1
+      },
+      {
+        "country": "CU",
+        "count": 3,
+        "share": 0.1
+      },
+      {
+        "country": "PH",
+        "count": 3,
+        "share": 0.1
+      },
+      {
+        "country": "RO",
+        "count": 3,
+        "share": 0.1
+      },
+      {
+        "country": "PT",
+        "count": 2,
+        "share": 0.0
+      },
+      {
+        "country": "SE",
+        "count": 2,
+        "share": 0.0
+      },
+      {
+        "country": "SY",
+        "count": 2,
+        "share": 0.0
+      },
+      {
+        "country": "CZ",
+        "count": 2,
+        "share": 0.0
+      }
+    ],
+    "followers_by_age": [
+      {
+        "age": "25-34",
+        "count": 3013,
+        "share": 54.4
+      },
+      {
+        "age": "35-44",
+        "count": 1490,
+        "share": 26.9
+      },
+      {
+        "age": "45-54",
+        "count": 518,
+        "share": 9.4
+      },
+      {
+        "age": "18-24",
+        "count": 304,
+        "share": 5.5
+      },
+      {
+        "age": "55-64",
+        "count": 143,
+        "share": 2.6
+      },
+      {
+        "age": "65+",
+        "count": 63,
+        "share": 1.1
+      },
+      {
+        "age": "13-17",
+        "count": 6,
+        "share": 0.1
+      }
+    ],
+    "followers_by_gender": [
+      {
+        "gender": "M",
+        "count": 3304,
+        "share": 59.7
+      },
+      {
+        "gender": "F",
+        "count": 1419,
+        "share": 25.6
+      },
+      {
+        "gender": "U",
+        "count": 814,
+        "share": 14.7
+      }
+    ],
+    "followers_by_city": [
+      {
+        "city": "San Salvador, San Salvador Department",
+        "count": 1038,
+        "share": 37.7
+      },
+      {
+        "city": "Santa Tecla, La Libertad Department",
+        "count": 294,
+        "share": 10.7
+      },
+      {
+        "city": "Antiguo Cuscatlán, La Libertad Department",
+        "count": 136,
+        "share": 4.9
+      },
+      {
+        "city": "Austin, Texas",
+        "count": 104,
+        "share": 3.8
+      },
+      {
+        "city": "Mejicanos, San Salvador Department",
+        "count": 89,
+        "share": 3.2
+      },
+      {
+        "city": "New York, New York",
+        "count": 84,
+        "share": 3.0
+      },
+      {
+        "city": "San Juan, San Juan",
+        "count": 79,
+        "share": 2.9
+      },
+      {
+        "city": "Los Angeles, California",
+        "count": 56,
+        "share": 2.0
+      },
+      {
+        "city": "Soyapango, San Salvador Department",
+        "count": 54,
+        "share": 2.0
+      },
+      {
+        "city": "Colón, La Libertad Department",
+        "count": 53,
+        "share": 1.9
+      },
+      {
+        "city": "San Miguel, San Miguel Department",
+        "count": 47,
+        "share": 1.7
+      },
+      {
+        "city": "Santa Ana, Santa Ana Department",
+        "count": 46,
+        "share": 1.7
+      },
+      {
+        "city": "Houston, Texas",
+        "count": 46,
+        "share": 1.7
+      },
+      {
+        "city": "Washington D.C., Washington, District of Columbia",
+        "count": 42,
+        "share": 1.5
+      },
+      {
+        "city": "Bayamon, Bayamón",
+        "count": 35,
+        "share": 1.3
+      },
+      {
+        "city": "Opico, La Libertad Department",
+        "count": 31,
+        "share": 1.1
+      },
+      {
+        "city": "Apopa, San Salvador Department",
+        "count": 30,
+        "share": 1.1
+      },
+      {
+        "city": "Chicago, Illinois",
+        "count": 28,
+        "share": 1.0
+      },
+      {
+        "city": "Delgado, San Salvador Department",
+        "count": 27,
+        "share": 1.0
+      },
+      {
+        "city": "San Antonio, Texas",
+        "count": 27,
+        "share": 1.0
+      },
+      {
+        "city": "Dallas, Texas",
+        "count": 26,
+        "share": 0.9
+      },
+      {
+        "city": "San José Villanueva, La Libertad Department",
+        "count": 26,
+        "share": 0.9
+      },
+      {
+        "city": "Ponce, Ponce",
+        "count": 25,
+        "share": 0.9
+      },
+      {
+        "city": "San Marcos, San Salvador Department",
+        "count": 23,
+        "share": 0.8
+      },
+      {
+        "city": "Guatemala City, Guatemala Department",
+        "count": 23,
+        "share": 0.8
+      },
+      {
+        "city": "Madrid, Comunidad de Madrid",
+        "count": 22,
+        "share": 0.8
+      },
+      {
+        "city": "Arlington, Virginia",
+        "count": 21,
+        "share": 0.8
+      },
+      {
+        "city": "Zaragoza, La Libertad Department",
+        "count": 20,
+        "share": 0.7
+      },
+      {
+        "city": "Philadelphia, Pennsylvania",
+        "count": 19,
+        "share": 0.7
+      },
+      {
+        "city": "Nuevo Cuscatlán, La Libertad Department",
+        "count": 19,
+        "share": 0.7
+      },
+      {
+        "city": "Panama City, Panamá Province",
+        "count": 18,
+        "share": 0.7
+      },
+      {
+        "city": "Carolina, Carolina",
+        "count": 15,
+        "share": 0.5
+      },
+      {
+        "city": "Tegucigalpa, Francisco Morazán Department",
+        "count": 14,
+        "share": 0.5
+      },
+      {
+        "city": "Caguas, Caguas",
+        "count": 13,
+        "share": 0.5
+      },
+      {
+        "city": "Mexico City, Distrito Federal",
+        "count": 13,
+        "share": 0.5
+      },
+      {
+        "city": "Alexandria, Virginia",
+        "count": 12,
+        "share": 0.4
+      },
+      {
+        "city": "Fort Worth, Texas",
+        "count": 12,
+        "share": 0.4
+      },
+      {
+        "city": "Usulután, Usulután Department",
+        "count": 12,
+        "share": 0.4
+      },
+      {
+        "city": "Ilopango, San Salvador Department",
+        "count": 12,
+        "share": 0.4
+      },
+      {
+        "city": "Ahuachapán, Ahuachapán Department",
+        "count": 11,
+        "share": 0.4
+      },
+      {
+        "city": "Vega Alta, Vega Alta",
+        "count": 11,
+        "share": 0.4
+      },
+      {
+        "city": "Sacramento, California",
+        "count": 11,
+        "share": 0.4
+      },
+      {
+        "city": "Miami, Florida",
+        "count": 11,
+        "share": 0.4
+      },
+      {
+        "city": "Conchagua, La Unión Department",
+        "count": 10,
+        "share": 0.4
+      },
+      {
+        "city": "Escalón, San Salvador Department",
+        "count": 10,
+        "share": 0.4
+      }
+    ],
+    "engaged_by_age": [
+      {
+        "age": "25-34",
+        "count": 1487,
+        "share": 51.3
+      },
+      {
+        "age": "18-24",
+        "count": 549,
+        "share": 18.9
+      },
+      {
+        "age": "35-44",
+        "count": 507,
+        "share": 17.5
+      },
+      {
+        "age": "45-54",
+        "count": 163,
+        "share": 5.6
+      },
+      {
+        "age": "13-17",
+        "count": 120,
+        "share": 4.1
+      },
+      {
+        "age": "55-64",
+        "count": 46,
+        "share": 1.6
+      },
+      {
+        "age": "65+",
+        "count": 27,
+        "share": 0.9
+      }
+    ],
+    "engaged_by_gender": [
+      {
+        "gender": "F",
+        "count": 1321,
+        "share": 45.6
+      },
+      {
+        "gender": "M",
+        "count": 1082,
+        "share": 37.3
+      },
+      {
+        "gender": "U",
+        "count": 496,
+        "share": 17.1
+      }
+    ],
+    "engaged_by_city": [
+      {
+        "city": "San Salvador, San Salvador Department",
+        "count": 179,
+        "share": 18.7
+      },
+      {
+        "city": "Austin, Texas",
+        "count": 175,
+        "share": 18.3
+      },
+      {
+        "city": "Houston, Texas",
+        "count": 51,
+        "share": 5.3
+      },
+      {
+        "city": "Santa Tecla, La Libertad Department",
+        "count": 45,
+        "share": 4.7
+      },
+      {
+        "city": "Los Angeles, California",
+        "count": 44,
+        "share": 4.6
+      },
+      {
+        "city": "San Juan, San Juan",
+        "count": 36,
+        "share": 3.8
+      },
+      {
+        "city": "New York, New York",
+        "count": 31,
+        "share": 3.2
+      },
+      {
+        "city": "Washington D.C., Washington, District of Columbia",
+        "count": 30,
+        "share": 3.1
+      },
+      {
+        "city": "Antiguo Cuscatlán, La Libertad Department",
+        "count": 27,
+        "share": 2.8
+      },
+      {
+        "city": "San Antonio, Texas",
+        "count": 25,
+        "share": 2.6
+      },
+      {
+        "city": "Round Rock, Texas",
+        "count": 17,
+        "share": 1.8
+      },
+      {
+        "city": "Dallas, Texas",
+        "count": 15,
+        "share": 1.6
+      },
+      {
+        "city": "Mexico City, Distrito Federal",
+        "count": 15,
+        "share": 1.6
+      },
+      {
+        "city": "Santiago, Santiago Metropolitan Region",
+        "count": 14,
+        "share": 1.5
+      },
+      {
+        "city": "Fort Worth, Texas",
+        "count": 12,
+        "share": 1.3
+      },
+      {
+        "city": "Cedar Park, Texas",
+        "count": 12,
+        "share": 1.3
+      },
+      {
+        "city": "Leander, Texas",
+        "count": 12,
+        "share": 1.3
+      },
+      {
+        "city": "Chicago, Illinois",
+        "count": 12,
+        "share": 1.3
+      },
+      {
+        "city": "Hutto, Texas",
+        "count": 11,
+        "share": 1.2
+      },
+      {
+        "city": "Carolina, Carolina",
+        "count": 11,
+        "share": 1.2
+      },
+      {
+        "city": "Phoenix, Arizona",
+        "count": 10,
+        "share": 1.0
+      },
+      {
+        "city": "Del Valle, Texas",
+        "count": 10,
+        "share": 1.0
+      },
+      {
+        "city": "Madrid, Comunidad de Madrid",
+        "count": 10,
+        "share": 1.0
+      },
+      {
+        "city": "Liberty Hill, Texas",
+        "count": 9,
+        "share": 0.9
+      },
+      {
+        "city": "Dessau, Texas",
+        "count": 9,
+        "share": 0.9
+      },
+      {
+        "city": "Philadelphia, Pennsylvania",
+        "count": 8,
+        "share": 0.8
+      },
+      {
+        "city": "Pflugerville, Texas",
+        "count": 8,
+        "share": 0.8
+      },
+      {
+        "city": "Mejicanos, San Salvador Department",
+        "count": 8,
+        "share": 0.8
+      },
+      {
+        "city": "Miami, Florida",
+        "count": 8,
+        "share": 0.8
+      },
+      {
+        "city": "Manor, Texas",
+        "count": 7,
+        "share": 0.7
+      },
+      {
+        "city": "Bakersfield, California",
+        "count": 7,
+        "share": 0.7
+      },
+      {
+        "city": "Baltimore, Maryland",
+        "count": 7,
+        "share": 0.7
+      },
+      {
+        "city": "Arlington, Virginia",
+        "count": 7,
+        "share": 0.7
+      },
+      {
+        "city": "Monterrey, Nuevo León",
+        "count": 7,
+        "share": 0.7
+      },
+      {
+        "city": "Bengaluru, Karnataka",
+        "count": 7,
+        "share": 0.7
+      },
+      {
+        "city": "Quito, Pichincha Province",
+        "count": 6,
+        "share": 0.6
+      },
+      {
+        "city": "Georgetown, Texas",
+        "count": 6,
+        "share": 0.6
+      },
+      {
+        "city": "Montreal, Quebec",
+        "count": 6,
+        "share": 0.6
+      },
+      {
+        "city": "Mustang Ridge, Texas",
+        "count": 6,
+        "share": 0.6
+      },
+      {
+        "city": "Dripping Springs, Texas",
+        "count": 6,
+        "share": 0.6
+      },
+      {
+        "city": "Santa Ana, Santa Ana Department",
+        "count": 6,
+        "share": 0.6
+      },
+      {
+        "city": "Guaynabo, Guaynabo",
+        "count": 6,
+        "share": 0.6
+      },
+      {
+        "city": "Tegucigalpa, Francisco Morazán Department",
+        "count": 6,
+        "share": 0.6
+      },
+      {
+        "city": "Guatemala City, Guatemala Department",
+        "count": 6,
+        "share": 0.6
+      },
+      {
+        "city": "Silver Spring, Maryland",
+        "count": 6,
+        "share": 0.6
+      }
+    ]
+  },
+  "campaigns": [
+    {
+      "brand": "Victoria's Secret",
+      "category": "events",
+      "en": "Fashion show coverage",
+      "es": "Cobertura del desfile",
+      "post_count": 4,
+      "first_posted": "2026-05-08T02:36:38+0000",
+      "last_posted": "2026-10-19T02:29:21+0000",
+      "platforms": [
+        "instagram"
+      ],
+      "id": "18121875160887469",
+      "permalink": "https://www.instagram.com/reel/DeqL5YbNz5f/",
+      "thumb": "thumbs/18121875160887469.jpg",
+      "video": "https://scontent-sea5-1.cdninstagram.com/o1/v/t16/f2/m84/AQMagRH8iGZ7KsBaIyne-bAvu5o9FTok-zZQd9GYRzfW27SgWRZg2wc6Tl-FFTGAaek43t-8aLEUylhCXMWUJW1i_3cV4J9ffiUhn6k.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ohc=VlHujUteVpEQ7kNvwFLs3_c&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQ0MjUwMzA1NDY4MDk5NywiYXNzZXRfYWdlX2RheXMiOjYzLCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6MTcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=36e074d6addd93b&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9EQzRDNTEzMkY0Qjk0MTkzODYxMTY5MEUwRTlDQ0QyMF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0EyQkExRjE2REUwMjQ0MDRCQzYyQzk5NkFEOUNEMTdGX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbKjsui3fyPBRUCKAJDMywXQDFMzMzMzM0YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=akgjn0iNiW0QMlupcWmU0A&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=Ux-DwH0gZ7jSvwQd6f5KLgOb2vvRVLVSGI31RG6WpPjHQpJzGKR32cjWQqy5BVEngwgIEKtNMCrfKf8A3WHfoKkauIMSxfjC710sV0lJKL3ndSznu9y6b13-rlfEwH56xExo&oh=00_AQXf7eiUuxtepHcdM4UUrisWJsmnrdq0yN4VNgPslbUthA&oe=6B2B6C5B",
+      "views": 175715,
+      "reach": 48915,
+      "likes": 7074,
+      "comments": 59,
+      "saves": 159,
+      "shares": 298,
+      "interactions": 3847,
+      "post_links": [
+        "https://www.instagram.com/reel/DeqL5YbNz5f/",
+        "https://www.instagram.com/reel/DdicmzjSTt2/",
+        "https://www.instagram.com/reel/DdiXNXKNuAV/",
+        "https://www.instagram.com/reel/DYD6MfTN3HP/"
+      ],
+      "platform": "instagram",
+      "embed": null
+    },
+    {
+      "brand": "PINK",
+      "category": "life",
+      "en": "Fashion partnership",
+      "es": "Colaboración de moda",
+      "post_count": 2,
+      "first_posted": "2026-10-19T02:29:21+0000",
+      "last_posted": "2026-11-11T06:05:27+0000",
+      "platforms": [
+        "instagram"
+      ],
+      "id": "18104935955035657",
+      "permalink": "https://www.instagram.com/reel/Dfly5X2ypHC/",
+      "thumb": "thumbs/18104935955035657.jpg",
+      "video": "https://scontent-sea5-1.cdninstagram.com/o1/v/t2/f2/m86/AQNO1aIy9-hYd2bXYQRD2M95bBduGWZ_azyvT50j9Vh0T3YUz72Lo36vPh0yvQnCeAckIHGs83qeeskKA1dR0XBfS4KReFj9BBkXQw8.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ohc=1XBjUeVImZYQ7kNvwFIIYAJ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjE4Mzg3MDAzMjUyNDkxMywiYXNzZXRfYWdlX2RheXMiOjQwLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MjUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=a5e44438e50b765d&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC85MTVBNDlBOTNFNTQ0QzU5ODQwNzJCMDgxMEIyQ0YzMl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzA0N0E2NkVCQjFCNjRDQTdCMEQ4NzhERUNFNjAyODA3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbi2bHY-43hBxUCKAJDMywXQDlu2RaHKwIYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=akgjn0iNiW0QMlupcWmU0A&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=UwAORGu-Lb64R013Cyw4prrTbuph-OJoZOxH-mLSBZ1uDEq7WVelWyGFnsXWQ1DEgGy3kRoxCaeWuzQ9wckVrWvqCwD7i_oIksmtSl6f9Hm_zSgCHhxb-25TBaSZxKTCghx8&oh=00_AQWQp1jrBNPORtlqD15DAGNnA2oa0xRlzoiRBlzzZL7VRg&oe=6B2B68CA",
+      "views": 129978,
+      "reach": 15432,
+      "likes": 4420,
+      "comments": 19,
+      "saves": 16,
+      "shares": 98,
+      "interactions": 731,
+      "post_links": [
+        "https://www.instagram.com/reel/DeqL5YbNz5f/",
+        "https://www.instagram.com/reel/Dfly5X2ypHC/"
+      ],
+      "platform": "instagram",
+      "embed": null
+    },
+    {
+      "brand": "ZEELOOL",
+      "category": "life",
+      "en": "Eyewear reel",
+      "es": "Reel de lentes",
+      "post_count": 15,
+      "first_posted": "2025-10-19T21:00:16+0000",
+      "last_posted": "2026-11-04T03:59:23+0000",
+      "platforms": [
+        "instagram"
+      ],
+      "id": "18060362084434756",
+      "permalink": "https://www.instagram.com/p/DQAU-VYkspy/",
+      "thumb": "thumbs/18060362084434756.jpg",
+      "video": null,
+      "views": 64985,
+      "reach": 22940,
+      "likes": 3804,
+      "comments": 221,
+      "saves": 76,
+      "shares": 46,
+      "interactions": 2635,
+      "post_links": [
+        "https://www.instagram.com/p/DQAU-VYkspy/",
+        "https://www.instagram.com/p/DRQixJZDaoi/",
+        "https://www.instagram.com/p/DU09YdAkXT2/",
+        "https://www.instagram.com/p/DadpLrviXz7/",
+        "https://www.instagram.com/p/DWVOZrdjRsE/",
+        "https://www.instagram.com/p/Dd2zrryjQnv/",
+        "https://www.instagram.com/p/DWnGp2gjYdd/",
+        "https://www.instagram.com/p/DfTjAfIDc8w/",
+        "https://www.instagram.com/p/DaleF4YiVN3/",
+        "https://www.instagram.com/p/DeNtHYpHJ-H/",
+        "https://www.instagram.com/reel/DaTDHapSEOy/",
+        "https://www.instagram.com/reel/Dd2ww69tTaL/",
+        "https://www.instagram.com/reel/Dd42KINBQ7Z/",
+        "https://www.instagram.com/reel/DWaBDX5jcrP/",
+        "https://www.instagram.com/reel/DfSahCgyoDI/"
+      ],
+      "platform": "instagram",
+      "embed": null
+    },
+    {
+      "brand": "Acqua Bistecca",
+      "category": "food",
+      "en": "Restaurant launch",
+      "es": "Lanzamiento de restaurante",
+      "post_count": 1,
+      "first_posted": "2025-12-16T03:19:07+0000",
+      "last_posted": "2025-12-16T03:19:07+0000",
+      "platforms": [
+        "instagram"
+      ],
+      "id": "18075678866218259",
+      "permalink": "https://www.instagram.com/reel/DSTxMCvDQcW/",
+      "thumb": "thumbs/18075678866218259.jpg",
+      "video": "https://scontent-sea5-1.cdninstagram.com/o1/v/t2/f2/m86/AQNA9XcwPIdUIuIXiKMt5t6WTYZFG7OkfG7hZpvIyR264pnYtsitnf0IZ1iDsERZ-w6LNAwL0ppqc19emQPXSLT1AY3qZ0GWYS4sZvk.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ohc=J6lbxvTNq5IQ7kNvwED3Mlt&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTEzOTgzMTQwMTU2NzQyNiwiYXNzZXRfYWdlX2RheXMiOjM3MCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjE1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=f01fa68ec8fddc24&_nc_vs=HBkcFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xODQzNDRFODc2NTlDODBEMEVDM0M0MEMzQTE1MzlBMV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmhNPa3PWqhgQVAigCQzMsF0Avu2RaHKwIGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=fTJbhzCGwuIdNZsxbjsSAg&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=Uz0U7-OovvEhDHsdBzEgUUilBPK2oqL1VOgEzvKDYRIDUArpkoBGHLAuPR_Nf4L9L-IEGfcCl86eTfcKOI3uxepObZx4UUMwhbXJnlLHvjNuoy3miw5mUEh363maKZjLUXBP&oh=00_AQUgXhSJqhtFaNrqkJR41UY4pThcYDZqr6U_FcWFaR6kTQ&oe=6B2B5A9A",
+      "views": 30542,
+      "reach": 19437,
+      "likes": 638,
+      "comments": 18,
+      "saves": 712,
+      "shares": 1219,
+      "interactions": 2610,
+      "post_links": [
+        "https://www.instagram.com/reel/DSTxMCvDQcW/"
+      ],
+      "platform": "instagram",
+      "embed": null
+    },
+    {
+      "brand": "Taqueria De Diez",
+      "category": "food",
+      "en": "Restaurant feature",
+      "es": "Reseña de restaurante",
+      "post_count": 1,
+      "first_posted": "2026-10-15T00:06:03+0000",
+      "last_posted": "2026-10-15T00:06:03+0000",
+      "platforms": [
+        "instagram"
+      ],
+      "id": "17957777805250744",
+      "permalink": "https://www.instagram.com/reel/DefnfMqN3wZ/",
+      "thumb": "thumbs/17957777805250744.jpg",
+      "video": null,
+      "views": 13414,
+      "reach": 9273,
+      "likes": 455,
+      "comments": 10,
+      "saves": 83,
+      "shares": 176,
+      "interactions": 733,
+      "post_links": [
+        "https://www.instagram.com/reel/DefnfMqN3wZ/"
+      ],
+      "platform": "instagram",
+      "embed": null
+    },
+    {
+      "brand": "Toastique",
+      "category": "food",
+      "en": "Spring menu",
+      "es": "Menú de primavera",
+      "post_count": 4,
+      "first_posted": "2026-03-05T14:00:14+0000",
+      "last_posted": "2026-08-23T19:20:41+0000",
+      "platforms": [
+        "instagram"
+      ],
+      "id": "18087359048164225",
+      "permalink": "https://www.instagram.com/reel/DVgVxCVDcPT/",
+      "thumb": "thumbs/18087359048164225.jpg",
+      "video": null,
+      "views": 9427,
+      "reach": 6519,
+      "likes": 271,
+      "comments": 69,
+      "saves": 17,
+      "shares": 21,
+      "interactions": 399,
+      "post_links": [
+        "https://www.instagram.com/reel/DVgVxCVDcPT/",
+        "https://www.instagram.com/reel/DbmHJ5UtFbD/",
+        "https://www.instagram.com/reel/DcZOBdqp5nR/",
+        "https://www.instagram.com/reel/DZ1cTmzNz_A/"
+      ],
+      "platform": "instagram",
+      "embed": null
+    },
+    {
+      "brand": "Skyscanner",
+      "category": "travel",
+      "en": "Travel storytelling",
+      "es": "Historia de viaje",
+      "post_count": 1,
+      "first_posted": "2026-03-19T02:20:17+0000",
+      "last_posted": "2026-03-19T02:20:17+0000",
+      "platforms": [
+        "instagram"
+      ],
+      "id": "17983039247809383",
+      "permalink": "https://www.instagram.com/reel/DWDINFQjW3D/",
+      "thumb": "thumbs/17983039247809383.jpg",
+      "video": null,
+      "views": 7577,
+      "reach": 4090,
+      "likes": 227,
+      "comments": 26,
+      "saves": 32,
+      "shares": 12,
+      "interactions": 305,
+      "post_links": [
+        "https://www.instagram.com/reel/DWDINFQjW3D/"
+      ],
+      "platform": "instagram",
+      "embed": null
+    },
+    {
+      "brand": "BT Artbox Nails",
+      "category": "beauty",
+      "en": "Nails",
+      "es": "Uñas",
+      "post_count": 2,
+      "first_posted": "2026-09-04T19:59:48+0000",
+      "last_posted": "2026-11-13T02:48:40+0000",
+      "platforms": [
+        "instagram"
+      ],
+      "id": "18118136990083707",
+      "permalink": "https://www.instagram.com/p/DfqmEcnDRZ-/",
+      "thumb": "thumbs/18118136990083707.jpg",
+      "video": null,
+      "views": 7381,
+      "reach": 4028,
+      "likes": 146,
+      "comments": 26,
+      "saves": 6,
+      "shares": 15,
+      "interactions": 199,
+      "post_links": [
+        "https://www.instagram.com/p/DfqmEcnDRZ-/",
+        "https://www.instagram.com/reel/Dc4MHuPJx0T/"
+      ],
+      "platform": "instagram",
+      "embed": null
+    },
+    {
+      "brand": "Ulta Beauty",
+      "category": "beauty",
+      "en": "Beauty partnership",
+      "es": "Colaboración de belleza",
+      "post_count": 3,
+      "first_posted": "2025-11-20T16:35:03+0000",
+      "last_posted": "2026-11-09T23:15:15+0000",
+      "platforms": [
+        "instagram"
+      ],
+      "id": "18032237948718450",
+      "permalink": "https://www.instagram.com/reel/DRSPnH-DaiH/",
+      "thumb": "thumbs/18032237948718450.jpg",
+      "video": null,
+      "views": 6581,
+      "reach": 3984,
+      "likes": 159,
+      "comments": 45,
+      "saves": 3,
+      "shares": 19,
+      "interactions": 236,
+      "post_links": [
+        "https://www.instagram.com/reel/DRSPnH-DaiH/",
+        "https://www.instagram.com/reel/DfifN12tptB/",
+        "https://www.instagram.com/reel/DcJ-1G_h3qY/"
+      ],
+      "platform": "instagram",
+      "embed": null
+    },
+    {
+      "brand": "Morphe",
+      "category": "beauty",
+      "en": "Lip combo reel",
+      "es": "Reel de combinación de labios",
+      "post_count": 2,
+      "first_posted": "2026-03-04T18:47:50+0000",
+      "last_posted": "2026-07-06T23:09:31+0000",
+      "platforms": [
+        "instagram"
+      ],
+      "id": "17916653913406307",
+      "permalink": "https://www.instagram.com/reel/DaeBzoWNwHo/",
+      "thumb": "thumbs/17916653913406307.jpg",
+      "video": null,
+      "views": 5818,
+      "reach": 3783,
+      "likes": 170,
+      "comments": 40,
+      "saves": 2,
+      "shares": 6,
+      "interactions": 226,
+      "post_links": [
+        "https://www.instagram.com/reel/DaeBzoWNwHo/",
+        "https://www.instagram.com/reel/DVeRr_fEWep/"
+      ],
+      "platform": "instagram",
+      "embed": null
+    },
+    {
+      "brand": "Batiste",
+      "category": "beauty",
+      "en": "Hair care",
+      "es": "Cuidado del cabello",
+      "post_count": 2,
+      "first_posted": "2026-08-17T21:16:31+0000",
+      "last_posted": "2026-11-09T23:15:15+0000",
+      "platforms": [
+        "instagram"
+      ],
+      "id": "18171782536474588",
+      "permalink": "https://www.instagram.com/reel/DfifN12tptB/",
+      "thumb": "thumbs/18171782536474588.jpg",
+      "video": "https://scontent-sea5-1.cdninstagram.com/o1/v/t2/f2/m86/AQP-l1-f9hqQVgIeDOASG827xPIEeUsHJd6JL1SNx5sEsRd7rViJYmagc3HXWhdC1ZuYttV1mKoctVJTUnXVne7MxR_kZcZAVoGJQto.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ohc=snu56GTfFWcQ7kNvwGb755O&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6OTgzMTk5Njc4MTk3ODYwLCJhc3NldF9hZ2VfZGF5cyI6NDEsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoyNiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=5ec9ba4a7064eda7&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8yMTY4RDc3MzZFRjg0MDM2OUFCMTg2NENFNzFBNzk1RF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzM4RjM5MUI2MjA1RTRGNkZCMUU2MTFCMTdFNUZGRjA3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbIwf-44I2_AxUCKAJDMywXQDpEGJN0vGoYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=akgjn0iNiW0QMlupcWmU0A&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=UwbH2GlSU6CwQghLl0Ylw7JBsVgfAwGR3AKLyyZUcxCvKr0jFRPTuCVzZKbxB6CRSAGocBIH5wOYDj9NhkYoTVbN0B9-j8VoYMjsFDoxrtlVyJALgiB5KbaKnHQXZgU0L0ar&oh=00_AQV8GqBTTcG-Rxltv9e7x6kiTmflIPD_iY0V8Lfblk4tjg&oe=6B2B6C15",
+      "views": 3903,
+      "reach": 2277,
+      "likes": 114,
+      "comments": 33,
+      "saves": 1,
+      "shares": 13,
+      "interactions": 167,
+      "post_links": [
+        "https://www.instagram.com/reel/DfifN12tptB/",
+        "https://www.instagram.com/reel/DcJ-1G_h3qY/"
+      ],
+      "platform": "instagram",
+      "embed": null
+    },
+    {
+      "brand": "Hotel Trinity",
+      "category": "hosp",
+      "en": "Hotel feature",
+      "es": "Reseña de hotel",
+      "post_count": 1,
+      "first_posted": "2026-11-07T05:02:14+0000",
+      "last_posted": "2026-11-07T05:02:14+0000",
+      "platforms": [
+        "instagram"
+      ],
+      "id": "17928999480429276",
+      "permalink": "https://www.instagram.com/reel/DfbYZ55NBRV/",
+      "thumb": "thumbs/17928999480429276.jpg",
+      "video": "https://scontent-sea5-1.cdninstagram.com/o1/v/t16/f2/m84/AQN_f1s7IXTnGBCHiX4zW6dVCwOyXANT4hw8azhNCEtVLJazaU6rvbltmECw3z-0uGG8PtItc7pUrkWGUGDL5UXkQd228Lt1TzMV5JU.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ohc=fKCUj3LUUNIQ7kNvwGzBXnz&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTEzMTUzNTg4OTcyODU3OCwiYXNzZXRfYWdlX2RheXMiOjQ0LCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6MTcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=2d570b216f0a460b&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC82ODlCQzhBMDg2MUE0QkJBQjYzNEU1OTg2MkE2MDVGOF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzU2NENCRTAzQTBEMTRFRTBCRDgzRjg0OTdFOUMzRDJFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaEkZCsh8iCBBUCKAJDMywXQDG7peNT988YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=akgjn0iNiW0QMlupcWmU0A&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U6aE8-d5DtImdIZZSytZKdIvvTfOLMfZYPM4LXGugiwCVO0OCh5qSuma5gGEpzImS5m4c4J3aumRzdi82WI8MLPSpG-ly8cGjo-v_tzFcDZ2wd-PsdXNNveGfDf3ddAwk1ip&oh=00_AQX2v3jdOh97mSO2bqY2JK0OHXHU5UXALZ75JpsmwiwYMw&oe=6B2B6F7B",
+      "views": 3787,
+      "reach": 2594,
+      "likes": 125,
+      "comments": 6,
+      "saves": 16,
+      "shares": 55,
+      "interactions": 209,
+      "post_links": [
+        "https://www.instagram.com/reel/DfbYZ55NBRV/"
+      ],
+      "platform": "instagram",
+      "embed": null
+    },
+    {
+      "brand": "Yacht Club ATX",
+      "category": "food",
+      "en": "Restaurant feature",
+      "es": "Reseña de restaurante",
+      "post_count": 1,
+      "first_posted": "2026-11-07T05:02:14+0000",
+      "last_posted": "2026-11-07T05:02:14+0000",
+      "platforms": [
+        "instagram"
+      ],
+      "id": "17928999480429276",
+      "permalink": "https://www.instagram.com/reel/DfbYZ55NBRV/",
+      "thumb": "thumbs/17928999480429276.jpg",
+      "video": "https://scontent-sea5-1.cdninstagram.com/o1/v/t16/f2/m84/AQN_f1s7IXTnGBCHiX4zW6dVCwOyXANT4hw8azhNCEtVLJazaU6rvbltmECw3z-0uGG8PtItc7pUrkWGUGDL5UXkQd228Lt1TzMV5JU.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ohc=fKCUj3LUUNIQ7kNvwGzBXnz&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTEzMTUzNTg4OTcyODU3OCwiYXNzZXRfYWdlX2RheXMiOjQ0LCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6MTcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=2d570b216f0a460b&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC82ODlCQzhBMDg2MUE0QkJBQjYzNEU1OTg2MkE2MDVGOF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzU2NENCRTAzQTBEMTRFRTBCRDgzRjg0OTdFOUMzRDJFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaEkZCsh8iCBBUCKAJDMywXQDG7peNT988YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=akgjn0iNiW0QMlupcWmU0A&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U6aE8-d5DtImdIZZSytZKdIvvTfOLMfZYPM4LXGugiwCVO0OCh5qSuma5gGEpzImS5m4c4J3aumRzdi82WI8MLPSpG-ly8cGjo-v_tzFcDZ2wd-PsdXNNveGfDf3ddAwk1ip&oh=00_AQX2v3jdOh97mSO2bqY2JK0OHXHU5UXALZ75JpsmwiwYMw&oe=6B2B6F7B",
+      "views": 3787,
+      "reach": 2594,
+      "likes": 125,
+      "comments": 6,
+      "saves": 16,
+      "shares": 55,
+      "interactions": 209,
+      "post_links": [
+        "https://www.instagram.com/reel/DfbYZ55NBRV/"
+      ],
+      "platform": "instagram",
+      "embed": null
+    },
+    {
+      "brand": "Estée Lauder",
+      "category": "beauty",
+      "en": "Skincare and makeup",
+      "es": "Cuidado de la piel y maquillaje",
+      "post_count": 2,
+      "first_posted": "2026-11-21T18:19:11+0000",
+      "last_posted": "2026-12-07T19:22:14+0000",
+      "platforms": [
+        "instagram"
+      ],
+      "id": "18121485004806955",
+      "permalink": "https://www.instagram.com/reel/DgqKN_lNDib/",
+      "thumb": "thumbs/18121485004806955.jpg",
+      "video": null,
+      "views": 3548,
+      "reach": 2126,
+      "likes": 104,
+      "comments": 33,
+      "saves": 7,
+      "shares": 10,
+      "interactions": 165,
+      "post_links": [
+        "https://www.instagram.com/reel/DgqKN_lNDib/",
+        "https://www.instagram.com/reel/DgA23hhyqBq/"
+      ],
+      "platform": "instagram",
+      "embed": null
+    },
+    {
+      "brand": "Cape Bottle Room",
+      "category": "food",
+      "en": "Restaurant feature",
+      "es": "Reseña de restaurante",
+      "post_count": 1,
+      "first_posted": "2026-11-23T22:10:48+0000",
+      "last_posted": "2026-11-23T22:10:48+0000",
+      "platforms": [
+        "instagram"
+      ],
+      "id": "18080841944732429",
+      "permalink": "https://www.instagram.com/reel/DgGa7DEt3Z1/",
+      "thumb": "thumbs/18080841944732429.jpg",
+      "video": null,
+      "views": 2769,
+      "reach": 2063,
+      "likes": 77,
+      "comments": 22,
+      "saves": 5,
+      "shares": 11,
+      "interactions": 122,
+      "post_links": [
+        "https://www.instagram.com/reel/DgGa7DEt3Z1/"
+      ],
+      "platform": "instagram",
+      "embed": null
+    },
+    {
+      "brand": "Jett's Pizza",
+      "category": "food",
+      "en": "Restaurant feature",
+      "es": "Reseña de restaurante",
+      "post_count": 1,
+      "first_posted": "2026-10-31T05:54:30+0000",
+      "last_posted": "2026-10-31T05:54:30+0000",
+      "platforms": [
+        "instagram"
+      ],
+      "id": "18132576590494319",
+      "permalink": "https://www.instagram.com/reel/DfJcmjsNiuX/",
+      "thumb": "thumbs/18132576590494319.jpg",
+      "video": null,
+      "views": 2753,
+      "reach": 1744,
+      "likes": 67,
+      "comments": 12,
+      "saves": 0,
+      "shares": 3,
+      "interactions": 87,
+      "post_links": [
+        "https://www.instagram.com/reel/DfJcmjsNiuX/"
+      ],
+      "platform": "instagram",
+      "embed": null
+    },
+    {
+      "brand": "Coco & Eve",
+      "category": "beauty",
+      "en": "Hair and body care",
+      "es": "Cuidado del cabello y cuerpo",
+      "post_count": 1,
+      "first_posted": "2026-11-19T19:09:29+0000",
+      "last_posted": "2026-11-19T19:09:29+0000",
+      "platforms": [
+        "instagram"
+      ],
+      "id": "18064354541534609",
+      "permalink": "https://www.instagram.com/reel/Df7y9M2ycvG/",
+      "thumb": "thumbs/18064354541534609.jpg",
+      "video": "https://scontent-sea5-1.cdninstagram.com/o1/v/t16/f2/m84/AQMIdSJBUmmCXViOLHz4Pcovbq-Ukk9WtAiY_Tyno7uV9FULITcqYqrC1c9onRP8zq1pRQGZ6atoQubrBcsORSIZ7dNHaJ1vL_X6TEU.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ohc=n9OGW2Dhw1kQ7kNvwHGqfnf&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQ4OTM3NTE2OTc4NjE4OSwiYXNzZXRfYWdlX2RheXMiOjMyLCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6MjEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=5e449ffafbd620b5&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC8yOTdERDZEOEI3ODM0Q0ExOTFDOUUxRTNCRDQ3MjZCOF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0UzREIzRkM4NDQ4RTRCRjdCMEJEMkY0QUREOUZGNEE4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaaxfXehaWlBRUCKAJDMywXQDVu2RaHKwIYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=akgjn0iNiW0QMlupcWmU0A&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U06UTvz7k2raG16IOEJKkr4aw6ewselJPeqikXTIC4Pxuoo--sZV0xjvmIj185anbDs7iPsfKoJFxsC7B0Obxai1lfV3tCSlpkOjZWBB-xmg8iMsnx4_MXgU259t18G830cQ&oh=00_AQVEYrG9prDMFM1W_993w2NdNkboqsBpdd6elXnzfsCRoA&oe=6B2B4C76",
+      "views": 1866,
+      "reach": 1115,
+      "likes": 43,
+      "comments": 19,
+      "saves": 3,
+      "shares": 2,
+      "interactions": 72,
+      "post_links": [
+        "https://www.instagram.com/reel/Df7y9M2ycvG/"
+      ],
+      "platform": "instagram",
+      "embed": null
+    },
+    {
+      "brand": "Mad Hippie",
+      "category": "beauty",
+      "en": "Skincare",
+      "es": "Cuidado de la piel",
+      "post_count": 1,
+      "first_posted": "2026-10-11T21:46:44+0000",
+      "last_posted": "2026-10-11T21:46:44+0000",
+      "platforms": [
+        "instagram"
+      ],
+      "id": "18139524118618324",
+      "permalink": "https://www.instagram.com/reel/DeXp5_wSfbZ/",
+      "thumb": "thumbs/18139524118618324.jpg",
+      "video": null,
+      "views": 1660,
+      "reach": 951,
+      "likes": 55,
+      "comments": 17,
+      "saves": 0,
+      "shares": 1,
+      "interactions": 79,
+      "post_links": [
+        "https://www.instagram.com/reel/DeXp5_wSfbZ/"
+      ],
+      "platform": "instagram",
+      "embed": null
+    },
+    {
+      "brand": "Bellissima Prosecco",
+      "category": "food",
+      "en": "Drinks partnership",
+      "es": "Colaboración de bebidas",
+      "post_count": 1,
+      "first_posted": "2026-11-18T01:30:09+0000",
+      "last_posted": "2026-11-18T01:30:09+0000",
+      "platforms": [
+        "instagram"
+      ],
+      "id": "18502059271107061",
+      "permalink": "https://www.instagram.com/reel/Df3UWoiNz80/",
+      "thumb": "thumbs/18502059271107061.jpg",
+      "video": null,
+      "views": 1531,
+      "reach": 966,
+      "likes": 33,
+      "comments": 11,
+      "saves": 0,
+      "shares": 0,
+      "interactions": 50,
+      "post_links": [
+        "https://www.instagram.com/reel/Df3UWoiNz80/"
+      ],
+      "platform": "instagram",
+      "embed": null
+    },
+    {
+      "brand": "H-E-B",
+      "category": "life",
+      "en": "Grocery partnership",
+      "es": "Colaboración de supermercado",
+      "post_count": 1,
+      "first_posted": "2026-11-18T01:30:09+0000",
+      "last_posted": "2026-11-18T01:30:09+0000",
+      "platforms": [
+        "instagram"
+      ],
+      "id": "18502059271107061",
+      "permalink": "https://www.instagram.com/reel/Df3UWoiNz80/",
+      "thumb": "thumbs/18502059271107061.jpg",
+      "video": null,
+      "views": 1531,
+      "reach": 966,
+      "likes": 33,
+      "comments": 11,
+      "saves": 0,
+      "shares": 0,
+      "interactions": 50,
+      "post_links": [
+        "https://www.instagram.com/reel/Df3UWoiNz80/"
+      ],
+      "platform": "instagram",
+      "embed": null
+    },
+    {
+      "brand": "Origen Fragrances",
+      "category": "beauty",
+      "en": "Fragrance",
+      "es": "Fragancia",
+      "post_count": 1,
+      "first_posted": "2026-11-18T07:13:35+0000",
+      "last_posted": "2026-11-18T07:13:35+0000",
+      "platforms": [
+        "instagram"
+      ],
+      "id": "18416785858092480",
+      "permalink": "https://www.instagram.com/reel/Df372k_Sx01/",
+      "thumb": "thumbs/18416785858092480.jpg",
+      "video": "https://scontent-sea5-1.cdninstagram.com/o1/v/t16/f2/m84/AQOPOyRdS8qgNUSj_TQcQYAvjdo86r1l5JcdBanqCMgwBnnluHi-TA9Mds3ZcsntufXzic2cu04w3825YsHD_zq6uKDLQP8RV5wjJM0.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ohc=akJCDy9F8IoQ7kNvwEUSB3X&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQ0ODYzNDk5MDE4OTQwNywiYXNzZXRfYWdlX2RheXMiOjMzLCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6MjAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=cd99d9164c34094a&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9CRjYxQTQ2OTQwQzc0MjE0OUY0NDAwMDgwQ0ZGMUM1NF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzIxQ0RFQ0JCQjE5MDQ1MEFCOTBEOTU1Njc5MTM2MjJDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa-7f7f0-GSBRUCKAJDMywXQDTEGJN0vGoYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=akgjn0iNiW0QMlupcWmU0A&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U8o7ifpDw1wakmyCMXhAvj5sYhABjMV3DlD0PW6g_vwQPwzl-lsKZE3Z6GajeJu9ferLltO30qX6KYXebeTH9at37uR8pP5jXD6HIfwTWAsFvEbBgnRTLZXj2k3DL8KB5E7d&oh=00_AQWmVBEQXrn3k_TsQNxMRKFnm7yqPJvTfWSDevX751LKbw&oe=6B2B519E",
+      "views": 1477,
+      "reach": 901,
+      "likes": 35,
+      "comments": 13,
+      "saves": 0,
+      "shares": 1,
+      "interactions": 54,
+      "post_links": [
+        "https://www.instagram.com/reel/Df372k_Sx01/"
+      ],
+      "platform": "instagram",
+      "embed": null
+    },
+    {
+      "brand": "JP's Pancake Company",
+      "category": "food",
+      "en": "Restaurant feature",
+      "es": "Reseña de restaurante",
+      "post_count": 1,
+      "first_posted": "2026-11-17T21:42:19+0000",
+      "last_posted": "2026-11-17T21:42:19+0000",
+      "platforms": [
+        "instagram"
+      ],
+      "id": "18158081461525635",
+      "permalink": "https://www.instagram.com/reel/Df265Zgyv2d/",
+      "thumb": "thumbs/18158081461525635.jpg",
+      "video": null,
+      "views": 1415,
+      "reach": 931,
+      "likes": 28,
+      "comments": 8,
+      "saves": 3,
+      "shares": 1,
+      "interactions": 42,
+      "post_links": [
+        "https://www.instagram.com/reel/Df265Zgyv2d/"
+      ],
+      "platform": "instagram",
+      "embed": null
+    }
+  ],
+  "campaigns_total_views": 344109,
+  "reels": {
+    "skincare": {
+      "count": 4,
+      "views": 6706,
+      "avg_views": 1676,
+      "engagement_pct": 1.08,
+      "platforms": {
+        "instagram": 4,
+        "tiktok": 0,
+        "youtube": 0
+      },
+      "items": [
+        {
+          "id": "18064354541534609",
+          "permalink": "https://www.instagram.com/reel/Df7y9M2ycvG/",
+          "thumb": "thumbs/18064354541534609.jpg",
+          "video": "https://scontent-sea5-1.cdninstagram.com/o1/v/t16/f2/m84/AQMIdSJBUmmCXViOLHz4Pcovbq-Ukk9WtAiY_Tyno7uV9FULITcqYqrC1c9onRP8zq1pRQGZ6atoQubrBcsORSIZ7dNHaJ1vL_X6TEU.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ohc=n9OGW2Dhw1kQ7kNvwHGqfnf&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQ4OTM3NTE2OTc4NjE4OSwiYXNzZXRfYWdlX2RheXMiOjMyLCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6MjEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=5e449ffafbd620b5&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC8yOTdERDZEOEI3ODM0Q0ExOTFDOUUxRTNCRDQ3MjZCOF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0UzREIzRkM4NDQ4RTRCRjdCMEJEMkY0QUREOUZGNEE4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaaxfXehaWlBRUCKAJDMywXQDVu2RaHKwIYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=akgjn0iNiW0QMlupcWmU0A&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U06UTvz7k2raG16IOEJKkr4aw6ewselJPeqikXTIC4Pxuoo--sZV0xjvmIj185anbDs7iPsfKoJFxsC7B0Obxai1lfV3tCSlpkOjZWBB-xmg8iMsnx4_MXgU259t18G830cQ&oh=00_AQVEYrG9prDMFM1W_993w2NdNkboqsBpdd6elXnzfsCRoA&oe=6B2B4C76",
+          "title": "I’ve seen this all over TikTok and now I get the hype 🥹✨ cocoandeve",
+          "views": 1866,
+          "likes": 43,
+          "comments": 19,
+          "posted": "2026-11-19T19:09:29+0000",
+          "type": "REELS",
+          "media_type": "VIDEO",
+          "caption": "I’ve seen this all over TikTok and now I get the hype 🥹✨ cocoandeve\n\n#cocoandevepartner #ad #SelfTanning #BeautyReels",
+          "picked": true,
+          "format": null,
+          "platform": "instagram",
+          "embed": null
+        },
+        {
+          "id": "18383260696300012",
+          "permalink": "https://www.instagram.com/reel/DeQZSElt7Xr/",
+          "thumb": "thumbs/18383260696300012.jpg",
+          "video": "https://scontent-sea5-1.cdninstagram.com/o1/v/t16/f2/m84/AQMWc6jYRvlENQ29IZsuQp6nMtao1Le5xOV6sjdvKFs49I8L_WltbjUy8hAV0LR-iXBECv2loVKaXH2tUSLAElDELJ5VNvRRCzBpC6E.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ohc=IPRMNV2JHfYQ7kNvwEUYf1T&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTA4ODY2OTUwMzk0ODU3OCwiYXNzZXRfYWdlX2RheXMiOjczLCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6MTgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=33d6839a8731694a&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC8wMTFFNTU1OTNBMzI0RDY0QURGMjU0MURFNzM4QzEzNV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0VEQ0EyMTJGOUY1RTQyQzY5MTVCOTE0RjM5ODcyOTc0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbEnPzw84jvAxUCKAJDMywXQDJu2RaHKwIYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=akgjn0iNiW0QMlupcWmU0A&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U_wx2qzFFtkH9rJ2c84EYuTexzothcc6bdFxPI3VcZtoPuoSOZX_CcIeoY139AFey6AtEracOJmb7y4DfdcvcMh2F-5DUfZDpQxuhR7NOJGWMqsxN-IuS2AAjLx5yU8LO4MR&oh=00_AQVQKsNG5bJUwm723X8DdAf9jQYOESjpC9mX5EbnSGkAFw&oe=6B2B56CA",
+          "title": "My favorite thing right now? My nighttime routine 🤍 skinbetter ",
+          "views": 1779,
+          "likes": 42,
+          "comments": 14,
+          "posted": "2026-10-09T02:06:28+0000",
+          "type": "REELS",
+          "media_type": "VIDEO",
+          "caption": "My favorite thing right now? My nighttime routine 🤍 skinbetter \n\n#skinbettersciencepartner #Lorealistar #AlphaRetRitual",
+          "picked": true,
+          "format": null,
+          "platform": "instagram",
+          "embed": null
+        },
+        {
+          "id": "18184248796413058",
+          "permalink": "https://www.instagram.com/reel/Dc_b_KkSAaZ/",
+          "thumb": "thumbs/18184248796413058.jpg",
+          "video": null,
+          "title": "Glowy skin starts with good skin prep ✨ firstaidbeauty",
+          "views": 1531,
+          "likes": 39,
+          "comments": 14,
+          "posted": "2026-09-07T15:38:18+0000",
+          "type": "REELS",
+          "media_type": "VIDEO",
+          "caption": "Glowy skin starts with good skin prep ✨ firstaidbeauty\n\n#FirstAidBeauty #GlowySkin #Skincare",
+          "picked": true,
+          "format": null,
+          "platform": "instagram",
+          "embed": null
+        },
+        {
+          "id": "17979391364917270",
+          "permalink": "https://www.instagram.com/reel/DexmdiTtMzk/",
+          "thumb": "thumbs/17979391364917270.jpg",
+          "video": "https://scontent-sea5-1.cdninstagram.com/o1/v/t2/f2/m86/AQPplfAKaN48RmgZZJWYdjODcbko2R6dLGrfXPbZbWbw2Vzxhbcu3NPYpR59X2mmL_fHGDCyUaFnaFCbtwRUkIQeNOblvrW8a-llCmQ.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ohc=JX1XHz9_utcQ7kNvwGlnyEG&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTg4MjYwMzQ4MzExNDk1MywiYXNzZXRfYWdlX2RheXMiOjYwLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MjIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=986457c3bbb47575&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC80QzA3QkQ0QjJCRUU0MzYzOEFDM0UzNkYzNDY0QTY3N192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0IyRjdEOEQwQ0ZGMzQ1NENBQ0EzN0UzRDk0QUJDOTgwX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaSt-n9-I3YBhUCKAJDMywXQDbMzMzMzM0YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=akgjn0iNiW0QMlupcWmU0A&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U3wQ3K0vqhxO02DrPutMWtgRVCW-Tza9hpd0SYOC2KGEuewzIo6530RiKqA1q0gU3VIWny440-yDwZoWvn_ASKFcgOp1cxSjVfC6uYHrMMTmpwBoH_zR13Zz4OhH113bhFEK&oh=00_AQV3CqQgU09W6oxsJCMcRUN_zcgz9iveVmU3AlHQKwbIqA&oe=6B2B625F",
+          "title": "#AD Staying committed to keeping my skin moisturized all season long 🤎✨ #aveenopartner ave",
+          "views": 1530,
+          "likes": 30,
+          "comments": 23,
+          "posted": "2026-10-21T23:50:02+0000",
+          "type": "REELS",
+          "media_type": "VIDEO",
+          "caption": "#AD Staying committed to keeping my skin moisturized all season long 🤎✨ #aveenopartner aveenous cvspharmacy",
+          "picked": true,
+          "format": null,
+          "platform": "instagram",
+          "embed": null
+        }
+      ]
+    },
+    "haircare": {
+      "count": 2,
+      "views": 3903,
+      "avg_views": 1952,
+      "engagement_pct": 1.46,
+      "platforms": {
+        "instagram": 2,
+        "tiktok": 0,
+        "youtube": 0
+      },
+      "items": [
+        {
+          "id": "18171782536474588",
+          "permalink": "https://www.instagram.com/reel/DfifN12tptB/",
+          "thumb": "thumbs/18171782536474588.jpg",
+          "video": "https://scontent-sea5-1.cdninstagram.com/o1/v/t2/f2/m86/AQP-l1-f9hqQVgIeDOASG827xPIEeUsHJd6JL1SNx5sEsRd7rViJYmagc3HXWhdC1ZuYttV1mKoctVJTUnXVne7MxR_kZcZAVoGJQto.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ohc=snu56GTfFWcQ7kNvwGb755O&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6OTgzMTk5Njc4MTk3ODYwLCJhc3NldF9hZ2VfZGF5cyI6NDEsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoyNiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=5ec9ba4a7064eda7&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8yMTY4RDc3MzZFRjg0MDM2OUFCMTg2NENFNzFBNzk1RF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzM4RjM5MUI2MjA1RTRGNkZCMUU2MTFCMTdFNUZGRjA3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbIwf-44I2_AxUCKAJDMywXQDpEGJN0vGoYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=akgjn0iNiW0QMlupcWmU0A&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=UwbH2GlSU6CwQghLl0Ylw7JBsVgfAwGR3AKLyyZUcxCvKr0jFRPTuCVzZKbxB6CRSAGocBIH5wOYDj9NhkYoTVbN0B9-j8VoYMjsFDoxrtlVyJALgiB5KbaKnHQXZgU0L0ar&oh=00_AQV8GqBTTcG-Rxltv9e7x6kiTmflIPD_iY0V8Lfblk4tjg&oe=6B2B6C15",
+          "title": "Keep Batiste_US on hand for quick refreshes between all the holiday plans🩵❤️",
+          "views": 2139,
+          "likes": 67,
+          "comments": 21,
+          "posted": "2026-11-09T23:15:15+0000",
+          "type": "REELS",
+          "media_type": "VIDEO",
+          "caption": "Keep Batiste_US on hand for quick refreshes between all the holiday plans🩵❤️\nShop your favorites at UltaBeauty! #batistepartner",
+          "picked": true,
+          "format": "problem_solution",
+          "platform": "instagram",
+          "embed": null
+        },
+        {
+          "id": "18144773077533087",
+          "permalink": "https://www.instagram.com/reel/DcJ-1G_h3qY/",
+          "thumb": "thumbs/18144773077533087.jpg",
+          "video": null,
+          "title": "My hair hack for cleaner-looking hair and extra volume between wash days ✨🤍 Available in-s",
+          "views": 1764,
+          "likes": 47,
+          "comments": 12,
+          "posted": "2026-08-17T21:16:31+0000",
+          "type": "REELS",
+          "media_type": "VIDEO",
+          "caption": "My hair hack for cleaner-looking hair and extra volume between wash days ✨🤍 Available in-store at UltaBeauty!\n#BatistePartner batiste_us",
+          "picked": true,
+          "format": null,
+          "platform": "instagram",
+          "embed": null
+        }
+      ]
+    },
+    "makeup": {
+      "count": 6,
+      "views": 14596,
+      "avg_views": 2433,
+      "engagement_pct": 1.58,
+      "platforms": {
+        "instagram": 6,
+        "tiktok": 0,
+        "youtube": 0
+      },
+      "items": [
+        {
+          "id": "18019594412908947",
+          "permalink": "https://www.instagram.com/reel/Dbq5hXNJbJZ/",
+          "thumb": "thumbs/18019594412908947.jpg",
+          "video": null,
+          "title": "The easiest way to get salon-looking lashes at home it🫶🏼 natural look. Use my code LL26",
+          "views": 3186,
+          "likes": 95,
+          "comments": 8,
+          "posted": "2026-08-05T19:33:19+0000",
+          "type": "REELS",
+          "media_type": "VIDEO",
+          "caption": "The easiest way to get salon-looking lashes at home it🫶🏼 natural look. Use my code LL26\nfor a discount\n#LashesAtHome #DIYLashextensions\n#LashTutorial #NaturalLashes",
+          "picked": true,
+          "format": null,
+          "platform": "instagram",
+          "embed": null
+        },
+        {
+          "id": "18087291920597136",
+          "permalink": "https://www.instagram.com/reel/DW0AAEzja1o/",
+          "thumb": "thumbs/18087291920597136.jpg",
+          "video": "https://scontent-sea5-2.cdninstagram.com/o1/v/t2/f2/m86/AQNXLveskDgw5y9Rno-79ZDsLlyzBR5izFxcYTpI-AUMmxppNYbWLB3NkYApj6hGquapu2wKRnJkQnx951BMvY7AOWd3o4J3Ww6nSuw.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_ohc=fL16tf5Ljb4Q7kNvwEZ0Gdg&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuMzYwLmRhc2hfYmFzZWxpbmVfM192MSIsInhwdl9hc3NldF9pZCI6MTc4NjE1NTQxNTU2MjE5MzgsImFzc2V0X2FnZV9kYXlzIjoyNTgsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxNSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=3969ce6e7439a698&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9FRDQ2RjdDMTVFRUQwMjAwM0E5MDlCNEREQTlDMkFCQ192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzVFNEU3Rjc3MkI2RDRDMTEwRkU4NTQ4Q0YyMTBBQjg2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbkuKjppL-6PxUCKAJDMywXQC5U_fO2RaIYEmRhc2hfYmFzZWxpbmVfM192MREAdf4HZeadAQA&_nc_gid=fTJbhzCGwuIdNZsxbjsSAg&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U97CQ-QUL6-2iKzAXZxlsIEXVLRtdm8Fu23XvW2TpY4A9BJClEv07nXwwWHtbLqw4F2ozvQZUOd_Tv1hPSOs45N0V43EWesJ4rnX0k8TkYGh2g2KQvZFCiOG3eBkdsqeOwoA&oh=00_AQXPMEofFlk-5R6HSLDUhwjKtUl3_Ona1iJ99NMQlMD2vQ&oe=6B2B68F9",
+          "title": "Libre ❤️‍🔥",
+          "views": 3181,
+          "likes": 91,
+          "comments": 25,
+          "posted": "2026-04-07T01:46:10+0000",
+          "type": "REELS",
+          "media_type": "VIDEO",
+          "caption": "Libre ❤️‍🔥\nyslbeauty \n#YSLBeauty #YSLLibre",
+          "picked": true,
+          "format": null,
+          "platform": "instagram",
+          "embed": null
+        },
+        {
+          "id": "17916653913406307",
+          "permalink": "https://www.instagram.com/reel/DaeBzoWNwHo/",
+          "thumb": "thumbs/17916653913406307.jpg",
+          "video": null,
+          "title": "Totally💌🤍 soulmatte lip liner, shade: Other half🤎 by morphebrushes #MorpheArtistryCollecti",
+          "views": 3044,
+          "likes": 87,
+          "comments": 12,
+          "posted": "2026-07-06T23:09:31+0000",
+          "type": "REELS",
+          "media_type": "VIDEO",
+          "caption": "Totally💌🤍 soulmatte lip liner, shade: Other half🤎 by morphebrushes #MorpheArtistryCollective #MorpheBabe #ShowYourMorphe",
+          "picked": true,
+          "format": null,
+          "platform": "instagram",
+          "embed": null
+        },
+        {
+          "id": "17873932767567843",
+          "permalink": "https://www.instagram.com/reel/Dc2f08aN10K/",
+          "thumb": "thumbs/17873932767567843.jpg",
+          "video": null,
+          "title": "Loving easy blur hudabeauty 🌸🤍 #hudabeauties #hudabeauty #ad",
+          "views": 2244,
+          "likes": 48,
+          "comments": 12,
+          "posted": "2026-09-04T04:14:04+0000",
+          "type": "REELS",
+          "media_type": "VIDEO",
+          "caption": "Loving easy blur hudabeauty 🌸🤍 #hudabeauties #hudabeauty #ad",
+          "picked": true,
+          "format": null,
+          "platform": "instagram",
+          "embed": null
+        },
+        {
+          "id": "18416785858092480",
+          "permalink": "https://www.instagram.com/reel/Df372k_Sx01/",
+          "thumb": "thumbs/18416785858092480.jpg",
+          "video": "https://scontent-sea5-1.cdninstagram.com/o1/v/t16/f2/m84/AQOPOyRdS8qgNUSj_TQcQYAvjdo86r1l5JcdBanqCMgwBnnluHi-TA9Mds3ZcsntufXzic2cu04w3825YsHD_zq6uKDLQP8RV5wjJM0.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ohc=akJCDy9F8IoQ7kNvwEUSB3X&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQ0ODYzNDk5MDE4OTQwNywiYXNzZXRfYWdlX2RheXMiOjMzLCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6MjAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=cd99d9164c34094a&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9CRjYxQTQ2OTQwQzc0MjE0OUY0NDAwMDgwQ0ZGMUM1NF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzIxQ0RFQ0JCQjE5MDQ1MEFCOTBEOTU1Njc5MTM2MjJDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa-7f7f0-GSBRUCKAJDMywXQDTEGJN0vGoYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=akgjn0iNiW0QMlupcWmU0A&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U8o7ifpDw1wakmyCMXhAvj5sYhABjMV3DlD0PW6g_vwQPwzl-lsKZE3Z6GajeJu9ferLltO30qX6KYXebeTH9at37uR8pP5jXD6HIfwTWAsFvEbBgnRTLZXj2k3DL8KB5E7d&oh=00_AQWmVBEQXrn3k_TsQNxMRKFnm7yqPJvTfWSDevX751LKbw&oe=6B2B519E",
+          "title": "My new favorite scents origenfragrances 🤍✨ Find them at Walmart! 🛍️ ",
+          "views": 1477,
+          "likes": 35,
+          "comments": 13,
+          "posted": "2026-11-18T07:13:35+0000",
+          "type": "REELS",
+          "media_type": "VIDEO",
+          "caption": "My new favorite scents origenfragrances 🤍✨ Find them at Walmart! 🛍️ \n\n #OrigenFragrances #Holiday #gifted",
+          "picked": true,
+          "format": null,
+          "platform": "instagram",
+          "embed": null
+        },
+        {
+          "id": "17998419165062521",
+          "permalink": "https://www.instagram.com/reel/DgA23hhyqBq/",
+          "thumb": "thumbs/17998419165062521.jpg",
+          "video": null,
+          "title": "The iconic Double Wear foundation just got a new formula and I had to try it!🌸💖",
+          "views": 1464,
+          "likes": 44,
+          "comments": 14,
+          "posted": "2026-11-21T18:19:11+0000",
+          "type": "REELS",
+          "media_type": "VIDEO",
+          "caption": "The iconic Double Wear foundation just got a new formula and I had to try it!🌸💖\nesteelauder communityxseen\n#EsteeLauder #GiftedByEsteeLauder #DoubleWear #MadeForMore #communityxseen",
+          "picked": true,
+          "format": null,
+          "platform": "instagram",
+          "embed": null
+        }
+      ]
+    },
+    "travel": {
+      "count": 5,
+      "views": 74912,
+      "avg_views": 14982,
+      "engagement_pct": 24.68,
+      "platforms": {
+        "instagram": 5,
+        "tiktok": 0,
+        "youtube": 0
+      },
+      "items": [
+        {
+          "id": "17951599959070327",
+          "permalink": "https://www.instagram.com/reel/DTePdzNDXYq/",
+          "thumb": "thumbs/17951599959070327.jpg",
+          "video": null,
+          "title": "Amooo enseñar lo bonito que es mi pulgarcito🇸🇻💖",
+          "views": 45721,
+          "likes": 3210,
+          "comments": 25,
+          "posted": "2026-01-14T01:25:42+0000",
+          "type": "REELS",
+          "media_type": "VIDEO",
+          "caption": "Amooo enseñar lo bonito que es mi pulgarcito🇸🇻💖\n\nEl Salvador travel guide 🇸🇻✨\n📍 La Garza – Playa Shalpa lagarzahostel \n📍 Lago de Coatepeque (Cardedeu lake front) cardedeuhotels \n📍 Airbnb en Costa del Sol\n📍 Hiking Volcán Ilamatepec 🌋\n📍 Ruta de las Flores + montar a caballo 🌸🐎\n\nSave this for your next trip ✈️💾",
+          "picked": true,
+          "format": "experience",
+          "platform": "instagram",
+          "embed": null
+        },
+        {
+          "id": "18355447723080767",
+          "permalink": "https://www.instagram.com/reel/DNY_pnOSnea/",
+          "thumb": "thumbs/18355447723080767.jpg",
+          "video": "https://scontent-sea5-1.cdninstagram.com/o1/v/t2/f2/m367/AQPRLbaeinCBzij0wyZAnAL-Vr3WjHtGBnWAtrLIhPL83dGnm792fjDw5V9KF85XSnbOCb0UWnokk3pQ8CiabF_ybBDsEOWCf2SvioI.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ohc=jo2z7HgtPzYQ7kNvwGG5L1W&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTI2ODM4MDAxODA4NzkxMiwiYXNzZXRfYWdlX2RheXMiOjQ5MiwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjU0LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=71c12fc77702ac8e&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC81REQ2RjIxQjg3NjU0NzFCOTAzNTM4NjQ1NTUxQ0I2RF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYRmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8zMTcwMzQwMzIzMTM5ODE2XzE2ODU5NTc4Mjg0MDc5NTExOC5tcDQVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAm0N_YxrflwAQVAigCQzMsF0BLIgxJul41GBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=fTJbhzCGwuIdNZsxbjsSAg&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=Uy72gK5xOsiblqiS7ti0vbvJA4KEP6EH0zTf2CD1cmmozXBLw9PsSMqxjyTDmlSjgQ7PqakvkZs9ZNMAbyXANqGtoEvo9sRBnPwusXpO54iqQnpo0Q3u4OYDmy_crDEXTMTu&oh=00_AQX85TZkHGHx8ZAftUE7OWIWS-Iilc6FGPujmtm_6aIv8A&oe=6B2F5781",
+          "title": "Una las experiencias mas increíbles😭💖🐘",
+          "views": 9900,
+          "likes": 270,
+          "comments": 52,
+          "posted": "2025-08-15T21:25:41+0000",
+          "type": "REELS",
+          "media_type": "VIDEO",
+          "caption": "Una las experiencias mas increíbles😭💖🐘\n\n#travel #ethicalsanctuary #elephants #thailand",
+          "picked": true,
+          "format": "experience",
+          "platform": "instagram",
+          "embed": null
+        },
+        {
+          "id": "18073954103322987",
+          "permalink": "https://www.instagram.com/reel/DO9xLaADTvm/",
+          "thumb": "thumbs/18073954103322987.jpg",
+          "video": null,
+          "title": "A dream💖",
+          "views": 7634,
+          "likes": 369,
+          "comments": 82,
+          "posted": "2025-09-24T00:41:26+0000",
+          "type": "REELS",
+          "media_type": "VIDEO",
+          "caption": "A dream💖\n\n#travelling #thailand #travelgram",
+          "picked": true,
+          "format": "experience",
+          "platform": "instagram",
+          "embed": null
+        },
+        {
+          "id": "17983039247809383",
+          "permalink": "https://www.instagram.com/reel/DWDINFQjW3D/",
+          "thumb": "thumbs/17983039247809383.jpg",
+          "video": null,
+          "title": "Always looking for cheap flights🩷🫶🏼",
+          "views": 7577,
+          "likes": 227,
+          "comments": 26,
+          "posted": "2026-03-19T02:20:17+0000",
+          "type": "REELS",
+          "media_type": "VIDEO",
+          "caption": "Always looking for cheap flights🩷🫶🏼\nskyscanner has been my go-to for comparing prices and planning smarter trips.\n\n#dc #travel #hacks #cheapflights",
+          "picked": true,
+          "format": null,
+          "platform": "instagram",
+          "embed": null
+        },
+        {
+          "id": "18018395819754718",
+          "permalink": "https://www.instagram.com/reel/DNT6sDfyXhA/",
+          "thumb": "thumbs/18018395819754718.jpg",
+          "video": null,
+          "title": "Can’t believe I saw this beauty🥺✨ ",
+          "views": 4080,
+          "likes": 134,
+          "comments": 13,
+          "posted": "2025-08-13T22:03:37+0000",
+          "type": "REELS",
+          "media_type": "VIDEO",
+          "caption": "Can’t believe I saw this beauty🥺✨ \n\n#phiphiislands #travel #thailand",
+          "picked": true,
+          "format": "experience",
+          "platform": "instagram",
+          "embed": null
+        }
+      ]
+    },
+    "hospitality": {
+      "count": 17,
+      "views": 79753,
+      "avg_views": 4691,
+      "engagement_pct": 4.82,
+      "platforms": {
+        "instagram": 17,
+        "tiktok": 0,
+        "youtube": 0
+      },
+      "items": [
+        {
+          "id": "18075678866218259",
+          "permalink": "https://www.instagram.com/reel/DSTxMCvDQcW/",
+          "thumb": "thumbs/18075678866218259.jpg",
+          "video": "https://scontent-sea5-1.cdninstagram.com/o1/v/t2/f2/m86/AQNA9XcwPIdUIuIXiKMt5t6WTYZFG7OkfG7hZpvIyR264pnYtsitnf0IZ1iDsERZ-w6LNAwL0ppqc19emQPXSLT1AY3qZ0GWYS4sZvk.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ohc=J6lbxvTNq5IQ7kNvwED3Mlt&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTEzOTgzMTQwMTU2NzQyNiwiYXNzZXRfYWdlX2RheXMiOjM3MCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjE1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=f01fa68ec8fddc24&_nc_vs=HBkcFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xODQzNDRFODc2NTlDODBEMEVDM0M0MEMzQTE1MzlBMV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmhNPa3PWqhgQVAigCQzMsF0Avu2RaHKwIGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=fTJbhzCGwuIdNZsxbjsSAg&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=Uz0U7-OovvEhDHsdBzEgUUilBPK2oqL1VOgEzvKDYRIDUArpkoBGHLAuPR_Nf4L9L-IEGfcCl86eTfcKOI3uxepObZx4UUMwhbXJnlLHvjNuoy3miw5mUEh363maKZjLUXBP&oh=00_AQUgXhSJqhtFaNrqkJR41UY4pThcYDZqr6U_FcWFaR6kTQ&oe=6B2B5A9A",
+          "title": "Dinner & Yap🍝🥂",
+          "views": 30542,
+          "likes": 638,
+          "comments": 18,
+          "posted": "2025-12-16T03:19:07+0000",
+          "type": "REELS",
+          "media_type": "VIDEO",
+          "caption": "Dinner & Yap🍝🥂\n📍Aqua Bistecca, DC\n#crestaurants #dcdining #dmvfoodie #dmv #acquabistecca",
+          "picked": false,
+          "format": null,
+          "platform": "instagram",
+          "embed": null
+        },
+        {
+          "id": "17957777805250744",
+          "permalink": "https://www.instagram.com/reel/DefnfMqN3wZ/",
+          "thumb": "thumbs/17957777805250744.jpg",
+          "video": null,
+          "title": "Taquería de diez ya tiene nueva ubicación en Austin 🌮✨",
+          "views": 13414,
+          "likes": 455,
+          "comments": 10,
+          "posted": "2026-10-15T00:06:03+0000",
+          "type": "REELS",
+          "media_type": "VIDEO",
+          "caption": "Taquería de diez ya tiene nueva ubicación en Austin 🌮✨\n\n📍3023 Guadalupe St\n\n#TaqueriaDediez #AustinEats #AustinFoodie #Tacos",
+          "picked": true,
+          "format": null,
+          "platform": "instagram",
+          "embed": null
+        },
+        {
+          "id": "17928999480429276",
+          "permalink": "https://www.instagram.com/reel/DfbYZ55NBRV/",
+          "thumb": "thumbs/17928999480429276.jpg",
+          "video": "https://scontent-sea5-1.cdninstagram.com/o1/v/t16/f2/m84/AQN_f1s7IXTnGBCHiX4zW6dVCwOyXANT4hw8azhNCEtVLJazaU6rvbltmECw3z-0uGG8PtItc7pUrkWGUGDL5UXkQd228Lt1TzMV5JU.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ohc=fKCUj3LUUNIQ7kNvwGzBXnz&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTEzMTUzNTg4OTcyODU3OCwiYXNzZXRfYWdlX2RheXMiOjQ0LCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6MTcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=2d570b216f0a460b&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC82ODlCQzhBMDg2MUE0QkJBQjYzNEU1OTg2MkE2MDVGOF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzU2NENCRTAzQTBEMTRFRTBCRDgzRjg0OTdFOUMzRDJFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaEkZCsh8iCBBUCKAJDMywXQDG7peNT988YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=akgjn0iNiW0QMlupcWmU0A&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U6aE8-d5DtImdIZZSytZKdIvvTfOLMfZYPM4LXGugiwCVO0OCh5qSuma5gGEpzImS5m4c4J3aumRzdi82WI8MLPSpG-ly8cGjo-v_tzFcDZ2wd-PsdXNNveGfDf3ddAwk1ip&oh=00_AQX2v3jdOh97mSO2bqY2JK0OHXHU5UXALZ75JpsmwiwYMw&oe=6B2B6F7B",
+          "title": "Austin’s newest seafood spot is now open at hoteltrinityatx 🦪✨ Seafood, caviar, and more a",
+          "views": 3787,
+          "likes": 125,
+          "comments": 6,
+          "posted": "2026-11-07T05:02:14+0000",
+          "type": "REELS",
+          "media_type": "VIDEO",
+          "caption": "Austin’s newest seafood spot is now open at hoteltrinityatx 🦪✨ Seafood, caviar, and more at yachtclubatx \n📍 311 E. Fifth Street\n\n#austin #austinfoodie #seafood",
+          "picked": false,
+          "format": null,
+          "platform": "instagram",
+          "embed": null
+        },
+        {
+          "id": "18087359048164225",
+          "permalink": "https://www.instagram.com/reel/DVgVxCVDcPT/",
+          "thumb": "thumbs/18087359048164225.jpg",
+          "video": null,
+          "title": "Trying the new Spring Menu at toastique 🌸",
+          "views": 3662,
+          "likes": 86,
+          "comments": 9,
+          "posted": "2026-03-05T14:00:14+0000",
+          "type": "REELS",
+          "media_type": "VIDEO",
+          "caption": "Trying the new Spring Menu at toastique 🌸\n\n#Toastique #DCBrunch #foodie #UnionMarketDC #SpringMenu",
+          "picked": false,
+          "format": null,
+          "platform": "instagram",
+          "embed": null
+        },
+        {
+          "id": "18063567140633086",
+          "permalink": "https://www.instagram.com/reel/DSJcN75DZoa/",
+          "thumb": "thumbs/18063567140633086.jpg",
+          "video": null,
+          "title": "My favorite time of the year 🎄✨",
+          "views": 3475,
+          "likes": 78,
+          "comments": 11,
+          "posted": "2025-12-12T03:03:58+0000",
+          "type": "REELS",
+          "media_type": "VIDEO",
+          "caption": "My favorite time of the year 🎄✨\nThese are some Christmas plans I’ve absolutely loved around the DMV:\n• Dirty Habit Winter Chalet – cozy drinks & winter vibes ❄️\n• Dupont Circle Holiday Market – festive shopping & local gifts 🎁 you can get yummy s’mores too 🍫\n• DowntownDC Holiday Market – classic Christmas market stroll ✨\n• ICE! at Gaylord National – ice sculptures & holiday magic 🧊\n\n#ChristmasInDMV #DMVChristmas #ChristmasVibes #HolidaySeason #WashingtonDC #DCEvents #DMVLife #WinterInDC #ChristmasPlans #HolidayMagic",
+          "picked": false,
+          "format": null,
+          "platform": "instagram",
+          "embed": null
+        },
+        {
+          "id": "17994583095031757",
+          "permalink": "https://www.instagram.com/reel/Dd0LcHJN75s/",
+          "thumb": "thumbs/17994583095031757.jpg",
+          "video": null,
+          "title": "A happy hour deal worth checking out: Industry has $2 tacos, rum punch, and beer drafts ev",
+          "views": 2975,
+          "likes": 56,
+          "comments": 15,
+          "posted": "2026-09-28T03:09:36+0000",
+          "type": "REELS",
+          "media_type": "VIDEO",
+          "caption": "A happy hour deal worth checking out: Industry has $2 tacos, rum punch, and beer drafts every Thursday and Friday from 2–6 PM 🌮🍹\n\n#AustinHappyHour #AustinEats #EastAustin #atxfoodie",
+          "picked": false,
+          "format": null,
+          "platform": "instagram",
+          "embed": null
+        },
+        {
+          "id": "18080841944732429",
+          "permalink": "https://www.instagram.com/reel/DgGa7DEt3Z1/",
+          "thumb": "thumbs/18080841944732429.jpg",
+          "video": null,
+          "title": "I love finding little spots in Austin that make you feel like you’ve traveled somewhere el",
+          "views": 2769,
+          "likes": 77,
+          "comments": 22,
+          "posted": "2026-11-23T22:10:48+0000",
+          "type": "REELS",
+          "media_type": "VIDEO",
+          "caption": "I love finding little spots in Austin that make you feel like you’ve traveled somewhere else. 🥹🍷 Got a little taste of South Africa at capebottleroom , tried new wines, and learned so much along the way! 🇿🇦🤍#AustinTX #AustinFoodie #WineTasting #SouthAfricanWine #pinotage",
+          "picked": true,
+          "format": null,
+          "platform": "instagram",
+          "embed": null
+        },
+        {
+          "id": "18132576590494319",
+          "permalink": "https://www.instagram.com/reel/DfJcmjsNiuX/",
+          "thumb": "thumbs/18132576590494319.jpg",
+          "video": null,
+          "title": "Pizza night with friends hit different with jetspizza 🍕 Detroit-style pizza, wings, and th",
+          "views": 2753,
+          "likes": 67,
+          "comments": 12,
+          "posted": "2026-10-31T05:54:30+0000",
+          "type": "REELS",
+          "media_type": "VIDEO",
+          "caption": "Pizza night with friends hit different with jetspizza 🍕 Detroit-style pizza, wings, and that iconic ranch make the perfect night in. #JetsPizza #DetroitStylePizza",
+          "picked": false,
+          "format": null,
+          "platform": "instagram",
+          "embed": null
+        },
+        {
+          "id": "18064720550375882",
+          "permalink": "https://www.instagram.com/reel/DXYI4DSjUIW/",
+          "thumb": "thumbs/18064720550375882.jpg",
+          "video": null,
+          "title": "Staycation 🤩 pendrybaltimore ",
+          "views": 2721,
+          "likes": 70,
+          "comments": 8,
+          "posted": "2026-04-21T02:39:27+0000",
+          "type": "REELS",
+          "media_type": "VIDEO",
+          "caption": "Staycation 🤩 pendrybaltimore \n\n#hotel #dmv #staycation #luxuryhotel #baltimore fellspoint dmvlife datenightideas luxurytravel innerharbor visitbaltimore travelreels hotelvibes weekendgetaway",
+          "picked": false,
+          "format": null,
+          "platform": "instagram",
+          "embed": null
+        },
+        {
+          "id": "18111777625974898",
+          "permalink": "https://www.instagram.com/reel/DbmHJ5UtFbD/",
+          "thumb": "thumbs/18111777625974898.jpg",
+          "video": null,
+          "title": "If you’re looking for a healthy brunch spot in Austin, toastique is the place! ❤️ The Wate",
+          "views": 2674,
+          "likes": 77,
+          "comments": 20,
+          "posted": "2026-08-03T23:01:02+0000",
+          "type": "REELS",
+          "media_type": "VIDEO",
+          "caption": "If you’re looking for a healthy brunch spot in Austin, toastique is the place! ❤️ The Watermelon Feta Toast and açaí bowl were both sooo good.\ntoast.austin \n\n#AustinBrunch #AustinFoodies #ATXContentCreator",
+          "picked": false,
+          "format": null,
+          "platform": "instagram",
+          "embed": null
+        },
+        {
+          "id": "18141608449584635",
+          "permalink": "https://www.instagram.com/reel/Dc9bn38xb_o/",
+          "thumb": "thumbs/18141608449584635.jpg",
+          "video": null,
+          "title": "El plan perfecto para staycation en Austin🌸🤍 swimclubaustin #thingstodo #atxcontentcreator",
+          "views": 2604,
+          "likes": 40,
+          "comments": 13,
+          "posted": "2026-09-06T21:59:28+0000",
+          "type": "REELS",
+          "media_type": "VIDEO",
+          "caption": "El plan perfecto para staycation en Austin🌸🤍 swimclubaustin #thingstodo #atxcontentcreator #yoga #poolday",
+          "picked": false,
+          "format": null,
+          "platform": "instagram",
+          "embed": null
+        },
+        {
+          "id": "18345829393257148",
+          "permalink": "https://www.instagram.com/reel/DgYZDl2NAED/",
+          "thumb": "thumbs/18345829393257148.jpg",
+          "video": null,
+          "title": "Austin’s newest après-ski Christmas pop-up is here! 🎿🎄✨ Foxy’s Après Holiday has festive d",
+          "views": 2340,
+          "likes": 58,
+          "comments": 20,
+          "posted": "2026-11-30T21:41:09+0000",
+          "type": "REELS",
+          "media_type": "VIDEO",
+          "caption": "Austin’s newest après-ski Christmas pop-up is here! 🎿🎄✨ Foxy’s Après Holiday has festive drinks, DJs, and a ski-lodge photobooth!! your holiday night out is calling 🪩📸\n\n📍 Foxy’s Proper Pub, 201 Brazos St., Downtown Austin \n\n#AustinTexas #AustinEvents #HolidayPopUp #ApresSki 🎄❤️",
+          "picked": false,
+          "format": null,
+          "platform": "instagram",
+          "embed": null
+        }
+      ]
+    },
+    "lifestyle": {
+      "count": 11,
+      "views": 189900,
+      "avg_views": 17264,
+      "engagement_pct": 6.77,
+      "platforms": {
+        "instagram": 11,
+        "tiktok": 0,
+        "youtube": 0
+      },
+      "items": [
+        {
+          "id": "18121875160887469",
+          "permalink": "https://www.instagram.com/reel/DeqL5YbNz5f/",
+          "thumb": "thumbs/18121875160887469.jpg",
+          "video": "https://scontent-sea5-1.cdninstagram.com/o1/v/t16/f2/m84/AQMagRH8iGZ7KsBaIyne-bAvu5o9FTok-zZQd9GYRzfW27SgWRZg2wc6Tl-FFTGAaek43t-8aLEUylhCXMWUJW1i_3cV4J9ffiUhn6k.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ohc=VlHujUteVpEQ7kNvwFLs3_c&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQ0MjUwMzA1NDY4MDk5NywiYXNzZXRfYWdlX2RheXMiOjYzLCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6MTcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=36e074d6addd93b&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9EQzRDNTEzMkY0Qjk0MTkzODYxMTY5MEUwRTlDQ0QyMF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0EyQkExRjE2REUwMjQ0MDRCQzYyQzk5NkFEOUNEMTdGX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbKjsui3fyPBRUCKAJDMywXQDFMzMzMzM0YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=akgjn0iNiW0QMlupcWmU0A&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=Ux-DwH0gZ7jSvwQd6f5KLgOb2vvRVLVSGI31RG6WpPjHQpJzGKR32cjWQqy5BVEngwgIEKtNMCrfKf8A3WHfoKkauIMSxfjC710sV0lJKL3ndSznu9y6b13-rlfEwH56xExo&oh=00_AQXf7eiUuxtepHcdM4UUrisWJsmnrdq0yN4VNgPslbUthA&oe=6B2B6C5B",
+          "title": "DND, watching the Victoria’s Secret Fashion Show, and Kylie Jenner made a surprise appeara",
+          "views": 128115,
+          "likes": 4374,
+          "comments": 10,
+          "posted": "2026-10-19T02:29:21+0000",
+          "type": "REELS",
+          "media_type": "VIDEO",
+          "caption": "DND, watching the Victoria’s Secret Fashion Show, and Kylie Jenner made a surprise appearance ✨ kyliejenner victoriassecret vspink #VSFashionShow #VSpartner",
+          "picked": false,
+          "format": null,
+          "platform": "instagram",
+          "embed": null
+        },
+        {
+          "id": "18103875911207861",
+          "permalink": "https://www.instagram.com/reel/DdicmzjSTt2/",
+          "thumb": "thumbs/18103875911207861.jpg",
+          "video": "https://scontent-sea5-1.cdninstagram.com/o1/v/t16/f2/m84/AQNKjqPYXkNg8KG2cYT9zzW5xUHQVedJf5R5JMGxgy_28vPfoeRCbvN07usOtM_5kyH0uiPPXCozxnuhd3l1l0hWZPNoGmTCOErDAsQ.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ohc=G8Cus45kg7oQ7kNvwE-5yzZ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjAzMTUyNTgyMTU2ODk3MywiYXNzZXRfYWdlX2RheXMiOjkxLCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6MTEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=50f75f41c40a37f4&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9GMDQ3MTRBRjk0M0M5ODEwRjcyOUQ4N0Y0MTAzNTM4OV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzVDNERDODFGOUY5NDNGNTg3NEVGOTZENDI4OURBOEEyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaa35LvruqbBxUCKAJDMywXQCe7ZFocrAgYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=akgjn0iNiW0QMlupcWmU0A&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U_6tY4KpMxKhxS-hs4Vm91POxlXQj8cFb3AL9b-1SIzXT8scuTaQma4hR-PVcXWE5mU3ZISVGK3FWuoLxqAZzbIsQBBrdQQrF_N7-TNs6Cl1uqtmEUGCh1CXm1OUtckVr6zw&oh=00_AQXdpwTVjpmBmGV0hbPx7f1X8P4bTqU_tALsd1qTd6kjiw&oe=6B2B5234",
+          "title": "I’m booked🙇🏼‍♀️ #vspartner #vsf2026 victoriassecret",
+          "views": 41454,
+          "likes": 2534,
+          "comments": 10,
+          "posted": "2026-09-21T05:50:46+0000",
+          "type": "REELS",
+          "media_type": "VIDEO",
+          "caption": "I’m booked🙇🏼‍♀️ #vspartner #vsf2026 victoriassecret",
+          "picked": false,
+          "format": null,
+          "platform": "instagram",
+          "embed": null
+        },
+        {
+          "id": "18115688845971200",
+          "permalink": "https://www.instagram.com/reel/DdiXNXKNuAV/",
+          "thumb": "thumbs/18115688845971200.jpg",
+          "video": null,
+          "title": "I love my new PJS🌸🤍victoriassecret #VSPartner #VSFS2026FanSweeps",
+          "views": 3822,
+          "likes": 103,
+          "comments": 32,
+          "posted": "2026-09-21T05:03:11+0000",
+          "type": "REELS",
+          "media_type": "VIDEO",
+          "caption": "I love my new PJS🌸🤍victoriassecret #VSPartner #VSFS2026FanSweeps",
+          "picked": false,
+          "format": null,
+          "platform": "instagram",
+          "embed": null
+        },
+        {
+          "id": "18120466499489798",
+          "permalink": "https://www.instagram.com/reel/Dc4pJehtQ-q/",
+          "thumb": "thumbs/18120466499489798.jpg",
+          "video": null,
+          "title": "Girl, just buy the cute gym clothes or book that Pilates class🙇🏼‍♀️",
+          "views": 2656,
+          "likes": 61,
+          "comments": 7,
+          "posted": "2026-09-05T00:12:46+0000",
+          "type": "REELS",
+          "media_type": "VIDEO",
+          "caption": "Girl, just buy the cute gym clothes or book that Pilates class🙇🏼‍♀️",
+          "picked": false,
+          "format": null,
+          "platform": "instagram",
+          "embed": null
+        },
+        {
+          "id": "18128544187711542",
+          "permalink": "https://www.instagram.com/reel/DaTDHapSEOy/",
+          "thumb": "thumbs/18128544187711542.jpg",
+          "video": "https://scontent-sea5-1.cdninstagram.com/o1/v/t2/f2/m86/AQO5jgczduxKMm3BuO4zdlqfyGXjSod5c5KsN40jpMf7pAY3eidoEb8bRmJ7jCJQr69ONenUBS5FX4bWkzTxlD9o98pjLUkrfxCwhgc.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ohc=pupdhaJAQbQQ7kNvwHqSkQ2&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTU0NDQzNTY4MzkyNzIzOSwiYXNzZXRfYWdlX2RheXMiOjE3MiwidmlfdXNlY2FzZV9pZCI6MTIzNzQsImR1cmF0aW9uX3MiOjI5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=ed2cd77025352a31&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9CNTRBNDMyNTBGRDM5OEM2NjY0RUI5QzNEREI5MzhCQV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzgxNDRBNzI3MzY3RjZBNjY3QTI1QTdEMzVFMDdGQ0JBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaOk43F_qm-BRUCKAJDMywXQD2zMzMzMzMYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZazBAQA&_nc_gid=3KU9OHa9SkBujNLXxdkozQ&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U3a-kxzhoWmITdVuSab5PfllvUzv68g5pwjTFsb8Hz69v0Gu3kqAo9VDi8DyylTlzHZCpCd_LMjQpaaB2TZKRpoWS41VM-EMrD5NFy2Lr77qRTuL-Sl9WuWoIXVHUx-bba0d&oh=00_AQUbfZV9mxVMpzyrMXS6M4Q916y1ktiBJ-Tz253AxqmJUw&oe=6B2B7A59",
+          "title": "#ad My new personality trait is big sunglasses🙂‍↔️✨ ",
+          "views": 2654,
+          "likes": 75,
+          "comments": 20,
+          "posted": "2026-07-02T16:44:14+0000",
+          "type": "REELS",
+          "media_type": "VIDEO",
+          "caption": "#ad My new personality trait is big sunglasses🙂‍↔️✨ \n\n💌glasses name:Elena-Maya-Stella-Nora\n\nmy favorites from zeelool \n Discount code 10% off: lilima\n\n#sunglasess2026 #fashiontrends2026 #oversizedasunglasses #outfit",
+          "picked": false,
+          "format": null,
+          "platform": "instagram",
+          "embed": null
+        },
+        {
+          "id": "18586753438059807",
+          "permalink": "https://www.instagram.com/reel/DYD6MfTN3HP/",
+          "thumb": "thumbs/18586753438059807.jpg",
+          "video": null,
+          "title": "Gift ideaas for mom 🌸🫶🏼victoriassecret #VSPartner #mothersdaygifts",
+          "views": 2324,
+          "likes": 63,
+          "comments": 7,
+          "posted": "2026-05-08T02:36:38+0000",
+          "type": "REELS",
+          "media_type": "VIDEO",
+          "caption": "Gift ideaas for mom 🌸🫶🏼victoriassecret #VSPartner #mothersdaygifts",
+          "picked": false,
+          "format": null,
+          "platform": "instagram",
+          "embed": null
+        },
+        {
+          "id": "18121845535929711",
+          "permalink": "https://www.instagram.com/reel/Dd2ww69tTaL/",
+          "thumb": "thumbs/18121845535929711.jpg",
+          "video": "https://scontent-sea5-1.cdninstagram.com/o1/v/t2/f2/m86/AQOmVOJwQaB5fTS-sW0d6Pqfg7bGuXP7L2aELvILK5IsS6681ApzkNXXzoj4Ocb_RdYXDmxCsKWAm7ucJ6Z2h46QGiWeKAB0fILhi_4.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ohc=JHmTqodLIQAQ7kNvwFiUJdM&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTYwODE1NzAxMDcyNjI0OCwiYXNzZXRfYWdlX2RheXMiOjgzLCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6MjEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=df18a925affa971e&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC83M0Y4RUZEM0FENUU0MThBQjAxOUNBNkQ1NDE4OTU0Ql92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0I4QkY4OTFGNDQ0MTREMDU5QjQ5MEQyMjVFRkNFMkUyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbQtfC1h6fbBRUCKAJDMywXQDX3S8an754YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZazBAQA&_nc_gid=akgjn0iNiW0QMlupcWmU0A&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U7LUG0uXTrjKbmKTIobrE8RgpuZhgHofKedYcqB64w64E57HtO6J9cXbuYPwqWccxsrbqOMgW9U8lzCAI9TkK2hDwlAiMW07X_g5aVmq_YPiQhFtF8z33xU5o0nbVjFgDkPZ&oh=00_AQWy_LGr3lB71hdn8GFLArQVa3Ah44pb7_Nlp8wlkQs1RQ&oe=6B2B780A",
+          "title": "Unboxing my ZEELOOL x Aimee Song collaboration ✨always the cutest glasses 🤓",
+          "views": 2155,
+          "likes": 279,
+          "comments": 11,
+          "posted": "2026-09-29T03:10:43+0000",
+          "type": "REELS",
+          "media_type": "VIDEO",
+          "caption": "Unboxing my ZEELOOL x Aimee Song collaboration ✨always the cutest glasses 🤓\n\nUse my code LILIMA for 10% off at zeelool \n\n#ZEELOOL #ZEELOOLxAimeeSong #stylewithinreach",
+          "picked": false,
+          "format": null,
+          "platform": "instagram",
+          "embed": null
+        },
+        {
+          "id": "17906552874329489",
+          "permalink": "https://www.instagram.com/reel/Dd42KINBQ7Z/",
+          "thumb": "thumbs/17906552874329489.jpg",
+          "video": "https://scontent-sea5-1.cdninstagram.com/o1/v/t2/f2/m86/AQM96wvTSEdKM0D6o6so0UZ9l8IvFy-b7pTabsQn1xOL68TYBw35bMIlwGUa1wTfzrXpDNlCcosxav-GHn3Dq4Cp3CMOZzKhdtxqiSs.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ohc=Or9DJUC4iBEQ7kNvwF36EWu&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTY2NjQyOTk0NDg3OTUxMCwiYXNzZXRfYWdlX2RheXMiOjgzLCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6MjksInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=1cd94a1e91ef47b8&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC84REYyQTZBNzQ3MUU0MzgxQkZDMjhFQUEzMDUwMDhDMF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzU5MEFCQTc1MjY5QjRERDM5NzU0RjlCQTlGMjIzNjdFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACas5sLO_ub1BRUCKAJDMywXQD3dsi0OVgQYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZazBAQA&_nc_gid=akgjn0iNiW0QMlupcWmU0A&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U0ARUAfgJh8g6halb9jsFwlsgZtZyU_khH49G2d0AIOWYrxNRMTyoii49jXvpkqgcuSZsKAGSy3u6LPWAMhblhBis9dqk_BNZ67mcFeEuJv62jbhGFjrpSKrqQCjDWYsv-sX&oh=00_AQWTifPGfcEt3m3_X7az7g4FuxfvBRJ8b20hRr7kwqukZw&oe=6B2B56A0",
+          "title": "A little something for every mood 🤍 My favorites from the ZEELOOL x Aimee Song collection:",
+          "views": 2084,
+          "likes": 55,
+          "comments": 11,
+          "posted": "2026-09-29T22:35:06+0000",
+          "type": "REELS",
+          "media_type": "VIDEO",
+          "caption": "A little something for every mood 🤍 My favorites from the ZEELOOL x Aimee Song collection: The Classic, The Aviators, The 90s, and The Shield.\n\nUse code LILIMA for 10% off at zeelool ✨\n\n#ZEELOOL #ZEELOOLxAimeeSong #stylewithinreach",
+          "picked": false,
+          "format": null,
+          "platform": "instagram",
+          "embed": null
+        },
+        {
+          "id": "18104935955035657",
+          "permalink": "https://www.instagram.com/reel/Dfly5X2ypHC/",
+          "thumb": "thumbs/18104935955035657.jpg",
+          "video": "https://scontent-sea5-1.cdninstagram.com/o1/v/t2/f2/m86/AQNO1aIy9-hYd2bXYQRD2M95bBduGWZ_azyvT50j9Vh0T3YUz72Lo36vPh0yvQnCeAckIHGs83qeeskKA1dR0XBfS4KReFj9BBkXQw8.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ohc=1XBjUeVImZYQ7kNvwFIIYAJ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjE4Mzg3MDAzMjUyNDkxMywiYXNzZXRfYWdlX2RheXMiOjQwLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MjUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=a5e44438e50b765d&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC85MTVBNDlBOTNFNTQ0QzU5ODQwNzJCMDgxMEIyQ0YzMl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzA0N0E2NkVCQjFCNjRDQTdCMEQ4NzhERUNFNjAyODA3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbi2bHY-43hBxUCKAJDMywXQDlu2RaHKwIYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=akgjn0iNiW0QMlupcWmU0A&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=UwAORGu-Lb64R013Cyw4prrTbuph-OJoZOxH-mLSBZ1uDEq7WVelWyGFnsXWQ1DEgGy3kRoxCaeWuzQ9wckVrWvqCwD7i_oIksmtSl6f9Hm_zSgCHhxb-25TBaSZxKTCghx8&oh=00_AQWQp1jrBNPORtlqD15DAGNnA2oa0xRlzoiRBlzzZL7VRg&oe=6B2B68CA",
+          "title": "Cozy season is here🎄💖vspink #gifted #pinkpartner",
+          "views": 1863,
+          "likes": 46,
+          "comments": 9,
+          "posted": "2026-11-11T06:05:27+0000",
+          "type": "REELS",
+          "media_type": "VIDEO",
+          "caption": "Cozy season is here🎄💖vspink #gifted #pinkpartner",
+          "picked": false,
+          "format": null,
+          "platform": "instagram",
+          "embed": null
+        },
+        {
+          "id": "17960345822918867",
+          "permalink": "https://www.instagram.com/reel/DWaBDX5jcrP/",
+          "thumb": "thumbs/17960345822918867.jpg",
+          "video": "https://scontent-sea5-1.cdninstagram.com/o1/v/t2/f2/m86/AQM_B844Qi7Ed9J8YBeEBqUSJtJjHr52j90kQZVyzkfi9NK8nWBF3Ydg1TUf8A8p24Ir9VhjBg7m6QJxJCutvOTO0Y-5Sseg3MBp-9A.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ohc=g8Bu5KQI_H0Q7kNvwEL0Zgd&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuMzYwLmRhc2hfYmFzZWxpbmVfM192MSIsInhwdl9hc3NldF9pZCI6MTc4NjAwNjQyMDI2MjE5MzgsImFzc2V0X2FnZV9kYXlzIjoyNjgsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxNSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=4c9a4257f43402eb&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9GRDRCREY3MUUxOTJDODcwOUI4NjQyM0MxNUVCRDQ5Ql92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzlFNDFDM0VDRjExM0UyRTVDMDA3MTJCRURDNTgzM0IxX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbkj7Tnx-i5PxUCKAJDMywXQC5EGJN0vGoYEmRhc2hfYmFzZWxpbmVfM192MREAdf4HZeadAQA&_nc_gid=fTJbhzCGwuIdNZsxbjsSAg&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U19vsvqojgA4K53A0eqEuLGCPNNWBd-Lm37CNrLtpkOtSXo_Wniq4WeuQS9KkC673UF9fuk3FKA9xATJCsoLTCwYLAzg1qXkup05qkltgMKDN-mPHTwNoopMzql4SQ3evthG&oh=00_AQVAVqgW95cIussnFhkRnyvk6dEA2PrY0veD320W4mrokQ&oe=6B2B7FD0",
+          "title": "#ad I just got my new Zeelool from their newest collection 😭🤍 obsessed!! Don’t forget to u",
+          "views": 1686,
+          "likes": 55,
+          "comments": 2,
+          "posted": "2026-03-27T23:37:27+0000",
+          "type": "REELS",
+          "media_type": "VIDEO",
+          "caption": "#ad I just got my new Zeelool from their newest collection 😭🤍 obsessed!! Don’t forget to use my 10% off code if you’re getting a pair 🤩",
+          "picked": false,
+          "format": null,
+          "platform": "instagram",
+          "embed": null
+        },
+        {
+          "id": "18117295517118965",
+          "permalink": "https://www.instagram.com/reel/DfSahCgyoDI/",
+          "thumb": "thumbs/18117295517118965.jpg",
+          "video": null,
+          "title": "How to style your glasses ❤️ Bowie (Red), Bowie (Tortoise), Isadora (Tortoise) & Ophelia (",
+          "views": 1087,
+          "likes": 17,
+          "comments": 5,
+          "posted": "2026-11-03T17:26:43+0000",
+          "type": "REELS",
+          "media_type": "VIDEO",
+          "caption": "How to style your glasses ❤️ Bowie (Red), Bowie (Tortoise), Isadora (Tortoise) & Ophelia (Red) from zeelool. \nUse code LILIMA for 10% off!\n\n#ZEELOOL",
+          "picked": false,
+          "format": null,
+          "platform": "instagram",
+          "embed": null
+        }
+      ]
+    }
+  },
+  "photos": [
+    "photos/food-02.jpg",
+    "photos/food-03.jpg",
+    "photos/food-04.jpg",
+    "photos/food-05.jpg",
+    "photos/food-06.jpg",
+    "photos/food-07.jpg",
+    "photos/food-08.jpg",
+    "photos/food-09.jpg",
+    "photos/hospitality-01.jpg",
+    "photos/hospitality-02.jpg",
+    "photos/hospitality-03.jpg",
+    "photos/hospitality-04.jpg",
+    "photos/hospitality-05.jpg",
+    "photos/hospitality-06.jpg",
+    "photos/hospitality-07.jpg",
+    "photos/hospitality-08.jpg",
+    "photos/hospitality-09.jpg",
+    "photos/hospitality-10.jpg",
+    "photos/me-02.jpg",
+    "photos/me-03.jpg",
+    "photos/me-07.jpg",
+    "photos/me-08.jpg",
+    "photos/me-09.jpg",
+    "photos/me-10.jpg",
+    "photos/me-11.jpg",
+    "photos/me-12.jpg",
+    "photos/me-13.jpg",
+    "photos/me-14.jpg",
+    "photos/product-showcase-01.jpg",
+    "photos/product-showcase-02.jpg",
+    "photos/product-showcase-03.jpg",
+    "photos/product-showcase-04.jpg",
+    "photos/product-showcase-05.jpg",
+    "photos/product-showcase-06.jpg",
+    "photos/product-showcase-07.jpg",
+    "photos/product-showcase-08.jpg",
+    "photos/product-showcase-09.jpg",
+    "photos/product-showcase-10.jpg",
+    "photos/product-showcase-11.jpg",
+    "photos/product-showcase-12.jpg",
+    "photos/product-showcase-13.jpg",
+    "photos/product-showcase-14.jpg",
+    "photos/product-showcase-15.jpg",
+    "photos/product-showcase-16.jpg",
+    "photos/product-showcase-17.jpg"
+  ],
+  "pinned": [
+    {
+      "id": "17858523279460325",
+      "permalink": "https://www.instagram.com/p/DPudtJhDbt0/",
+      "thumb": "thumbs/17858523279460325.jpg",
+      "title": "🖤✨🫶🏼",
+      "type": "FEED"
+    },
+    {
+      "id": "17955329750996188",
+      "permalink": "https://www.instagram.com/p/DNwrEqE2t7Z/",
+      "thumb": "thumbs/17955329750996188.jpg",
+      "title": "✨💖 24hrs en Phi Phi island (Por accidente🙇🏼‍♀️)",
+      "type": "FEED"
+    },
+    {
+      "id": "18080913358943577",
+      "permalink": "https://www.instagram.com/p/DPPzo4zjU7h/",
+      "thumb": "thumbs/18080913358943577.jpg",
+      "title": "🐆✨",
+      "type": "FEED"
+    }
+  ],
+  "posts": [
+    {
+      "id": "17915442306305222",
+      "type": "REELS",
+      "media_type": "VIDEO",
+      "title": "Trying Korean hair care on wash day  drgroothair 💜",
+      "caption": "Trying Korean hair care on wash day  drgroothair 💜\n\n#DrGroot #DrGrootHair #Gifted #BlondeHair #KoreanHairCare",
+      "permalink": "https://www.instagram.com/reel/DhBSQ1FNajy/",
+      "posted": "2026-12-16T18:57:21+0000",
+      "thumb": "thumbs/17915442306305222.jpg",
+      "video": "https://scontent-sea5-2.cdninstagram.com/o1/v/t16/f2/m84/AQNPm6SIgi6OQC8uMjdQLJ3PVjP1p38CpEyppB93D4_qUJD-UhtOsLVQ7OdNTcS7X9h7N5lcZRPklUAhvHcEZ0HE4RdYwg4QZFJ6k2c.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_ohc=aZcH2H7f4IgQ7kNvwECmASN&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTU4NjM1ODk2NjYzMzQzOCwiYXNzZXRfYWdlX2RheXMiOjUsInZpX3VzZWNhc2VfaWQiOjEwODI3LCJkdXJhdGlvbl9zIjozMSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=a43db5e8fcdf1cc6&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC85NUU4QTRCNjFDMzQ0OEFBOTRBQzY2MkVCNUQ3NERFM192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzI1MEI0NDZGMzdFODRCNjc5NThCRDAxM0Y1QkFEOEZEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa8j4qrn7LRBRUCKAJDMywXQD9VP3ztkWgYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=akgjn0iNiW0QMlupcWmU0A&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U5v1dzlP3kWAXnjosiRpG4uenFUjenv3jgDixr9nWAYDXSUD2vUq7w_6aGS2yhUgyULEaZqHmQ0VNcSr-5LYyfOJt0ylinLkOciPPHC02KcK12A8ZWl1GXgnCP7ukqqp4IZd&oh=00_AQV-m4-1w3z32AfHXSEL4xBUjwou4evMc08PS0DNynzONg&oe=6B2B6072",
+      "refreshed": true,
+      "on_profile": true,
+      "_turl": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/966320127_18650819512017055_2669646995234917799_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=0LfOj8d3_lQQ7kNvwGCgCyL&_nc_oc=AdoMmYuWKoL4s_NXuRszeDwVBAXAEwYLZJspcLH7I3qNNHhSzKKGO2NFDEnoXcCZqaI&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=akgjn0iNiW0QMlupcWmU0A&_nc_tpa=Q5bMBQI3kYnZNzRhLL4_HnOl-NYXE6Jyd_aMh7nHS4Cay6VwaAiEW7YjZcfeKFHNx_r40d-SlLXpcXQXgg&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQVusyDO5hQD8ClL2xW0dGnREvoXNc6aME7XniVEV9Vnrw&oe=6B2F5A9C",
+      "shortcode": "DhBSQ1FNajy",
+      "shared_to_feed": true,
+      "likes": 51,
+      "likes_organic": 51,
+      "comments": 24,
+      "views": 1522,
+      "reach": 860,
+      "saves": 2,
+      "shares": 10,
+      "interactions": 91,
+      "avg_watch_s": 7.7,
+      "total_watch_min": 133.7,
+      "api": {
+        "likes": 51,
+        "views": 1522,
+        "comments": 24
+      }
+    },
+    {
+      "id": "18121692241816002",
+      "type": "REELS",
+      "media_type": "VIDEO",
+      "title": "Holiday gift idea 🎁 Build-a-Bundle: 4 eligible earrings for $98 + a free chain or charm at",
+      "caption": "Holiday gift idea 🎁 Build-a-Bundle: 4 eligible earrings for $98 + a free chain or charm at checkout STUDS\n\n#studs #buildabundle #treatyourself #stockingstuffer",
+      "permalink": "https://www.instagram.com/reel/Dg9WGEJtkRZ/",
+      "posted": "2026-12-15T06:09:48+0000",
+      "thumb": "thumbs/18121692241816002.jpg",
+      "video": "https://scontent-sea5-1.cdninstagram.com/o1/v/t16/f2/m84/AQO7rLNvr3lqDJiZdT-UVOMfczeqXhs7rcfrpo86VaiTF5TXdFzIl6QK4i-AipfgIcjpAKjR9H_vqsd3pbh-f4Ga-mfZi5PJbwXC7g4.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ohc=BwY3tmdeAsgQ7kNvwF9Efvp&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjU5NDMzMzkwNDQxMjQwNSwiYXNzZXRfYWdlX2RheXMiOjYsInZpX3VzZWNhc2VfaWQiOjEwODI3LCJkdXJhdGlvbl9zIjoyNSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=f5ebb1543a54e535&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9CQkMyQjgyRTgwMTA0RjYzOTg0N0Q3QzMxQkY1RjM4QV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzBGNEMzMkVFNTlCQjQzMkJCNzUxNEU2Q0E4RTVBQTY3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbq--jsjeKbCRUCKAJDMywXQDnMzMzMzM0YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=akgjn0iNiW0QMlupcWmU0A&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U-vP87Vxn_Zj9L96C-VAJYOCEARVN1pb20qZb8_aaf4hAJhqG_2QfvUTllpolTc-p53caW5Q1h1po9I4iDui96f-klAkh-PaoOVcvbWxEbBPgE8FhX9-cSO3cn0mSHEEmQ87&oh=00_AQWXhxEmHlY1Q7B0gZGtzqNWih08pkUw1CgG6pf_DpBgWA&oe=6B2B6B13",
+      "refreshed": true,
+      "on_profile": true,
+      "_turl": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/946902245_18649963288017055_3361534412166633191_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=P05QWQxV6T0Q7kNvwGgx2tL&_nc_oc=AdqYtginUK3jEEt7BAfzVQASWhiXBV8Y7HX9CNTlpW6K6czNOQ60Sd-86qAotS88k8w&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=akgjn0iNiW0QMlupcWmU0A&_nc_tpa=Q5bMBQKd1DXQsV50aaUupvD-Isg1LLBmO8unfkHqaqcNJXd2enhf7yI6EZRKHdcR_6yVfyTs2IgWzmZ_0A&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQXF-A8_qaiFDk6kJ1rPqFW-P9RAyEEVGS5YcYPm4TgatA&oe=6B2F4E00",
+      "shortcode": "Dg9WGEJtkRZ",
+      "shared_to_feed": true,
+      "likes": 68,
+      "likes_organic": 68,
+      "comments": 14,
+      "views": 1733,
+      "reach": 1119,
+      "saves": 1,
+      "shares": 1,
+      "interactions": 88,
+      "avg_watch_s": 6.6,
+      "total_watch_min": 135.9,
+      "api": {
+        "likes": 68,
+        "views": 1733,
+        "comments": 14
+      }
+    },
+    {
+      "id": "18095839409300317",
+      "type": "FEED",
+      "media_type": "CAROUSEL_ALBUM",
+      "title": "Lace & denim 🖤",
+      "caption": "Lace & denim 🖤\nBlack lace set from savagexfenty\n#SavageXAmbassador #SavageXFenty #AustinCreator #LatinaCreator",
+      "permalink": "https://www.instagram.com/p/Dg8RdmaDXjL/",
+      "posted": "2026-12-14T20:06:20+0000",
+      "thumb": "thumbs/18095839409300317.jpg",
+      "video": null,
+      "refreshed": true,
+      "on_profile": true,
+      "_turl": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/958231712_18649785940017055_4331244482112815658_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=AzRuoTiPuQUQ7kNvwHkEstq&_nc_oc=AdpJ3fIrS8cNVGGv0Ra-p9cV6nQKmzfUyf3Y914o4iirEWCvudd3sc0JaHIb65Hj_3k&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=akgjn0iNiW0QMlupcWmU0A&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQXj_6vBb8A2SAeHFkPypXro1vPZPTvb3Ra_829hZJlkjA&oe=6B2F4757",
+      "shortcode": "Dg8RdmaDXjL",
+      "shared_to_feed": null,
+      "likes": 261,
+      "likes_organic": 261,
+      "comments": 55,
+      "views": 5252,
+      "reach": 1554,
+      "saves": 16,
+      "shares": 6,
+      "interactions": 341,
+      "avg_watch_s": 0.0,
+      "total_watch_min": 0.0,
+      "api": {
+        "likes": 261,
+        "views": 5252,
+        "comments": 55
+      }
+    },
+    {
+      "id": "18420746698088139",
+      "type": "FEED",
+      "media_type": "CAROUSEL_ALBUM",
+      "title": "❤️✨",
+      "caption": "❤️✨",
+      "permalink": "https://www.instagram.com/p/DgzDjokjeF5/",
+      "posted": "2026-12-11T06:11:39+0000",
+      "thumb": "thumbs/18420746698088139.jpg",
+      "video": null,
+      "refreshed": true,
+      "on_profile": true,
+      "_turl": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/946721505_18648043585017055_97906449614727420_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=kCu_-mqzYIkQ7kNvwEUxgoD&_nc_oc=Adq92HDJL7M5DcGLm8HdLPOglzf6L6ROTuYnSktvYx8PVQ_AAhwyj_jK2FvfA8IwJhI&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=akgjn0iNiW0QMlupcWmU0A&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQX3Zoy5WPB0QucaDL8zSfRrqTPqSV92OGHgKEBmHPJCxQ&oe=6B2F6279",
+      "shortcode": "DgzDjokjeF5",
+      "shared_to_feed": null,
+      "likes": 178,
+      "likes_organic": 178,
+      "comments": 31,
+      "views": 4124,
+      "reach": 1240,
+      "saves": 2,
+      "shares": 1,
+      "interactions": 216,
+      "avg_watch_s": 0.0,
+      "total_watch_min": 0.0,
+      "api": {
+        "likes": 178,
+        "views": 4124,
+        "comments": 31
+      }
+    },
+    {
+      "id": "18121485004806955",
+      "type": "REELS",
+      "media_type": "VIDEO",
+      "title": "A little PR unboxing + some creator tips. I love seeing how creative brands get with their",
+      "caption": "A little PR unboxing + some creator tips. I love seeing how creative brands get with their packages. So grateful for every single one! 💌\nyslbeauty \nmaybelline \nesteelauder \nemporioarmani \nazzaro_parfums \ncerave",
+      "permalink": "https://www.instagram.com/reel/DgqKN_lNDib/",
+      "posted": "2026-12-07T19:22:14+0000",
+      "thumb": "thumbs/18121485004806955.jpg",
+      "video": null,
+      "refreshed": true,
+      "on_profile": true,
+      "_turl": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/948788319_18646936768017055_4365330617674810995_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=Xh_LtxqD3hMQ7kNvwFo3Gc8&_nc_oc=AdqhTY7JMx2QxOyJcz7IIrkSGLsGgAwX7-K1G_sMfNkbGR9BtLWF223ioOh7LdrMbSs&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=akgjn0iNiW0QMlupcWmU0A&_nc_tpa=Q5bMBQL72hUMM2Hs0z2SQho_NlOmjl3Rqh8s4VYmomgpcvVF0R9HLPcbJXZAeN7bREmbhRQz3QgBUFuy2w&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQXvW3u0w_B9BWB-DIsxjtd2h3w6TR2jjuk8havQ04b6kw&oe=6B2F4539",
+      "shortcode": "DgqKN_lNDib",
+      "shared_to_feed": true,
+      "likes": 60,
+      "likes_organic": 60,
+      "comments": 19,
+      "views": 2084,
+      "reach": 1126,
+      "saves": 6,
+      "shares": 3,
+      "interactions": 94,
+      "avg_watch_s": 7.9,
+      "total_watch_min": 190.1,
+      "api": {
+        "likes": 60,
+        "views": 2084,
+        "comments": 19
+      }
+    },
+    {
+      "id": "18103708184429833",
+      "type": "REELS",
+      "media_type": "VIDEO",
+      "title": "Algo tarde pero aqui esta mi primer Vlogmas 😅🎄❤️ ",
+      "caption": "Algo tarde pero aqui esta mi primer Vlogmas 😅🎄❤️ \n\n#navidad #vlogmas #austincreator #raineystreet",
+      "permalink": "https://www.instagram.com/reel/Dgnbm01t_2F/",
+      "posted": "2026-12-06T17:54:18+0000",
+      "thumb": "thumbs/18103708184429833.jpg",
+      "video": "https://scontent-sea5-1.cdninstagram.com/o1/v/t2/f2/m86/AQO4GMCMbiLm20Sm0Q7ciZ9UJdLwzXU1B03LO5bgl2OMS4A85BmadqduFV5TPgWKropdH2s9qT1Io3bzBQlIshegIuSCA_Xo7C19Qqc.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ohc=4o46NuD0oFwQ7kNvwEngjZ2&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjAxMzc0MTY1MzM0MjcwNiwiYXNzZXRfYWdlX2RheXMiOjE1LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NTIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=c84ec57dc98e7bbc&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9DMjM2NzQwODI0MDY0NzI0QUMwNkM0MUFDMDBCM0UzQ192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzlDRjRDMUFGQTI4NTRCRTQ4NzNGNUJEMUFGRUVDNTVBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbk59W-mN-TBxUCKAJDMywXQEoEOVgQYk4YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=akgjn0iNiW0QMlupcWmU0A&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U1mxvmLI0K_CXvnyOVwBG28rmeYQ_MoCiBJllP6p_9UDQBa3ZDkALXea4dPNQoNkIzSGxkQRe50mRqdMM0b-lB7w1sVjrne5-_CvbHjHRo6L4SaBdh5NtjCZznm03OUBIJtF&oh=00_AQWCd5YSg9q7oKlmftnrjcrS5XfZe_gIkj0nkktGT4IzjQ&oe=6B2B5183",
+      "refreshed": true,
+      "on_profile": true,
+      "_turl": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/949385037_18646697596017055_8725524344122983748_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=ayTyhDi-LD4Q7kNvwEx04Av&_nc_oc=AdqQgf_44pZUwxioqplmm-TrmbzS13zE6InCJemLTD84m_S6_9jX94GGj2w3KGG69Ac&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=akgjn0iNiW0QMlupcWmU0A&_nc_tpa=Q5bMBQIPKudfQ0jiFBBylLoyw9EF6w4TDJNe0L7_Ss97IfneG6ylHhCmkxBXSkQVR5ZH5ijjErjTfKIKKQ&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQXlTea07J9Z0-sPQoklcRzfbinbFgwz5EclnX7J8rWlJw&oe=6B2F4DE2",
+      "shortcode": "Dgnbm01t_2F",
+      "shared_to_feed": true,
+      "likes": 78,
+      "likes_organic": 78,
+      "comments": 44,
+      "views": 2151,
+      "reach": 1121,
+      "saves": 4,
+      "shares": 5,
+      "interactions": 138,
+      "avg_watch_s": 10.0,
+      "total_watch_min": 239.6,
+      "api": {
+        "likes": 78,
+        "views": 2151,
+        "comments": 44
+      }
+    },
+    {
+      "id": "18121567330800569",
+      "type": "REELS",
+      "media_type": "VIDEO",
+      "title": "It’s timeeeeeee🎄🌟🤍💋✨",
+      "caption": "It’s timeeeeeee🎄🌟🤍💋✨\n\n#MakeupTransition #ChristmasMakeup #HolidayGlam #MakeupInspo",
+      "permalink": "https://www.instagram.com/reel/Dgg_h2Vul4j/",
+      "posted": "2026-12-04T05:56:28+0000",
+      "thumb": "thumbs/18121567330800569.jpg",
+      "video": "https://scontent-sea5-1.cdninstagram.com/o1/v/t16/f2/m84/AQMuECorQx0rmZdl0MXD9KdJjQXjPKIXIPchdMN-amvEs47MLDhDdhZ_Q3tW9_WSo1b2PuZJjrl0HF8v3JeQIhFGlewSPpCa03njCpA.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ohc=KMXd8Tr7xKYQ7kNvwEwT7Y4&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTA0MzUyMTk0ODc3ODYyOSwiYXNzZXRfYWdlX2RheXMiOjE3LCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6MTAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=4da1f8161c1c6187&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC8wM0EzNTI5NUUyQzM0Q0JBOEU5NkRDMEMwQzYxQzMxRV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0UxOEU0QkY3MjQ4QjQxQTdBRjZFMDgzMzA3NUREOTgyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaKgpSx_MTaAxUCKAJDMywXQCUhysCDEm8YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=akgjn0iNiW0QMlupcWmU0A&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=Ux5YXqhEvBqL9IVAPXwue-WPGPlDv9cM_l-ZYv0o96AXrvMiNmop3JRZpKBZlCCGgr6WSWlbXz3cI4FNBcB78SCygV4XqMmWYYARrmcAacYqUyHzn0BL-04lm5HJeETg8ns1&oh=00_AQVsXH8VNuPeuAxBv8xNX7-lslmprvLjoP4nWq1Cd5H8UA&oe=6B2B580C",
+      "refreshed": true,
+      "on_profile": true,
+      "_turl": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/952349419_18646974895017055_858252581408791741_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=4AFU7srrS8gQ7kNvwEiTXsk&_nc_oc=AdpGJ0SWs1QvK7duW0daduL2JnGlrzn2m6qddhzOs5sfVQyXAmejpT6giWQTALRTsuU&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=akgjn0iNiW0QMlupcWmU0A&_nc_tpa=Q5bMBQKi0xDvDLSgx2TC6K5N6rfm10T0mE26vBz0QCEFksCe3-xpR7Zgb2hmccXkzud867wh3rPytsTSQg&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQUXDMkGqDdFn1_L1i7FR7r_Cx1Rg9aPW8Qh7-Vgkd7aXQ&oe=6B2F5675",
+      "shortcode": "Dgg_h2Vul4j",
+      "shared_to_feed": true,
+      "likes": 68,
+      "likes_organic": 68,
+      "comments": 19,
+      "views": 3661,
+      "reach": 2444,
+      "saves": 5,
+      "shares": 2,
+      "interactions": 97,
+      "avg_watch_s": 5.6,
+      "total_watch_min": 233.7,
+      "api": {
+        "likes": 68,
+        "views": 3661,
+        "comments": 19
+      }
+    },
+    {
+      "id": "18124014106954188",
+      "type": "FEED",
+      "media_type": "CAROUSEL_ALBUM",
+      "title": "Amamos los detalles en los eventos🤍 sunisociety",
+      "caption": "Amamos los detalles en los eventos🤍 sunisociety\n\n#EventDetails #EventMarketing #ContentCreation #BrandExperience",
+      "permalink": "https://www.instagram.com/p/Dgg0sxhjSBr/",
+      "posted": "2026-12-04T04:15:30+0000",
+      "thumb": "thumbs/18124014106954188.jpg",
+      "video": null,
+      "refreshed": true,
+      "on_profile": true,
+      "_turl": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/942589945_18646065835017055_8614257344601608741_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=O5gN2OHbHc0Q7kNvwFodlrb&_nc_oc=AdqL5EDeJJJy45LWS8YBFlUt9qnVWE1qS2Qme65bdPwY-PEhIW6rK12PyjREa9qFj04&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=akgjn0iNiW0QMlupcWmU0A&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQW4ESelbyNscf19VpHUu1h3oh_SLUlFBxUpdontBSTKGA&oe=6B2F7622",
+      "shortcode": "Dgg0sxhjSBr",
+      "shared_to_feed": null,
+      "likes": 103,
+      "likes_organic": 103,
+      "comments": 28,
+      "views": 3576,
+      "reach": 1185,
+      "saves": 3,
+      "shares": 4,
+      "interactions": 145,
+      "avg_watch_s": 0.0,
+      "total_watch_min": 0.0,
+      "api": {
+        "likes": 103,
+        "views": 3576,
+        "comments": 28
+      }
+    },
+    {
+      "id": "18605653228067235",
+      "type": "FEED",
+      "media_type": "CAROUSEL_ALBUM",
+      "title": "I started creating content this year, and it’s brought me special experiences and the chan",
+      "caption": "I started creating content this year, and it’s brought me special experiences and the chance to meet amazing people, even if I haven’t met some of them in person yet 🌸✨\n\n· · ·\n\nEste año empecé a crear contenido, y me ha regalado experiencias muy especiales y la oportunidad de conocer personas increíbles, aunque algunas todavía no las conozca en persona 💕🎥\n\n#ContentCreator #CreadoraDeContenido #CreatorCommunity #CreadorasLatinas",
+      "permalink": "https://www.instagram.com/p/Dgc6qETkZmH/",
+      "posted": "2026-12-02T15:50:36+0000",
+      "thumb": "thumbs/18605653228067235.jpg",
+      "video": null,
+      "refreshed": true,
+      "on_profile": true,
+      "_turl": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/940804652_18645693145017055_7741696370636746114_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=dAnD2rovrr4Q7kNvwF_Bnuy&_nc_oc=AdrBU5uOjXbhWh89KmUl-f-8dtCQLWOKdbKPo83T5OCDQKPofNQwL6XoqNd8PQZ0dnY&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=akgjn0iNiW0QMlupcWmU0A&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQUjMq133xZ0GTxFDBo4qhkDdJlnrS2GGwTNdZ9eYYR3ww&oe=6B2F6090",
+      "shortcode": "Dgc6qETkZmH",
+      "shared_to_feed": null,
+      "likes": 179,
+      "likes_organic": 179,
+      "comments": 37,
+      "views": 5639,
+      "reach": 1768,
+      "saves": 5,
+      "shares": 7,
+      "interactions": 237,
+      "avg_watch_s": 0.0,
+      "total_watch_min": 0.0,
+      "api": {
+        "likes": 179,
+        "views": 5639,
+        "comments": 37
+      }
+    },
+    {
+      "id": "18345829393257148",
+      "type": "REELS",
+      "media_type": "VIDEO",
+      "title": "Austin’s newest après-ski Christmas pop-up is here! 🎿🎄✨ Foxy’s Après Holiday has festive d",
+      "caption": "Austin’s newest après-ski Christmas pop-up is here! 🎿🎄✨ Foxy’s Après Holiday has festive drinks, DJs, and a ski-lodge photobooth!! your holiday night out is calling 🪩📸\n\n📍 Foxy’s Proper Pub, 201 Brazos St., Downtown Austin \n\n#AustinTexas #AustinEvents #HolidayPopUp #ApresSki 🎄❤️",
+      "permalink": "https://www.instagram.com/reel/DgYZDl2NAED/",
+      "posted": "2026-11-30T21:41:09+0000",
+      "thumb": "thumbs/18345829393257148.jpg",
+      "video": null,
+      "refreshed": true,
+      "on_profile": true,
+      "_turl": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/938914881_18645192901017055_225704504542739147_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=uPUogq08zOgQ7kNvwFudPUQ&_nc_oc=AdqD7k_Q7NjbYy1JepURN8dapnGfsxYTcA6djKsyJQdK4XAB6H_4oe0vOnR-t5WLCNk&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=akgjn0iNiW0QMlupcWmU0A&_nc_tpa=Q5bMBQJHVtBsav3UQd7zUa3MK2N2xzntQTuk6hXAwrVuGtOjIjxBsqerKgLfu0ckiSJnOQ8b_uO7SG1klw&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQUUzLnOj2BlIDlrz07D0Zj1oL6O0_GNkXzqEptAtDNmlQ&oe=6B2F4978",
+      "shortcode": "DgYZDl2NAED",
+      "shared_to_feed": true,
+      "likes": 58,
+      "likes_organic": 58,
+      "comments": 20,
+      "views": 2340,
+      "reach": 1604,
+      "saves": 8,
+      "shares": 22,
+      "interactions": 114,
+      "avg_watch_s": 6.3,
+      "total_watch_min": 173.7,
+      "api": {
+        "likes": 58,
+        "views": 2340,
+        "comments": 20
+      }
+    },
+    {
+      "id": "18080841944732429",
+      "type": "REELS",
+      "media_type": "VIDEO",
+      "title": "I love finding little spots in Austin that make you feel like you’ve traveled somewhere el",
+      "caption": "I love finding little spots in Austin that make you feel like you’ve traveled somewhere else. 🥹🍷 Got a little taste of South Africa at capebottleroom , tried new wines, and learned so much along the way! 🇿🇦🤍#AustinTX #AustinFoodie #WineTasting #SouthAfricanWine #pinotage",
+      "permalink": "https://www.instagram.com/reel/DgGa7DEt3Z1/",
+      "posted": "2026-11-23T22:10:48+0000",
+      "thumb": "thumbs/18080841944732429.jpg",
+      "video": null,
+      "refreshed": true,
+      "on_profile": true,
+      "_turl": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/928221962_18643286932017055_5262213783685863832_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=im3D1ZNd2qgQ7kNvwHBZrgB&_nc_oc=Adp9fPQrCM0nMCzKj-GAbfKhS6rv35LEduohzITO3Ih0CZfO3vPwDizpFN9I-SfVwe8&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=akgjn0iNiW0QMlupcWmU0A&_nc_tpa=Q5bMBQKP39eShJXb_lRhmmTCDjqVTbHQ-VQTSPZu_a60z-n_B2RopNy7FFPsSwOYbniC7iW-T8Ch5WcKdg&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQWJp9EHft4ID7aWO9-rt4CPdvMmciSmwQI9vKpDePq9XA&oe=6B2F5B95",
+      "shortcode": "DgGa7DEt3Z1",
+      "shared_to_feed": true,
+      "likes": 77,
+      "likes_organic": 77,
+      "comments": 22,
+      "views": 2769,
+      "reach": 2063,
+      "saves": 5,
+      "shares": 11,
+      "interactions": 122,
+      "avg_watch_s": 6.7,
+      "total_watch_min": 244.7,
+      "api": {
+        "likes": 77,
+        "views": 2769,
+        "comments": 22
+      }
+    },
+    {
+      "id": "17918656446541196",
+      "type": "FEED",
+      "media_type": "CAROUSEL_ALBUM",
+      "title": "Texas football weekend 🏈🤘",
+      "caption": "Texas football weekend 🏈🤘\n\n#TexasLonghorns #HookEmHorns #TexasFootball #UTAustin",
+      "permalink": "https://www.instagram.com/p/DgEmDh_DUcQ/",
+      "posted": "2026-11-23T05:08:48+0000",
+      "thumb": "thumbs/17918656446541196.jpg",
+      "video": null,
+      "refreshed": true,
+      "on_profile": true,
+      "_turl": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/921751766_18643047667017055_2333775231623480686_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=lM-clzegDp0Q7kNvwHDoj8I&_nc_oc=AdrpvuaRdEVbiU7K-M7xMqBjoGAD9El0unYqzSJN8a4HNVa9YCKmvobaJ4UOyTNSydc&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=akgjn0iNiW0QMlupcWmU0A&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQW8cgX2aEI_uC8yldJh9wMp87OtmOFpN6fZgtuFWp_zbQ&oe=6B2F4150",
+      "shortcode": "DgEmDh_DUcQ",
+      "shared_to_feed": null,
+      "likes": 356,
+      "likes_organic": 356,
+      "comments": 42,
+      "views": 7413,
+      "reach": 3968,
+      "saves": 15,
+      "shares": 15,
+      "interactions": 433,
+      "avg_watch_s": 0.0,
+      "total_watch_min": 0.0,
+      "api": {
+        "likes": 356,
+        "views": 7413,
+        "comments": 42
+      }
+    },
+    {
+      "id": "18135609508682366",
+      "type": "REELS",
+      "media_type": "VIDEO",
+      "title": "First time at a UT game and now I get the hype 🤘🏈🧡",
+      "caption": "First time at a UT game and now I get the hype 🤘🏈🧡\n\n#TexasLonghorns #HookEm #UTFootball #AustinTexas",
+      "permalink": "https://www.instagram.com/reel/DgDv23PyiFz/",
+      "posted": "2026-11-22T21:16:18+0000",
+      "thumb": "thumbs/18135609508682366.jpg",
+      "video": "https://scontent-sea5-1.cdninstagram.com/o1/v/t16/f2/m84/AQOWAVmycfTJsRFyGl9QVuudjVzs_v7Z0bxjBbIx0Ur1CWprNEQVBP6yXIDsi8tqRgNWFV69s196UIGc_N0Ukg9B1W8SUnbYkBjGKcs.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ohc=23rKlhbD9JsQ7kNvwGVqK8p&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTE0MjY4OTY4NTMyNzUyMSwiYXNzZXRfYWdlX2RheXMiOjI4LCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6MjQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=be15ebd7dfa76d47&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC8zOTI1NkExRDE1OTM0QzM3ODU5RjVFNDQxM0FDNjVCRF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzkwMUYyOTZCN0MxODQ2NzY4NTM1QUNDNDc5RkU2NDVDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbCusLMpdGHBBUCKAJDMywXQDhVP3ztkWgYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZazBAQA&_nc_gid=akgjn0iNiW0QMlupcWmU0A&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U-jEqdBSpJTo3SYt3GO8jLSJ5t1DeE_hs85A8FxSg4R0P479QrkDTkce4PVIAxol-iCSkjKlkav8fXnoj_fH7Patx_iHiAnHHnY8lO91iwHOkG7UAN6eE3VYpJ6iOKcNPrhW&oh=00_AQULbgZez7zwvMeTBrQets2ouXOcfx0gXvuQfvekM44zcw&oe=6B2B50C3",
+      "refreshed": true,
+      "on_profile": true,
+      "_turl": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/921013197_18643235347017055_7691438497846497096_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=EyE1MzwIP_gQ7kNvwHEKAMZ&_nc_oc=AdoiVBWrOBI9HZ2PDrsWbQcvUccSiivzBKm69aWRTMNYXf6Dd_A7ty0XuNU0hLCv74U&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=akgjn0iNiW0QMlupcWmU0A&_nc_tpa=Q5bMBQKkP-qdgXoyBKXvqO-gXyjmCeU25ApTZxvfPmHDMxN6OSgNBSJYGg4yFLnBgOt9LdrSOx3d4oT2HQ&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQXAWHywusiIeZ-fqPoDlQLuDkq3RpPWVrq1CUPmTMLuOg&oe=6B2F5EAA",
+      "shortcode": "DgDv23PyiFz",
+      "shared_to_feed": true,
+      "likes": 242,
+      "likes_organic": 237,
+      "comments": 11,
+      "views": 5627,
+      "reach": 4569,
+      "saves": 21,
+      "shares": 8,
+      "interactions": 290,
+      "avg_watch_s": 6.4,
+      "total_watch_min": 493.0,
+      "api": {
+        "likes": 242,
+        "views": 5627,
+        "comments": 11
+      }
+    },
+    {
+      "id": "17998419165062521",
+      "type": "REELS",
+      "media_type": "VIDEO",
+      "title": "The iconic Double Wear foundation just got a new formula and I had to try it!🌸💖",
+      "caption": "The iconic Double Wear foundation just got a new formula and I had to try it!🌸💖\nesteelauder communityxseen\n#EsteeLauder #GiftedByEsteeLauder #DoubleWear #MadeForMore #communityxseen",
+      "permalink": "https://www.instagram.com/reel/DgA23hhyqBq/",
+      "posted": "2026-11-21T18:19:11+0000",
+      "thumb": "thumbs/17998419165062521.jpg",
+      "video": null,
+      "refreshed": true,
+      "on_profile": true,
+      "_turl": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/924601876_18642984019017055_5219468997255610779_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=S_UXWbX0Lf8Q7kNvwGMG87_&_nc_oc=Adrj-VLB28nnclOcIM4imAL3P6M6TQq3Lmts7UUPDSdxqtRDeAqk0zvvU0NdoKO-lRg&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=akgjn0iNiW0QMlupcWmU0A&_nc_tpa=Q5bMBQJB7ewnIygt2bJHK0OlChwZtv5HsHfLnabtJ-Au34eqURgkktHZNOEdJZsS_C0OH0jbgaVGrkxT8g&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQU7FiyUWmdmFO5A0ZlIdumsqEgQZl9u8YDG0XctSo_-cw&oe=6B2F6492",
+      "shortcode": "DgA23hhyqBq",
+      "shared_to_feed": true,
+      "likes": 44,
+      "likes_organic": 44,
+      "comments": 14,
+      "views": 1464,
+      "reach": 1000,
+      "saves": 1,
+      "shares": 7,
+      "interactions": 71,
+      "avg_watch_s": 5.3,
+      "total_watch_min": 89.9,
+      "api": {
+        "likes": 44,
+        "views": 1464,
+        "comments": 14
+      }
+    },
+    {
+      "id": "18115348889121777",
+      "type": "REELS",
+      "media_type": "VIDEO",
+      "title": "The lights are even prettier in person 🥹✨🎄",
+      "caption": "The lights are even prettier in person 🥹✨🎄\n\n📍 Lake Austin Lights\n\n#LakeAustinLights #AustinTX #ChristmasInAustin #HolidayLights",
+      "permalink": "https://www.instagram.com/reel/Df9L1-AyaYI/",
+      "posted": "2026-11-20T08:07:58+0000",
+      "thumb": "thumbs/18115348889121777.jpg",
+      "video": null,
+      "refreshed": true,
+      "on_profile": true,
+      "_turl": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/918234074_18642977500017055_746408316739939569_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=aUlgHQIrV2MQ7kNvwFsSJNx&_nc_oc=Adq2RkOWfsq_HJ6kH_eG3WV5A1PYzUimQmMJfyPC6WLgPtoK_bzpa3n8bPRn6NFQdDs&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=akgjn0iNiW0QMlupcWmU0A&_nc_tpa=Q5bMBQK1AAWZ-K3LBI_rId0CzueuuOana_3TceOZ2IgrmhuZMkX72ZCNdbzsf0p6Q9R7X0xPB1cRShGB_w&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQUL2_b63So3_yKwkttiZeGA2IhBHo74yIytZrSpM-R-zQ&oe=6B2F49BA",
+      "shortcode": "Df9L1-AyaYI",
+      "shared_to_feed": true,
+      "likes": 70,
+      "likes_organic": 70,
+      "comments": 7,
+      "views": 3726,
+      "reach": 3006,
+      "saves": 21,
+      "shares": 58,
+      "interactions": 162,
+      "avg_watch_s": 4.1,
+      "total_watch_min": 214.2,
+      "api": {
+        "likes": 70,
+        "views": 3726,
+        "comments": 7
+      }
+    },
+    {
+      "id": "18064354541534609",
+      "type": "REELS",
+      "media_type": "VIDEO",
+      "title": "I’ve seen this all over TikTok and now I get the hype 🥹✨ cocoandeve",
+      "caption": "I’ve seen this all over TikTok and now I get the hype 🥹✨ cocoandeve\n\n#cocoandevepartner #ad #SelfTanning #BeautyReels",
+      "permalink": "https://www.instagram.com/reel/Df7y9M2ycvG/",
+      "posted": "2026-11-19T19:09:29+0000",
+      "thumb": "thumbs/18064354541534609.jpg",
+      "video": "https://scontent-sea5-1.cdninstagram.com/o1/v/t16/f2/m84/AQMIdSJBUmmCXViOLHz4Pcovbq-Ukk9WtAiY_Tyno7uV9FULITcqYqrC1c9onRP8zq1pRQGZ6atoQubrBcsORSIZ7dNHaJ1vL_X6TEU.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ohc=n9OGW2Dhw1kQ7kNvwHGqfnf&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQ4OTM3NTE2OTc4NjE4OSwiYXNzZXRfYWdlX2RheXMiOjMyLCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6MjEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=5e449ffafbd620b5&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC8yOTdERDZEOEI3ODM0Q0ExOTFDOUUxRTNCRDQ3MjZCOF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0UzREIzRkM4NDQ4RTRCRjdCMEJEMkY0QUREOUZGNEE4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaaxfXehaWlBRUCKAJDMywXQDVu2RaHKwIYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=akgjn0iNiW0QMlupcWmU0A&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U06UTvz7k2raG16IOEJKkr4aw6ewselJPeqikXTIC4Pxuoo--sZV0xjvmIj185anbDs7iPsfKoJFxsC7B0Obxai1lfV3tCSlpkOjZWBB-xmg8iMsnx4_MXgU259t18G830cQ&oh=00_AQVEYrG9prDMFM1W_993w2NdNkboqsBpdd6elXnzfsCRoA&oe=6B2B4C76",
+      "refreshed": true,
+      "on_profile": true,
+      "_turl": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/914643739_18642021532017055_4909580046302688016_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=xe4FwA4wWhMQ7kNvwHXVJH4&_nc_oc=Adr2MMyNXoYGMLiViKmfrkPRzRQsewWhZBiTjLjS2MdOMfQj00qw2ZXqZLi602JFPyk&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=akgjn0iNiW0QMlupcWmU0A&_nc_tpa=Q5bMBQKJ-_zh48gQWQX91fOEyVIszIxHha8y4bwwPfkn_WBdwx_WdbcxH1qFcvzSOcCFbFjdzzZgs2MYSQ&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQU0Wtoq6Ahj3VnxPOYkjcvVU9UInWP6voyq8cmKpNuQ2A&oe=6B2F5F46",
+      "shortcode": "Df7y9M2ycvG",
+      "shared_to_feed": true,
+      "likes": 43,
+      "likes_organic": 43,
+      "comments": 19,
+      "views": 1866,
+      "reach": 1115,
+      "saves": 3,
+      "shares": 2,
+      "interactions": 72,
+      "avg_watch_s": 5.3,
+      "total_watch_min": 118.2,
+      "api": {
+        "likes": 43,
+        "views": 1866,
+        "comments": 19
+      }
+    },
+    {
+      "id": "18416785858092480",
+      "type": "REELS",
+      "media_type": "VIDEO",
+      "title": "My new favorite scents origenfragrances 🤍✨ Find them at Walmart! 🛍️ ",
+      "caption": "My new favorite scents origenfragrances 🤍✨ Find them at Walmart! 🛍️ \n\n #OrigenFragrances #Holiday #gifted",
+      "permalink": "https://www.instagram.com/reel/Df372k_Sx01/",
+      "posted": "2026-11-18T07:13:35+0000",
+      "thumb": "thumbs/18416785858092480.jpg",
+      "video": "https://scontent-sea5-1.cdninstagram.com/o1/v/t16/f2/m84/AQOPOyRdS8qgNUSj_TQcQYAvjdo86r1l5JcdBanqCMgwBnnluHi-TA9Mds3ZcsntufXzic2cu04w3825YsHD_zq6uKDLQP8RV5wjJM0.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ohc=akJCDy9F8IoQ7kNvwEUSB3X&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQ0ODYzNDk5MDE4OTQwNywiYXNzZXRfYWdlX2RheXMiOjMzLCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6MjAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=cd99d9164c34094a&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9CRjYxQTQ2OTQwQzc0MjE0OUY0NDAwMDgwQ0ZGMUM1NF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzIxQ0RFQ0JCQjE5MDQ1MEFCOTBEOTU1Njc5MTM2MjJDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa-7f7f0-GSBRUCKAJDMywXQDTEGJN0vGoYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=akgjn0iNiW0QMlupcWmU0A&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U8o7ifpDw1wakmyCMXhAvj5sYhABjMV3DlD0PW6g_vwQPwzl-lsKZE3Z6GajeJu9ferLltO30qX6KYXebeTH9at37uR8pP5jXD6HIfwTWAsFvEbBgnRTLZXj2k3DL8KB5E7d&oh=00_AQWmVBEQXrn3k_TsQNxMRKFnm7yqPJvTfWSDevX751LKbw&oe=6B2B519E",
+      "refreshed": true,
+      "on_profile": true,
+      "_turl": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/912919206_18641584132017055_3873788599491114967_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=68T4IqHXi5QQ7kNvwH5we6v&_nc_oc=Adq6zvQyZ8139ClbaPXPPmn3mXAMIBKW_xd4L_DiPuy-OpeQ5DdZj4YVYnRehR_7EgQ&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=akgjn0iNiW0QMlupcWmU0A&_nc_tpa=Q5bMBQL7hYZ-rmt1AoWW0FhVtbkuCSDFzwInNQFwSdAfsUXhojxrKtCwZSiv7DpE7ywM0P4LKKpYMLQVnQ&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQV_s_5P1FsjxggniDfh061HPdZd9pAZ6tVOpjB9rg7C3g&oe=6B2F71B6",
+      "shortcode": "Df372k_Sx01",
+      "shared_to_feed": true,
+      "likes": 35,
+      "likes_organic": 35,
+      "comments": 13,
+      "views": 1477,
+      "reach": 901,
+      "saves": 0,
+      "shares": 1,
+      "interactions": 54,
+      "avg_watch_s": 5.5,
+      "total_watch_min": 97.7,
+      "api": {
+        "likes": 35,
+        "views": 1477,
+        "comments": 13
+      }
+    },
+    {
+      "id": "18502059271107061",
+      "type": "REELS",
+      "media_type": "VIDEO",
+      "title": "The easiest Christmas drink 🎄🥂✨",
+      "caption": "The easiest Christmas drink 🎄🥂✨\n\nAll you need is bellissimaprosecco Zero Sugar Sparkling Rosé, raspberries & rosemary ❤️\n\nFind it at heb !\n\n#BellissimaProsecco #ChristmasDrinks",
+      "permalink": "https://www.instagram.com/reel/Df3UWoiNz80/",
+      "posted": "2026-11-18T01:30:09+0000",
+      "thumb": "thumbs/18502059271107061.jpg",
+      "video": null,
+      "refreshed": true,
+      "on_profile": true,
+      "_turl": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/921799583_18643052872017055_6312398967461849168_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=CtkRF_hfIFAQ7kNvwEYNjQL&_nc_oc=AdpDEfZ5ev7vLhvfuxAmN_C84stMZNrZ-BKIqANZscJHKfG3Gk_-FwGrld9d7lzLec4&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=akgjn0iNiW0QMlupcWmU0A&_nc_tpa=Q5bMBQLfD1CW1tFRGVTskEJUhmovj9cs46jgxZfYx2CQHtPdP-imTv0YXKgB2bYWr-Z_qPWyA4za5lZN9Q&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQXFNU7lLyide99syTfE-1wIO8guI2zqiJA3TgIfqT-Fkw&oe=6B2F7786",
+      "shortcode": "Df3UWoiNz80",
+      "shared_to_feed": true,
+      "likes": 33,
+      "likes_organic": 33,
+      "comments": 11,
+      "views": 1531,
+      "reach": 966,
+      "saves": 0,
+      "shares": 0,
+      "interactions": 50,
+      "avg_watch_s": 4.9,
+      "total_watch_min": 91.3,
+      "api": {
+        "likes": 33,
+        "views": 1531,
+        "comments": 11
+      }
+    },
+    {
+      "id": "18158081461525635",
+      "type": "REELS",
+      "media_type": "VIDEO",
+      "title": "POV: he understood the assignment 🤍🥞✨",
+      "caption": "POV: he understood the assignment 🤍🥞✨\n\n📍 jpspancakecompany\n\n#JPsPancakeCompany #PancakesForDessert #AustinFoodie #ATXFood #AustinEats",
+      "permalink": "https://www.instagram.com/reel/Df265Zgyv2d/",
+      "posted": "2026-11-17T21:42:19+0000",
+      "thumb": "thumbs/18158081461525635.jpg",
+      "video": null,
+      "refreshed": true,
+      "on_profile": true,
+      "_turl": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/910601815_18641540356017055_655711935345941374_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=-Q4iUfdVPv8Q7kNvwFfoB92&_nc_oc=AdrNdxBm0fnmpMu9Ha_MpgbelrRZR_Pnr5C0CQSdhA6ABeH3QfhiEXvPp1E15qjQ6fA&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=akgjn0iNiW0QMlupcWmU0A&_nc_tpa=Q5bMBQKqxD9ocyu_A6dMGA51l-UfU6lYXMBCwJ87ti6kG76ehPcBpSWtuStmeLSCvRDaMFPihnoMK1S-KA&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQXyxEQSpX5l9diFl23CpSl8TQbxgDqYBnQPRWMJmWqkPQ&oe=6B2F6724",
+      "shortcode": "Df265Zgyv2d",
+      "shared_to_feed": true,
+      "likes": 28,
+      "likes_organic": 28,
+      "comments": 8,
+      "views": 1415,
+      "reach": 931,
+      "saves": 3,
+      "shares": 1,
+      "interactions": 42,
+      "avg_watch_s": 4.8,
+      "total_watch_min": 77.9,
+      "api": {
+        "likes": 28,
+        "views": 1415,
+        "comments": 8
+      }
+    },
+    {
+      "id": "18118136990083707",
+      "type": "FEED",
+      "media_type": "CAROUSEL_ALBUM",
+      "title": "Did my nails at home and I’m loving how they turned out! 💫🌟✨💅🏼 btartboxnails",
+      "caption": "Did my nails at home and I’m loving how they turned out! 💫🌟✨💅🏼 btartboxnails\n Use my code LILIMA10 for 10% off 🤍",
+      "permalink": "https://www.instagram.com/p/DfqmEcnDRZ-/",
+      "posted": "2026-11-13T02:48:40+0000",
+      "thumb": "thumbs/18118136990083707.jpg",
+      "video": null,
+      "refreshed": true,
+      "on_profile": true,
+      "_turl": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/907302310_18639694090017055_4184327883394198988_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=0jNh76qJp2EQ7kNvwH9bUD6&_nc_oc=AdpcBhvHaMfI8lvrh_-AmajCIwNSWadakUE9MJmyG_l_wy8TY4CKsTJ6HhXjiyAsrbI&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=akgjn0iNiW0QMlupcWmU0A&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQWxWRe8XFM8uE4lt6eo50B_85lhzS5yB7XDFW5nmf4MvQ&oe=6B2F427B",
+      "shortcode": "DfqmEcnDRZ-",
+      "shared_to_feed": null,
+      "likes": 97,
+      "likes_organic": 97,
+      "comments": 18,
+      "views": 5014,
+      "reach": 2796,
+      "saves": 1,
+      "shares": 7,
+      "interactions": 125,
+      "avg_watch_s": 0.0,
+      "total_watch_min": 0.0,
+      "api": {
+        "likes": 97,
+        "views": 5014,
+        "comments": 18
+      }
+    },
+    {
+      "id": "18104935955035657",
+      "type": "REELS",
+      "media_type": "VIDEO",
+      "title": "Cozy season is here🎄💖vspink #gifted #pinkpartner",
+      "caption": "Cozy season is here🎄💖vspink #gifted #pinkpartner",
+      "permalink": "https://www.instagram.com/reel/Dfly5X2ypHC/",
+      "posted": "2026-11-11T06:05:27+0000",
+      "thumb": "thumbs/18104935955035657.jpg",
+      "video": "https://scontent-sea5-1.cdninstagram.com/o1/v/t2/f2/m86/AQNO1aIy9-hYd2bXYQRD2M95bBduGWZ_azyvT50j9Vh0T3YUz72Lo36vPh0yvQnCeAckIHGs83qeeskKA1dR0XBfS4KReFj9BBkXQw8.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ohc=1XBjUeVImZYQ7kNvwFIIYAJ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjE4Mzg3MDAzMjUyNDkxMywiYXNzZXRfYWdlX2RheXMiOjQwLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MjUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=a5e44438e50b765d&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC85MTVBNDlBOTNFNTQ0QzU5ODQwNzJCMDgxMEIyQ0YzMl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzA0N0E2NkVCQjFCNjRDQTdCMEQ4NzhERUNFNjAyODA3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbi2bHY-43hBxUCKAJDMywXQDlu2RaHKwIYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=akgjn0iNiW0QMlupcWmU0A&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=UwAORGu-Lb64R013Cyw4prrTbuph-OJoZOxH-mLSBZ1uDEq7WVelWyGFnsXWQ1DEgGy3kRoxCaeWuzQ9wckVrWvqCwD7i_oIksmtSl6f9Hm_zSgCHhxb-25TBaSZxKTCghx8&oh=00_AQWQp1jrBNPORtlqD15DAGNnA2oa0xRlzoiRBlzzZL7VRg&oe=6B2B68CA",
+      "refreshed": true,
+      "on_profile": true,
+      "_turl": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/902370864_18639719218017055_5465949051407428090_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=1bqTGVUhje0Q7kNvwF0HJI4&_nc_oc=AdorkI-2fODdLVYxyV6KICUrpO4l33XL4EzHKtEZ1sjm7hz0dLLxCGCanLkGXKhzuaU&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=akgjn0iNiW0QMlupcWmU0A&_nc_tpa=Q5bMBQIFtraKQlprOKtqf3qJpY35Sb_EmapielikJT1cIbhD63Jz0vj1UgRKFPJXp0oWj_H-IqWdHxn-uQ&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQXWgoTRwK99uGBWe10kcLSpelpDoiuHpeTY_0Tc3F5Ifw&oe=6B2F755F",
+      "shortcode": "Dfly5X2ypHC",
+      "shared_to_feed": true,
+      "likes": 46,
+      "likes_organic": 46,
+      "comments": 9,
+      "views": 1863,
+      "reach": 1157,
+      "saves": 0,
+      "shares": 4,
+      "interactions": 62,
+      "avg_watch_s": 5.1,
+      "total_watch_min": 116.1,
+      "api": {
+        "likes": 46,
+        "views": 1863,
+        "comments": 9
+      }
+    },
+    {
+      "id": "18171782536474588",
+      "type": "REELS",
+      "media_type": "VIDEO",
+      "title": "Keep Batiste_US on hand for quick refreshes between all the holiday plans🩵❤️",
+      "caption": "Keep Batiste_US on hand for quick refreshes between all the holiday plans🩵❤️\nShop your favorites at UltaBeauty! #batistepartner",
+      "permalink": "https://www.instagram.com/reel/DfifN12tptB/",
+      "posted": "2026-11-09T23:15:15+0000",
+      "thumb": "thumbs/18171782536474588.jpg",
+      "video": "https://scontent-sea5-1.cdninstagram.com/o1/v/t2/f2/m86/AQP-l1-f9hqQVgIeDOASG827xPIEeUsHJd6JL1SNx5sEsRd7rViJYmagc3HXWhdC1ZuYttV1mKoctVJTUnXVne7MxR_kZcZAVoGJQto.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ohc=snu56GTfFWcQ7kNvwGb755O&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6OTgzMTk5Njc4MTk3ODYwLCJhc3NldF9hZ2VfZGF5cyI6NDEsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoyNiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=5ec9ba4a7064eda7&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8yMTY4RDc3MzZFRjg0MDM2OUFCMTg2NENFNzFBNzk1RF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzM4RjM5MUI2MjA1RTRGNkZCMUU2MTFCMTdFNUZGRjA3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbIwf-44I2_AxUCKAJDMywXQDpEGJN0vGoYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=akgjn0iNiW0QMlupcWmU0A&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=UwbH2GlSU6CwQghLl0Ylw7JBsVgfAwGR3AKLyyZUcxCvKr0jFRPTuCVzZKbxB6CRSAGocBIH5wOYDj9NhkYoTVbN0B9-j8VoYMjsFDoxrtlVyJALgiB5KbaKnHQXZgU0L0ar&oh=00_AQV8GqBTTcG-Rxltv9e7x6kiTmflIPD_iY0V8Lfblk4tjg&oe=6B2B6C15",
+      "refreshed": true,
+      "on_profile": true,
+      "_turl": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/906490033_18639719047017055_3211855819010615126_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=_hdfX392MKoQ7kNvwG9CEdw&_nc_oc=AdopGRKmtb8aHnLi6WwsbVnKf39uEUqqpBGKbL6sOa4zlhzvTexXChx2OAiPG_WkagU&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=akgjn0iNiW0QMlupcWmU0A&_nc_tpa=Q5bMBQLFz1E9ETwk77RdfXPyXf0Bv0r5wW6TMRij1OhUzRHzYQHJQ1vHy3EVObDdsnO3kIWoaZltKR7Pjg&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQU9Le3ahgi9qy1TO-7KpuJfwsxN0-79FRkF1zifKFHNSQ&oe=6B2F437A",
+      "shortcode": "DfifN12tptB",
+      "shared_to_feed": true,
+      "likes": 67,
+      "likes_organic": 67,
+      "comments": 21,
+      "views": 2139,
+      "reach": 1223,
+      "saves": 1,
+      "shares": 10,
+      "interactions": 102,
+      "avg_watch_s": 6.8,
+      "total_watch_min": 169.4,
+      "api": {
+        "likes": 67,
+        "views": 2139,
+        "comments": 21
+      }
+    },
+    {
+      "id": "18120366647329038",
+      "type": "REELS",
+      "media_type": "VIDEO",
+      "title": "Ok oficialmente no me da pena dar cringe en internet🥹❤️📸",
+      "caption": "Ok oficialmente no me da pena dar cringe en internet🥹❤️📸\n\n#contentcreation #austin #atx",
+      "permalink": "https://www.instagram.com/reel/Dfh5ppGSXEN/",
+      "posted": "2026-11-09T17:51:08+0000",
+      "thumb": "thumbs/18120366647329038.jpg",
+      "video": null,
+      "refreshed": true,
+      "on_profile": true,
+      "_turl": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/900634298_18638821630017055_8318198849304504637_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=HHk85o6hfLgQ7kNvwE9t0pV&_nc_oc=Adrzg75srhdRimvvYlxIx5MsqQX833IOjaTy5R1Q2xukZ_5N4uFOU9CtTIc84qdRrRE&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=akgjn0iNiW0QMlupcWmU0A&_nc_tpa=Q5bMBQJ8SciNZX5DhPL1lcjfrFWOWCvaD7YNI-2vfipf8ftvTtB2_vLLRv3JaARsT0JmKruwJRocYndu9w&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQXWINjmJzOLDVHN9GWh7kfbRynsS-i5gFuIgDmiIROT-g&oe=6B2F604D",
+      "shortcode": "Dfh5ppGSXEN",
+      "shared_to_feed": true,
+      "likes": 61,
+      "likes_organic": 61,
+      "comments": 32,
+      "views": 2304,
+      "reach": 1358,
+      "saves": 2,
+      "shares": 2,
+      "interactions": 102,
+      "avg_watch_s": 7.4,
+      "total_watch_min": 200.4,
+      "api": {
+        "likes": 61,
+        "views": 2304,
+        "comments": 32
+      }
+    },
+    {
+      "id": "17963845115998098",
+      "type": "FEED",
+      "media_type": "CAROUSEL_ALBUM",
+      "title": "A day at tiktok HQ learning more about the world of content creation and this marketing gi",
+      "caption": "A day at tiktok HQ learning more about the world of content creation and this marketing girlie couldn’t be happier 💻✨#tiktokcreatornetworks #austincontentcreator",
+      "permalink": "https://www.instagram.com/p/DffnWOIkUPA/",
+      "posted": "2026-11-08T20:28:11+0000",
+      "thumb": "thumbs/17963845115998098.jpg",
+      "video": null,
+      "refreshed": true,
+      "on_profile": true,
+      "_turl": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/861528036_18638194597017055_1955209812233571185_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=e4gAP7jOBeMQ7kNvwFJUAHL&_nc_oc=Adq-1-_yJNmccmwM2E8Hx08ST6vJpvSaoiuYHM4nANYu-qSM_As9gHp7RU6u3A9CTVM&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=akgjn0iNiW0QMlupcWmU0A&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQW30BLnimHW2wGK2z5XUy8mnxyXKQmC5mJmjmcRrYCkOg&oe=6B2F7391",
+      "shortcode": "DffnWOIkUPA",
+      "shared_to_feed": null,
+      "likes": 243,
+      "likes_organic": 243,
+      "comments": 24,
+      "views": 6154,
+      "reach": 2063,
+      "saves": 1,
+      "shares": 1,
+      "interactions": 270,
+      "avg_watch_s": 0.0,
+      "total_watch_min": 0.0,
+      "api": {
+        "likes": 243,
+        "views": 6154,
+        "comments": 24
+      }
+    }
+  ]
+}
