@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-23T17:55:47+00:00",
+  "updated": "2026-12-24T17:47:59+00:00",
   "platforms": {
     "instagram": {
-      "followers": 5739,
+      "followers": 5734,
       "url": "https://www.instagram.com/lilimagana16/",
-      "avg_views": 2287
+      "avg_views": 2255
     },
     "youtube": {
       "followers": 13300,
@@ -15,120 +15,115 @@
     },
     "tiktok": {
       "followers": 3074,
-      "likes": 79961,
+      "likes": 79963,
       "videos": 116,
-      "views": 1061992,
+      "views": 1062102,
       "url": "https://www.tiktok.com/@lilimagana16",
-      "avg_views": 2202
+      "avg_views": 2203
     }
   },
-  "total_followers": 22113,
+  "total_followers": 22108,
   "profile": {
     "username": "lilimagana16",
     "name": "Lili Magaña",
     "bio": "Austin, texas 🇺🇸🇸🇻\n•Lifestyle •Travel • Spanglish\n📧: lilimagana19@gmail.com",
-    "followers": 5739,
+    "followers": 5734,
     "following": 2047,
-    "posts": 283
+    "posts": 284
   },
   "headline": {
-    "followers": 5739,
-    "avg_reel_views": 2287,
-    "engagement_rate_pct": 2.44,
-    "posts_per_month": 17.0,
-    "avg_reel_watch_s": 6.4
+    "followers": 5734,
+    "avg_reel_views": 2255,
+    "engagement_rate_pct": 2.42,
+    "posts_per_month": 17.3,
+    "avg_reel_watch_s": 6.2
   },
   "last_30_days": {
-    "views": 187989,
-    "reach": 62991,
-    "accounts_engaged": 2594,
-    "total_interactions": 5506,
-    "likes": 4051,
-    "comments": 369,
-    "shares": 437,
-    "saves": 372,
-    "profile_views": 7102,
+    "views": 190244,
+    "reach": 62386,
+    "accounts_engaged": 2552,
+    "total_interactions": 5584,
+    "likes": 4078,
+    "comments": 409,
+    "shares": 448,
+    "saves": 367,
+    "profile_views": 6980,
     "profile_links_taps": 0
   },
   "audience": {
     "engaged_by_country": [
       {
         "country": "US",
-        "count": 1676,
-        "share": 59.1
+        "count": 1497,
+        "share": 57.2
       },
       {
         "country": "SV",
-        "count": 328,
-        "share": 11.6
+        "count": 321,
+        "share": 12.3
       },
       {
         "country": "MX",
-        "count": 154,
-        "share": 5.4
+        "count": 145,
+        "share": 5.5
       },
       {
         "country": "PR",
-        "count": 147,
-        "share": 5.2
+        "count": 141,
+        "share": 5.4
       },
       {
         "country": "IN",
-        "count": 79,
-        "share": 2.8
+        "count": 76,
+        "share": 2.9
       },
       {
         "country": "ES",
         "count": 47,
-        "share": 1.7
+        "share": 1.8
       },
       {
         "country": "CA",
-        "count": 43,
+        "count": 40,
         "share": 1.5
       },
       {
         "country": "AR",
-        "count": 38,
-        "share": 1.3
+        "count": 37,
+        "share": 1.4
       },
       {
         "country": "CL",
-        "count": 26,
-        "share": 0.9
-      },
-      {
-        "country": "BR",
-        "count": 24,
-        "share": 0.8
+        "count": 25,
+        "share": 1.0
       },
       {
         "country": "CO",
-        "count": 24,
+        "count": 22,
         "share": 0.8
       },
       {
         "country": "DE",
-        "count": 19,
-        "share": 0.7
+        "count": 20,
+        "share": 0.8
       },
       {
-        "country": "GB",
-        "count": 16,
-        "share": 0.6
+        "country": "BR",
+        "count": 18,
+        "share": 0.7
       },
       {
         "country": "GT",
         "count": 15,
-        "share": 0.5
+        "share": 0.6
       },
       {
-        "country": "EC",
+        "country": "GB",
         "count": 14,
         "share": 0.5
       },
       {
-        "country": "IT",
+        "country": "EC",
         "count": 13,
         "share": 0.5
       },
@@ -138,9 +133,14 @@
         "share": 0.5
       },
       {
+        "country": "IT",
+        "count": 12,
+        "share": 0.5
+      },
+      {
         "country": "AU",
         "count": 12,
-        "share": 0.4
+        "share": 0.5
       },
       {
         "country": "HN",
@@ -149,12 +149,22 @@
       },
       {
         "country": "ZA",
+        "count": 10,
+        "share": 0.4
+      },
+      {
+        "country": "PK",
+        "count": 10,
+        "share": 0.4
+      },
+      {
+        "country": "PE",
         "count": 9,
         "share": 0.3
       },
       {
-        "country": "PK",
-        "count": 9,
+        "country": "IR",
+        "count": 8,
         "share": 0.3
       },
       {
@@ -163,23 +173,13 @@
         "share": 0.3
       },
       {
-        "country": "PE",
-        "count": 8,
-        "share": 0.3
-      },
-      {
         "country": "FR",
-        "count": 7,
+        "count": 6,
         "share": 0.2
       },
       {
         "country": "ID",
-        "count": 7,
-        "share": 0.2
-      },
-      {
-        "country": "IR",
-        "count": 7,
+        "count": 6,
         "share": 0.2
       },
       {
@@ -188,17 +188,7 @@
         "share": 0.2
       },
       {
-        "country": "PA",
-        "count": 6,
-        "share": 0.2
-      },
-      {
         "country": "NL",
-        "count": 6,
-        "share": 0.2
-      },
-      {
-        "country": "TR",
         "count": 6,
         "share": 0.2
       },
@@ -218,49 +208,54 @@
         "share": 0.2
       },
       {
+        "country": "TR",
+        "count": 5,
+        "share": 0.2
+      },
+      {
         "country": "TT",
         "count": 4,
-        "share": 0.1
+        "share": 0.2
       },
       {
         "country": "NP",
         "count": 4,
-        "share": 0.1
+        "share": 0.2
+      },
+      {
+        "country": "PY",
+        "count": 4,
+        "share": 0.2
       },
       {
         "country": "BO",
         "count": 4,
-        "share": 0.1
+        "share": 0.2
       },
       {
         "country": "SK",
         "count": 4,
-        "share": 0.1
+        "share": 0.2
       },
       {
         "country": "IE",
         "count": 4,
-        "share": 0.1
+        "share": 0.2
+      },
+      {
+        "country": "EG",
+        "count": 4,
+        "share": 0.2
       },
       {
         "country": "UY",
         "count": 4,
-        "share": 0.1
+        "share": 0.2
       },
       {
         "country": "AT",
         "count": 4,
-        "share": 0.1
-      },
-      {
-        "country": "BD",
-        "count": 3,
-        "share": 0.1
-      },
-      {
-        "country": "JP",
-        "count": 3,
-        "share": 0.1
+        "share": 0.2
       },
       {
         "country": "DO",
@@ -273,7 +268,12 @@
         "share": 0.1
       },
       {
-        "country": "TN",
+        "country": "NI",
+        "count": 3,
+        "share": 0.1
+      },
+      {
+        "country": "LK",
         "count": 3,
         "share": 0.1
       }
@@ -281,13 +281,13 @@
     "followers_by_country": [
       {
         "country": "US",
-        "count": 2277,
+        "count": 2279,
         "share": 41.5
       },
       {
         "country": "SV",
-        "count": 2165,
-        "share": 39.4
+        "count": 2168,
+        "share": 39.5
       },
       {
         "country": "PR",
@@ -311,7 +311,7 @@
       },
       {
         "country": "CA",
-        "count": 48,
+        "count": 47,
         "share": 0.9
       },
       {
@@ -440,13 +440,13 @@
         "share": 0.1
       },
       {
-        "country": "AU",
+        "country": "NL",
         "count": 5,
         "share": 0.1
       },
       {
-        "country": "NL",
-        "count": 5,
+        "country": "AU",
+        "count": 4,
         "share": 0.1
       },
       {
@@ -490,7 +490,12 @@
         "share": 0.0
       },
       {
-        "country": "SG",
+        "country": "PY",
+        "count": 2,
+        "share": 0.0
+      },
+      {
+        "country": "KE",
         "count": 2,
         "share": 0.0
       },
@@ -498,27 +503,22 @@
         "country": "SY",
         "count": 2,
         "share": 0.0
-      },
-      {
-        "country": "AT",
-        "count": 2,
-        "share": 0.0
       }
     ],
     "followers_by_age": [
       {
         "age": "25-34",
-        "count": 3011,
+        "count": 3013,
         "share": 54.4
       },
       {
         "age": "35-44",
-        "count": 1493,
-        "share": 27.0
+        "count": 1492,
+        "share": 26.9
       },
       {
         "age": "45-54",
-        "count": 519,
+        "count": 520,
         "share": 9.4
       },
       {
@@ -545,7 +545,7 @@
     "followers_by_gender": [
       {
         "gender": "M",
-        "count": 3306,
+        "count": 3308,
         "share": 59.7
       },
       {
@@ -562,38 +562,43 @@
     "followers_by_city": [
       {
         "city": "San Salvador, San Salvador Department",
-        "count": 1036,
-        "share": 37.6
+        "count": 1047,
+        "share": 38.0
       },
       {
         "city": "Santa Tecla, La Libertad Department",
-        "count": 294,
-        "share": 10.7
+        "count": 288,
+        "share": 10.5
       },
       {
         "city": "Antiguo Cuscatlán, La Libertad Department",
-        "count": 137,
-        "share": 5.0
+        "count": 141,
+        "share": 5.1
       },
       {
         "city": "Austin, Texas",
-        "count": 104,
-        "share": 3.8
+        "count": 103,
+        "share": 3.7
       },
       {
         "city": "Mejicanos, San Salvador Department",
-        "count": 89,
-        "share": 3.2
+        "count": 84,
+        "share": 3.0
       },
       {
         "city": "New York, New York",
         "count": 84,
-        "share": 3.1
+        "share": 3.0
       },
       {
         "city": "San Juan, San Juan",
-        "count": 79,
-        "share": 2.9
+        "count": 82,
+        "share": 3.0
+      },
+      {
+        "city": "Colón, La Libertad Department",
+        "count": 57,
+        "share": 2.1
       },
       {
         "city": "Los Angeles, California",
@@ -602,12 +607,7 @@
       },
       {
         "city": "Soyapango, San Salvador Department",
-        "count": 54,
-        "share": 2.0
-      },
-      {
-        "city": "Colón, La Libertad Department",
-        "count": 53,
+        "count": 52,
         "share": 1.9
       },
       {
@@ -616,14 +616,14 @@
         "share": 1.7
       },
       {
-        "city": "Santa Ana, Santa Ana Department",
-        "count": 46,
-        "share": 1.7
+        "city": "Houston, Texas",
+        "count": 45,
+        "share": 1.6
       },
       {
-        "city": "Houston, Texas",
-        "count": 46,
-        "share": 1.7
+        "city": "Santa Ana, Santa Ana Department",
+        "count": 44,
+        "share": 1.6
       },
       {
         "city": "Washington D.C., Washington, District of Columbia",
@@ -636,23 +636,18 @@
         "share": 1.3
       },
       {
-        "city": "Apopa, San Salvador Department",
-        "count": 30,
-        "share": 1.1
-      },
-      {
         "city": "Opico, La Libertad Department",
         "count": 30,
         "share": 1.1
       },
       {
         "city": "Chicago, Illinois",
-        "count": 28,
-        "share": 1.0
+        "count": 29,
+        "share": 1.1
       },
       {
         "city": "Delgado, San Salvador Department",
-        "count": 27,
+        "count": 28,
         "share": 1.0
       },
       {
@@ -661,7 +656,7 @@
         "share": 1.0
       },
       {
-        "city": "Dallas, Texas",
+        "city": "Apopa, San Salvador Department",
         "count": 26,
         "share": 0.9
       },
@@ -671,18 +666,28 @@
         "share": 0.9
       },
       {
-        "city": "Ponce, Ponce",
-        "count": 25,
+        "city": "Dallas, Texas",
+        "count": 24,
         "share": 0.9
-      },
-      {
-        "city": "San Marcos, San Salvador Department",
-        "count": 23,
-        "share": 0.8
       },
       {
         "city": "Guatemala City, Guatemala Department",
         "count": 23,
+        "share": 0.8
+      },
+      {
+        "city": "Ponce, Ponce",
+        "count": 23,
+        "share": 0.8
+      },
+      {
+        "city": "Zaragoza, La Libertad Department",
+        "count": 23,
+        "share": 0.8
+      },
+      {
+        "city": "San Marcos, San Salvador Department",
+        "count": 22,
         "share": 0.8
       },
       {
@@ -696,18 +701,13 @@
         "share": 0.8
       },
       {
-        "city": "Zaragoza, La Libertad Department",
+        "city": "Nuevo Cuscatlán, La Libertad Department",
         "count": 20,
         "share": 0.7
       },
       {
         "city": "Philadelphia, Pennsylvania",
-        "count": 19,
-        "share": 0.7
-      },
-      {
-        "city": "Nuevo Cuscatlán, La Libertad Department",
-        "count": 19,
+        "count": 18,
         "share": 0.7
       },
       {
@@ -721,6 +721,11 @@
         "share": 0.6
       },
       {
+        "city": "Ilopango, San Salvador Department",
+        "count": 14,
+        "share": 0.5
+      },
+      {
         "city": "Tegucigalpa, Francisco Morazán Department",
         "count": 14,
         "share": 0.5
@@ -731,17 +736,12 @@
         "share": 0.5
       },
       {
-        "city": "Mexico City, Distrito Federal",
-        "count": 13,
-        "share": 0.5
-      },
-      {
         "city": "Alexandria, Virginia",
         "count": 12,
         "share": 0.4
       },
       {
-        "city": "Fort Worth, Texas",
+        "city": "Ahuachapán, Ahuachapán Department",
         "count": 12,
         "share": 0.4
       },
@@ -751,12 +751,12 @@
         "share": 0.4
       },
       {
-        "city": "Ilopango, San Salvador Department",
+        "city": "Mexico City, Distrito Federal",
         "count": 12,
         "share": 0.4
       },
       {
-        "city": "Ahuachapán, Ahuachapán Department",
+        "city": "Fort Worth, Texas",
         "count": 11,
         "share": 0.4
       },
@@ -766,7 +766,7 @@
         "share": 0.4
       },
       {
-        "city": "Sacramento, California",
+        "city": "Escalón, San Salvador Department",
         "count": 11,
         "share": 0.4
       },
@@ -776,12 +776,12 @@
         "share": 0.4
       },
       {
-        "city": "San Jose, California",
+        "city": "Conchagua, La Unión Department",
         "count": 10,
         "share": 0.4
       },
       {
-        "city": "Escalón, San Salvador Department",
+        "city": "Charlotte, North Carolina",
         "count": 10,
         "share": 0.4
       }
@@ -789,281 +789,281 @@
     "engaged_by_age": [
       {
         "age": "25-34",
-        "count": 1487,
-        "share": 51.3
+        "count": 1388,
+        "share": 51.9
       },
       {
         "age": "18-24",
-        "count": 549,
-        "share": 18.9
+        "count": 501,
+        "share": 18.7
       },
       {
         "age": "35-44",
-        "count": 507,
-        "share": 17.5
+        "count": 500,
+        "share": 18.7
       },
       {
         "age": "45-54",
-        "count": 163,
-        "share": 5.6
+        "count": 139,
+        "share": 5.2
       },
       {
         "age": "13-17",
-        "count": 120,
-        "share": 4.1
+        "count": 87,
+        "share": 3.3
       },
       {
         "age": "55-64",
-        "count": 46,
-        "share": 1.6
+        "count": 39,
+        "share": 1.5
       },
       {
         "age": "65+",
-        "count": 27,
-        "share": 0.9
+        "count": 22,
+        "share": 0.8
       }
     ],
     "engaged_by_gender": [
       {
         "gender": "F",
-        "count": 1321,
-        "share": 45.6
+        "count": 1243,
+        "share": 46.4
       },
       {
         "gender": "M",
-        "count": 1082,
-        "share": 37.3
+        "count": 1010,
+        "share": 37.7
       },
       {
         "gender": "U",
-        "count": 496,
-        "share": 17.1
+        "count": 423,
+        "share": 15.8
       }
     ],
     "engaged_by_city": [
       {
         "city": "San Salvador, San Salvador Department",
-        "count": 179,
-        "share": 18.7
+        "count": 175,
+        "share": 19.8
       },
       {
         "city": "Austin, Texas",
-        "count": 175,
-        "share": 18.3
+        "count": 146,
+        "share": 16.6
       },
       {
         "city": "Houston, Texas",
-        "count": 51,
+        "count": 47,
         "share": 5.3
-      },
-      {
-        "city": "Santa Tecla, La Libertad Department",
-        "count": 45,
-        "share": 4.7
       },
       {
         "city": "Los Angeles, California",
         "count": 44,
-        "share": 4.6
+        "share": 5.0
+      },
+      {
+        "city": "Santa Tecla, La Libertad Department",
+        "count": 42,
+        "share": 4.8
       },
       {
         "city": "San Juan, San Juan",
-        "count": 36,
-        "share": 3.8
-      },
-      {
-        "city": "New York, New York",
-        "count": 31,
-        "share": 3.2
+        "count": 38,
+        "share": 4.3
       },
       {
         "city": "Washington D.C., Washington, District of Columbia",
-        "count": 30,
+        "count": 29,
+        "share": 3.3
+      },
+      {
+        "city": "New York, New York",
+        "count": 27,
         "share": 3.1
       },
       {
         "city": "Antiguo Cuscatlán, La Libertad Department",
-        "count": 27,
+        "count": 25,
         "share": 2.8
       },
       {
         "city": "San Antonio, Texas",
-        "count": 25,
-        "share": 2.6
-      },
-      {
-        "city": "Round Rock, Texas",
         "count": 17,
-        "share": 1.8
+        "share": 1.9
       },
       {
         "city": "Dallas, Texas",
         "count": 15,
-        "share": 1.6
-      },
-      {
-        "city": "Mexico City, Distrito Federal",
-        "count": 15,
-        "share": 1.6
+        "share": 1.7
       },
       {
         "city": "Santiago, Santiago Metropolitan Region",
         "count": 14,
+        "share": 1.6
+      },
+      {
+        "city": "Mexico City, Distrito Federal",
+        "count": 13,
         "share": 1.5
       },
       {
-        "city": "Fort Worth, Texas",
+        "city": "Round Rock, Texas",
         "count": 12,
-        "share": 1.3
+        "share": 1.4
+      },
+      {
+        "city": "Philadelphia, Pennsylvania",
+        "count": 11,
+        "share": 1.2
       },
       {
         "city": "Cedar Park, Texas",
-        "count": 12,
-        "share": 1.3
-      },
-      {
-        "city": "Leander, Texas",
-        "count": 12,
-        "share": 1.3
+        "count": 11,
+        "share": 1.2
       },
       {
         "city": "Chicago, Illinois",
-        "count": 12,
-        "share": 1.3
-      },
-      {
-        "city": "Hutto, Texas",
         "count": 11,
         "share": 1.2
       },
       {
         "city": "Carolina, Carolina",
-        "count": 11,
-        "share": 1.2
-      },
-      {
-        "city": "Phoenix, Arizona",
         "count": 10,
-        "share": 1.0
-      },
-      {
-        "city": "Del Valle, Texas",
-        "count": 10,
-        "share": 1.0
+        "share": 1.1
       },
       {
         "city": "Madrid, Comunidad de Madrid",
         "count": 10,
+        "share": 1.1
+      },
+      {
+        "city": "Miami, Florida",
+        "count": 10,
+        "share": 1.1
+      },
+      {
+        "city": "Fort Worth, Texas",
+        "count": 9,
         "share": 1.0
       },
       {
-        "city": "Liberty Hill, Texas",
+        "city": "Phoenix, Arizona",
         "count": 9,
-        "share": 0.9
+        "share": 1.0
       },
       {
-        "city": "Dessau, Texas",
+        "city": "Leander, Texas",
         "count": 9,
-        "share": 0.9
+        "share": 1.0
       },
       {
-        "city": "Philadelphia, Pennsylvania",
+        "city": "Manor, Texas",
         "count": 8,
-        "share": 0.8
+        "share": 0.9
+      },
+      {
+        "city": "Del Valle, Texas",
+        "count": 8,
+        "share": 0.9
+      },
+      {
+        "city": "Baltimore, Maryland",
+        "count": 8,
+        "share": 0.9
       },
       {
         "city": "Pflugerville, Texas",
         "count": 8,
-        "share": 0.8
+        "share": 0.9
       },
       {
-        "city": "Mejicanos, San Salvador Department",
+        "city": "Bengaluru, Karnataka",
         "count": 8,
-        "share": 0.8
+        "share": 0.9
       },
       {
-        "city": "Miami, Florida",
-        "count": 8,
-        "share": 0.8
-      },
-      {
-        "city": "Manor, Texas",
+        "city": "Alexandria, Virginia",
         "count": 7,
-        "share": 0.7
+        "share": 0.8
+      },
+      {
+        "city": "Hutto, Texas",
+        "count": 7,
+        "share": 0.8
       },
       {
         "city": "Bakersfield, California",
         "count": 7,
-        "share": 0.7
+        "share": 0.8
       },
       {
-        "city": "Baltimore, Maryland",
+        "city": "Liberty Hill, Texas",
         "count": 7,
-        "share": 0.7
+        "share": 0.8
+      },
+      {
+        "city": "Soyapango, San Salvador Department",
+        "count": 7,
+        "share": 0.8
       },
       {
         "city": "Arlington, Virginia",
         "count": 7,
-        "share": 0.7
+        "share": 0.8
       },
       {
         "city": "Monterrey, Nuevo León",
         "count": 7,
-        "share": 0.7
+        "share": 0.8
       },
       {
-        "city": "Bengaluru, Karnataka",
+        "city": "San Francisco, California",
         "count": 7,
+        "share": 0.8
+      },
+      {
+        "city": "Bayamon, Bayamón",
+        "count": 6,
         "share": 0.7
-      },
-      {
-        "city": "Quito, Pichincha Province",
-        "count": 6,
-        "share": 0.6
-      },
-      {
-        "city": "Georgetown, Texas",
-        "count": 6,
-        "share": 0.6
-      },
-      {
-        "city": "Montreal, Quebec",
-        "count": 6,
-        "share": 0.6
-      },
-      {
-        "city": "Mustang Ridge, Texas",
-        "count": 6,
-        "share": 0.6
-      },
-      {
-        "city": "Dripping Springs, Texas",
-        "count": 6,
-        "share": 0.6
       },
       {
         "city": "Santa Ana, Santa Ana Department",
         "count": 6,
-        "share": 0.6
+        "share": 0.7
       },
       {
-        "city": "Guaynabo, Guaynabo",
+        "city": "Colón, La Libertad Department",
         "count": 6,
-        "share": 0.6
+        "share": 0.7
+      },
+      {
+        "city": "Dessau, Texas",
+        "count": 6,
+        "share": 0.7
       },
       {
         "city": "Tegucigalpa, Francisco Morazán Department",
         "count": 6,
-        "share": 0.6
+        "share": 0.7
+      },
+      {
+        "city": "San José Villanueva, La Libertad Department",
+        "count": 6,
+        "share": 0.7
       },
       {
         "city": "Guatemala City, Guatemala Department",
         "count": 6,
+        "share": 0.7
+      },
+      {
+        "city": "Reno, Nevada",
+        "count": 5,
         "share": 0.6
       },
       {
-        "city": "Silver Spring, Maryland",
-        "count": 6,
+        "city": "Mejicanos, San Salvador Department",
+        "count": 5,
         "share": 0.6
       }
     ]
@@ -1083,10 +1083,10 @@
       "id": "18121875160887469",
       "permalink": "https://www.instagram.com/reel/DeqL5YbNz5f/",
       "thumb": "thumbs/18121875160887469.jpg",
-      "video": "https://scontent-sjc3-1.cdninstagram.com/o1/v/t16/f2/m84/AQMagRH8iGZ7KsBaIyne-bAvu5o9FTok-zZQd9GYRzfW27SgWRZg2wc6Tl-FFTGAaek43t-8aLEUylhCXMWUJW1i_3cV4J9ffiUhn6k.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_ohc=VlHujUteVpEQ7kNvwG5GnoV&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQ0MjUwMzA1NDY4MDk5NywiYXNzZXRfYWdlX2RheXMiOjY1LCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6MTcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=36e074d6addd93b&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9EQzRDNTEzMkY0Qjk0MTkzODYxMTY5MEUwRTlDQ0QyMF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0EyQkExRjE2REUwMjQ0MDRCQzYyQzk5NkFEOUNEMTdGX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbKjsui3fyPBRUCKAJDMywXQDFMzMzMzM0YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=6R2J0uhv8G4qWBkXkUlejQ&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U4GqWgSmOFkV0xlVbcaIGlD3vaudE1Xo_i6ea6n2AAJakdVPrE5GaItzl4Vt-yeud-JfNzLRvQJaZtpZQx4lyKR77t0JDiwPorhpw14hQy2FNayVMMIj5TqzihqvQGTCJB4m&oh=00_AQWyKPTOWsrBHfZZ_BSWy2rL6eOAZ_gDeNiVOqIqRG2pMg&oe=6B2DD71B",
-      "views": 175723,
+      "video": "https://scontent-sjc3-1.cdninstagram.com/o1/v/t16/f2/m84/AQMagRH8iGZ7KsBaIyne-bAvu5o9FTok-zZQd9GYRzfW27SgWRZg2wc6Tl-FFTGAaek43t-8aLEUylhCXMWUJW1i_3cV4J9ffiUhn6k.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_ohc=sQn30hzu3tkQ7kNvwHVteSm&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQ0MjUwMzA1NDY4MDk5NywiYXNzZXRfYWdlX2RheXMiOjY2LCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6MTcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=36e074d6addd93b&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9EQzRDNTEzMkY0Qjk0MTkzODYxMTY5MEUwRTlDQ0QyMF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0EyQkExRjE2REUwMjQ0MDRCQzYyQzk5NkFEOUNEMTdGX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbKjsui3fyPBRUCKAJDMywXQDFMzMzMzM0YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=U0kgblOC4I9L_91uOjSrTA&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=UyuA06JpgGQWShsCkIF0i5LLoyqFFp8sGiJht2q5YzEf33mvLVuyefp7qXdYH-_XTd3mXtcMlyplTRws9vMsAQ_vGxnU_iZxh5DP73QLkDJ-SZGiraYX-WiJxCEMvIF5Q5U_&oh=00_AQVebq8MW0inUGsHPGvmbZl-tZn8DyOp-8bR8Iq9WyVklg&oe=6B2F289B",
+      "views": 175724,
       "reach": 48915,
-      "likes": 7073,
+      "likes": 7074,
       "comments": 59,
       "saves": 159,
       "shares": 298,
@@ -1114,7 +1114,7 @@
       "id": "18104935955035657",
       "permalink": "https://www.instagram.com/reel/Dfly5X2ypHC/",
       "thumb": "thumbs/18104935955035657.jpg",
-      "video": "https://scontent-sjc3-1.cdninstagram.com/o1/v/t2/f2/m86/AQNO1aIy9-hYd2bXYQRD2M95bBduGWZ_azyvT50j9Vh0T3YUz72Lo36vPh0yvQnCeAckIHGs83qeeskKA1dR0XBfS4KReFj9BBkXQw8.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_ohc=1XBjUeVImZYQ7kNvwHeX-RK&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjE4Mzg3MDAzMjUyNDkxMywiYXNzZXRfYWdlX2RheXMiOjQyLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MjUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=a5e44438e50b765d&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC85MTVBNDlBOTNFNTQ0QzU5ODQwNzJCMDgxMEIyQ0YzMl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzA0N0E2NkVCQjFCNjRDQTdCMEQ4NzhERUNFNjAyODA3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbi2bHY-43hBxUCKAJDMywXQDlu2RaHKwIYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=6R2J0uhv8G4qWBkXkUlejQ&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U0QWJnM9qCQn__sRjaRLWl0Ny2YFpDI1MWeq4xGMSdzBi9bgb-Z6pYB23JPZ4HzOotLPmLzP6lP03TZEZYORqwCi8sUfgGtOQvxjm8-yF74sSddY_A7ZUamDmHKyvNvpnm4T&oh=00_AQUHO-Cpmt3sgI3iDJc8QAPdEh9N3xk3HJwGKFaH9HMwDQ&oe=6B2DD38A",
+      "video": "https://scontent-sjc3-1.cdninstagram.com/o1/v/t2/f2/m86/AQNO1aIy9-hYd2bXYQRD2M95bBduGWZ_azyvT50j9Vh0T3YUz72Lo36vPh0yvQnCeAckIHGs83qeeskKA1dR0XBfS4KReFj9BBkXQw8.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_ohc=v6NC6jLbIFMQ7kNvwF-7YSu&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjE4Mzg3MDAzMjUyNDkxMywiYXNzZXRfYWdlX2RheXMiOjQzLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MjUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=a5e44438e50b765d&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC85MTVBNDlBOTNFNTQ0QzU5ODQwNzJCMDgxMEIyQ0YzMl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzA0N0E2NkVCQjFCNjRDQTdCMEQ4NzhERUNFNjAyODA3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbi2bHY-43hBxUCKAJDMywXQDlu2RaHKwIYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=U0kgblOC4I9L_91uOjSrTA&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=UyGRx5EZf5tBi9j9Bnca3fO282wsYtDyuYJHTPCMaCquMva6ka8moWhaBQJNd47Y-aeaGjM-T7sKmHCYGb6EZu2TlJ1JXraKmuMttXSnj47uvz99qtpeJMn7a8GOkON2yWgb&oh=00_AQUHgOKKQkJjwMok2JYdsaIh4hpHOdY-53W-eryBXfQKJA&oe=6B2F250A",
       "views": 129985,
       "reach": 15436,
       "likes": 4420,
@@ -1144,9 +1144,9 @@
       "permalink": "https://www.instagram.com/p/DQAU-VYkspy/",
       "thumb": "thumbs/18060362084434756.jpg",
       "video": null,
-      "views": 65001,
-      "reach": 22957,
-      "likes": 3807,
+      "views": 65007,
+      "reach": 22962,
+      "likes": 3808,
       "comments": 221,
       "saves": 76,
       "shares": 46,
@@ -1185,14 +1185,14 @@
       "id": "18075678866218259",
       "permalink": "https://www.instagram.com/reel/DSTxMCvDQcW/",
       "thumb": "thumbs/18075678866218259.jpg",
-      "video": "https://scontent-sjc3-1.cdninstagram.com/o1/v/t2/f2/m86/AQNA9XcwPIdUIuIXiKMt5t6WTYZFG7OkfG7hZpvIyR264pnYtsitnf0IZ1iDsERZ-w6LNAwL0ppqc19emQPXSLT1AY3qZ0GWYS4sZvk.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_ohc=W9sEmCe9rCoQ7kNvwHAomIz&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTEzOTgzMTQwMTU2NzQyNiwiYXNzZXRfYWdlX2RheXMiOjM3MiwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjE1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=f01fa68ec8fddc24&_nc_vs=HBkcFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xODQzNDRFODc2NTlDODBEMEVDM0M0MEMzQTE1MzlBMV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmhNPa3PWqhgQVAigCQzMsF0Avu2RaHKwIGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=AQFs0gQS_BjfIVEE3shqrw&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=Uxu22DwPtpd16ya_2PZUsgQkXJOd2Y-cQpsRbvZKBDpms6CMzbsXig3ymxONngbTLA2IzOS8rdfy3q6lqMEG1OMs8JYMhGz0ZBGnRfGOE3LJuR3sw1Qr2UWA8UkQSsw9UTG0&oh=00_AQUtZQjdOBDaOgz6UHrD9TdIeuadE9C2ZVauEsCl5z9bgQ&oe=6B2DFD9A",
-      "views": 30691,
-      "reach": 19595,
-      "likes": 643,
+      "video": "https://scontent-sjc3-1.cdninstagram.com/o1/v/t2/f2/m86/AQNA9XcwPIdUIuIXiKMt5t6WTYZFG7OkfG7hZpvIyR264pnYtsitnf0IZ1iDsERZ-w6LNAwL0ppqc19emQPXSLT1AY3qZ0GWYS4sZvk.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_ohc=W9sEmCe9rCoQ7kNvwEfMyNQ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTEzOTgzMTQwMTU2NzQyNiwiYXNzZXRfYWdlX2RheXMiOjM3MywidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjE1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=f01fa68ec8fddc24&_nc_vs=HBkcFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xODQzNDRFODc2NTlDODBEMEVDM0M0MEMzQTE1MzlBMV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmhNPa3PWqhgQVAigCQzMsF0Avu2RaHKwIGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=npH39yJrcdKT0gOSgUR-Kg&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U9XDtEKSIFdVJKbkKCcMpOqjuH-zF4PEjd6AcpEVYU3ETkRLjx46qMvDRZrltGOesxguNge4YamSnzDO1GQdOufjC4gc-wlPfuM0v7k6rUGSxYY3wtAik9igRu2xvI_A8Puf&oh=00_AQWWPxjMS5YDnzFHsRaqdvYGpZ9naqqEMQNfPX0Br8CPPA&oe=6B2F4F1A",
+      "views": 30776,
+      "reach": 19683,
+      "likes": 645,
       "comments": 18,
-      "saves": 718,
-      "shares": 1228,
-      "interactions": 2631,
+      "saves": 723,
+      "shares": 1238,
+      "interactions": 2648,
       "post_links": [
         "https://www.instagram.com/reel/DSTxMCvDQcW/"
       ],
@@ -1301,8 +1301,8 @@
       "permalink": "https://www.instagram.com/p/DfqmEcnDRZ-/",
       "thumb": "thumbs/18118136990083707.jpg",
       "video": null,
-      "views": 7383,
-      "reach": 4028,
+      "views": 7384,
+      "reach": 4032,
       "likes": 146,
       "comments": 26,
       "saves": 6,
@@ -1388,7 +1388,7 @@
       "id": "18171782536474588",
       "permalink": "https://www.instagram.com/reel/DfifN12tptB/",
       "thumb": "thumbs/18171782536474588.jpg",
-      "video": "https://scontent-sjc3-1.cdninstagram.com/o1/v/t2/f2/m86/AQP-l1-f9hqQVgIeDOASG827xPIEeUsHJd6JL1SNx5sEsRd7rViJYmagc3HXWhdC1ZuYttV1mKoctVJTUnXVne7MxR_kZcZAVoGJQto.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_ohc=snu56GTfFWcQ7kNvwFnLwED&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6OTgzMTk5Njc4MTk3ODYwLCJhc3NldF9hZ2VfZGF5cyI6NDMsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoyNiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=5ec9ba4a7064eda7&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8yMTY4RDc3MzZFRjg0MDM2OUFCMTg2NENFNzFBNzk1RF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzM4RjM5MUI2MjA1RTRGNkZCMUU2MTFCMTdFNUZGRjA3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbIwf-44I2_AxUCKAJDMywXQDpEGJN0vGoYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=6R2J0uhv8G4qWBkXkUlejQ&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U090gt3VBU17GsG5lEYemkdjc6DZXOktpGAneEqMFviwTwCH9iy7WreY8465IbbGm4k8u2pdQJy7kyRnXaYntH4u_St80H2C17tLGJAnElvsIxoPyBWZDde4fhPX6aYwvRtr&oh=00_AQWXm0WzlfX-h7ljEqUf3j1I2kWBouZy4Qv5zUuaP1-ipQ&oe=6B2DD6D5",
+      "video": "https://scontent-sjc3-1.cdninstagram.com/o1/v/t2/f2/m86/AQP-l1-f9hqQVgIeDOASG827xPIEeUsHJd6JL1SNx5sEsRd7rViJYmagc3HXWhdC1ZuYttV1mKoctVJTUnXVne7MxR_kZcZAVoGJQto.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_ohc=snu56GTfFWcQ7kNvwGzc3gs&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6OTgzMTk5Njc4MTk3ODYwLCJhc3NldF9hZ2VfZGF5cyI6NDQsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoyNiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=5ec9ba4a7064eda7&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8yMTY4RDc3MzZFRjg0MDM2OUFCMTg2NENFNzFBNzk1RF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzM4RjM5MUI2MjA1RTRGNkZCMUU2MTFCMTdFNUZGRjA3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbIwf-44I2_AxUCKAJDMywXQDpEGJN0vGoYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=U0kgblOC4I9L_91uOjSrTA&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U9ucCCEzW-a5TBKH3ewr8nQlBTAdvCrNFd4AcQaxouTg-hJlJ8DAMNl5-_7q-XYxidXZkywZCv_wm8l2e2d_FD7Na0v4NzytO3mL30spKUeMlgA-68fx-FzC8t0Ybxaa08Kt&oh=00_AQV_e51y25fq0Rom2gf5P9UmaHVhIGBuPxEgSSQAeLpTXw&oe=6B2F2855",
       "views": 3904,
       "reach": 2277,
       "likes": 114,
@@ -1417,9 +1417,9 @@
       "id": "17928999480429276",
       "permalink": "https://www.instagram.com/reel/DfbYZ55NBRV/",
       "thumb": "thumbs/17928999480429276.jpg",
-      "video": "https://scontent-sjc3-1.cdninstagram.com/o1/v/t16/f2/m84/AQN_f1s7IXTnGBCHiX4zW6dVCwOyXANT4hw8azhNCEtVLJazaU6rvbltmECw3z-0uGG8PtItc7pUrkWGUGDL5UXkQd228Lt1TzMV5JU.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_ohc=aA1NaZ6hw1AQ7kNvwEnWb2z&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTEzMTUzNTg4OTcyODU3OCwiYXNzZXRfYWdlX2RheXMiOjQ2LCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6MTcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=2d570b216f0a460b&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC82ODlCQzhBMDg2MUE0QkJBQjYzNEU1OTg2MkE2MDVGOF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzU2NENCRTAzQTBEMTRFRTBCRDgzRjg0OTdFOUMzRDJFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaEkZCsh8iCBBUCKAJDMywXQDG7peNT988YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=6R2J0uhv8G4qWBkXkUlejQ&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=UxYQaau6Mr61Y5eExG9z5adop_3wreCYeNeb7DMwRwjhBUwj2q-tftj4eD2t1nE6gI_Zpe5GYQuzxFz5A__2AyfH-pae3hj46hUvQG7yyw2dm1HrR5pA_ebSqRulIVT6j9Rm&oh=00_AQVuV9SYCV-CLnHWsfsKh2eNASzaAS3Gcg8R-jY_d4FJag&oe=6B2DDA3B",
-      "views": 3791,
-      "reach": 2598,
+      "video": "https://scontent-sjc3-1.cdninstagram.com/o1/v/t16/f2/m84/AQN_f1s7IXTnGBCHiX4zW6dVCwOyXANT4hw8azhNCEtVLJazaU6rvbltmECw3z-0uGG8PtItc7pUrkWGUGDL5UXkQd228Lt1TzMV5JU.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_ohc=aA1NaZ6hw1AQ7kNvwHOoiNE&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTEzMTUzNTg4OTcyODU3OCwiYXNzZXRfYWdlX2RheXMiOjQ3LCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6MTcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=2d570b216f0a460b&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC82ODlCQzhBMDg2MUE0QkJBQjYzNEU1OTg2MkE2MDVGOF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzU2NENCRTAzQTBEMTRFRTBCRDgzRjg0OTdFOUMzRDJFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaEkZCsh8iCBBUCKAJDMywXQDG7peNT988YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=U0kgblOC4I9L_91uOjSrTA&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U_iOFgu5koo3VkWI11SvtvWu5FQBFdMnPX2XalX185AbjPan5U6okydMA_kK1bzWoU0k0NFfbgxNw4Fmx9mgOXTY88aGmxiHdwFJBJsfKyLXn59S0xbcd2MJ11Jhjhw5NCtJ&oh=00_AQXJvb9bmL-gK8NEiHH1pNQLKWQd5X5YDr9z3uue_IQj5g&oe=6B2F2BBB",
+      "views": 3794,
+      "reach": 2601,
       "likes": 125,
       "comments": 6,
       "saves": 16,
@@ -1445,9 +1445,9 @@
       "id": "17928999480429276",
       "permalink": "https://www.instagram.com/reel/DfbYZ55NBRV/",
       "thumb": "thumbs/17928999480429276.jpg",
-      "video": "https://scontent-sjc3-1.cdninstagram.com/o1/v/t16/f2/m84/AQN_f1s7IXTnGBCHiX4zW6dVCwOyXANT4hw8azhNCEtVLJazaU6rvbltmECw3z-0uGG8PtItc7pUrkWGUGDL5UXkQd228Lt1TzMV5JU.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_ohc=aA1NaZ6hw1AQ7kNvwEnWb2z&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTEzMTUzNTg4OTcyODU3OCwiYXNzZXRfYWdlX2RheXMiOjQ2LCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6MTcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=2d570b216f0a460b&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC82ODlCQzhBMDg2MUE0QkJBQjYzNEU1OTg2MkE2MDVGOF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzU2NENCRTAzQTBEMTRFRTBCRDgzRjg0OTdFOUMzRDJFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaEkZCsh8iCBBUCKAJDMywXQDG7peNT988YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=6R2J0uhv8G4qWBkXkUlejQ&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=UxYQaau6Mr61Y5eExG9z5adop_3wreCYeNeb7DMwRwjhBUwj2q-tftj4eD2t1nE6gI_Zpe5GYQuzxFz5A__2AyfH-pae3hj46hUvQG7yyw2dm1HrR5pA_ebSqRulIVT6j9Rm&oh=00_AQVuV9SYCV-CLnHWsfsKh2eNASzaAS3Gcg8R-jY_d4FJag&oe=6B2DDA3B",
-      "views": 3791,
-      "reach": 2598,
+      "video": "https://scontent-sjc3-1.cdninstagram.com/o1/v/t16/f2/m84/AQN_f1s7IXTnGBCHiX4zW6dVCwOyXANT4hw8azhNCEtVLJazaU6rvbltmECw3z-0uGG8PtItc7pUrkWGUGDL5UXkQd228Lt1TzMV5JU.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_ohc=aA1NaZ6hw1AQ7kNvwHOoiNE&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTEzMTUzNTg4OTcyODU3OCwiYXNzZXRfYWdlX2RheXMiOjQ3LCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6MTcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=2d570b216f0a460b&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC82ODlCQzhBMDg2MUE0QkJBQjYzNEU1OTg2MkE2MDVGOF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzU2NENCRTAzQTBEMTRFRTBCRDgzRjg0OTdFOUMzRDJFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaEkZCsh8iCBBUCKAJDMywXQDG7peNT988YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=U0kgblOC4I9L_91uOjSrTA&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U_iOFgu5koo3VkWI11SvtvWu5FQBFdMnPX2XalX185AbjPan5U6okydMA_kK1bzWoU0k0NFfbgxNw4Fmx9mgOXTY88aGmxiHdwFJBJsfKyLXn59S0xbcd2MJ11Jhjhw5NCtJ&oh=00_AQXJvb9bmL-gK8NEiHH1pNQLKWQd5X5YDr9z3uue_IQj5g&oe=6B2F2BBB",
+      "views": 3794,
+      "reach": 2601,
       "likes": 125,
       "comments": 6,
       "saves": 16,
@@ -1474,8 +1474,8 @@
       "permalink": "https://www.instagram.com/reel/DgqKN_lNDib/",
       "thumb": "thumbs/18121485004806955.jpg",
       "video": null,
-      "views": 3564,
-      "reach": 2132,
+      "views": 3571,
+      "reach": 2139,
       "likes": 104,
       "comments": 33,
       "saves": 7,
@@ -1503,8 +1503,8 @@
       "permalink": "https://www.instagram.com/reel/DgGa7DEt3Z1/",
       "thumb": "thumbs/18080841944732429.jpg",
       "video": null,
-      "views": 2778,
-      "reach": 2066,
+      "views": 2787,
+      "reach": 2068,
       "likes": 77,
       "comments": 22,
       "saves": 5,
@@ -1531,7 +1531,7 @@
       "permalink": "https://www.instagram.com/reel/DfJcmjsNiuX/",
       "thumb": "thumbs/18132576590494319.jpg",
       "video": null,
-      "views": 2753,
+      "views": 2754,
       "reach": 1744,
       "likes": 67,
       "comments": 12,
@@ -1558,7 +1558,7 @@
       "id": "18064354541534609",
       "permalink": "https://www.instagram.com/reel/Df7y9M2ycvG/",
       "thumb": "thumbs/18064354541534609.jpg",
-      "video": "https://scontent-sjc6-1.cdninstagram.com/o1/v/t16/f2/m84/AQMIdSJBUmmCXViOLHz4Pcovbq-Ukk9WtAiY_Tyno7uV9FULITcqYqrC1c9onRP8zq1pRQGZ6atoQubrBcsORSIZ7dNHaJ1vL_X6TEU.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ohc=rS5t73vFcHEQ7kNvwGkklMA&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQ4OTM3NTE2OTc4NjE4OSwiYXNzZXRfYWdlX2RheXMiOjMzLCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6MjEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=5e449ffafbd620b5&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC8yOTdERDZEOEI3ODM0Q0ExOTFDOUUxRTNCRDQ3MjZCOF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0UzREIzRkM4NDQ4RTRCRjdCMEJEMkY0QUREOUZGNEE4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaaxfXehaWlBRUCKAJDMywXQDVu2RaHKwIYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=6R2J0uhv8G4qWBkXkUlejQ&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U8f5LUZcDvDipA4v9DAjJzECKFby3GGQdYxAMAoSy0CFeoAzt3TnPHKvB59-e0fahqXPHwQ0QxQ2WUK-LtQiUxDQeBPEKxRzBmlKLS4Wqo4scKU936Mhkc_YIfvTCZsZFNce&oh=00_AQUqXeA68teGoWRR6fPVBj4leWEhtENyd34kqiWnIjeTXA&oe=6B2DEF76",
+      "video": "https://scontent-sjc6-1.cdninstagram.com/o1/v/t16/f2/m84/AQMIdSJBUmmCXViOLHz4Pcovbq-Ukk9WtAiY_Tyno7uV9FULITcqYqrC1c9onRP8zq1pRQGZ6atoQubrBcsORSIZ7dNHaJ1vL_X6TEU.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ohc=rS5t73vFcHEQ7kNvwFQT1m6&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQ4OTM3NTE2OTc4NjE4OSwiYXNzZXRfYWdlX2RheXMiOjM0LCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6MjEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=5e449ffafbd620b5&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC8yOTdERDZEOEI3ODM0Q0ExOTFDOUUxRTNCRDQ3MjZCOF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0UzREIzRkM4NDQ4RTRCRjdCMEJEMkY0QUREOUZGNEE4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaaxfXehaWlBRUCKAJDMywXQDVu2RaHKwIYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=U0kgblOC4I9L_91uOjSrTA&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U3MnwlT_3S-l6vUFqhh5Warp2zq8XLSRC7FY9OTxLTl1a--GtrytPyjZyTjw4rAkUhBmgKhfDqacFdRuDRmB7jHKfqaq6aDhGIFkF28_fIBnCV9ZateUURRnyHwAll7H7WqN&oh=00_AQV_SejxGISG2DRz41NMbTPG1AoV98z-iMh5-Mo5YFBtkQ&oe=6B2F40F6",
       "views": 1868,
       "reach": 1117,
       "likes": 43,
@@ -1587,8 +1587,8 @@
       "permalink": "https://www.instagram.com/reel/DeXp5_wSfbZ/",
       "thumb": "thumbs/18139524118618324.jpg",
       "video": null,
-      "views": 1660,
-      "reach": 951,
+      "views": 1661,
+      "reach": 953,
       "likes": 55,
       "comments": 17,
       "saves": 0,
@@ -1670,7 +1670,7 @@
       "id": "18416785858092480",
       "permalink": "https://www.instagram.com/reel/Df372k_Sx01/",
       "thumb": "thumbs/18416785858092480.jpg",
-      "video": "https://scontent-sjc6-1.cdninstagram.com/o1/v/t16/f2/m84/AQOPOyRdS8qgNUSj_TQcQYAvjdo86r1l5JcdBanqCMgwBnnluHi-TA9Mds3ZcsntufXzic2cu04w3825YsHD_zq6uKDLQP8RV5wjJM0.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ohc=7OGDArwKj1UQ7kNvwGK6Hkd&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQ0ODYzNDk5MDE4OTQwNywiYXNzZXRfYWdlX2RheXMiOjM1LCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6MjAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=cd99d9164c34094a&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9CRjYxQTQ2OTQwQzc0MjE0OUY0NDAwMDgwQ0ZGMUM1NF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzIxQ0RFQ0JCQjE5MDQ1MEFCOTBEOTU1Njc5MTM2MjJDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa-7f7f0-GSBRUCKAJDMywXQDTEGJN0vGoYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=6R2J0uhv8G4qWBkXkUlejQ&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=UwfqRqnGg0-lIrNksgmRd-CrEW3YSqpBODhNw8H96J8CQQ9MpBO5EWE_n7W_k38qLyfK1OHdME0AvKAJDydNHjyk4wmgurknpcc8mK5xldS5c9XfbsUg2_8G9GdjqUJJOYmZ&oh=00_AQVJlljgS0uH1ysWinHR3bJA8vUJhMm6Y--wGVL-NeJ-kQ&oe=6B2DF49E",
+      "video": "https://scontent-sjc6-1.cdninstagram.com/o1/v/t16/f2/m84/AQOPOyRdS8qgNUSj_TQcQYAvjdo86r1l5JcdBanqCMgwBnnluHi-TA9Mds3ZcsntufXzic2cu04w3825YsHD_zq6uKDLQP8RV5wjJM0.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ohc=7OGDArwKj1UQ7kNvwGafwAu&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQ0ODYzNDk5MDE4OTQwNywiYXNzZXRfYWdlX2RheXMiOjM2LCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6MjAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=cd99d9164c34094a&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9CRjYxQTQ2OTQwQzc0MjE0OUY0NDAwMDgwQ0ZGMUM1NF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzIxQ0RFQ0JCQjE5MDQ1MEFCOTBEOTU1Njc5MTM2MjJDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa-7f7f0-GSBRUCKAJDMywXQDTEGJN0vGoYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=U0kgblOC4I9L_91uOjSrTA&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U7RduHrviNcyqRBVMZjeFjY9aWKeFRCDgi53Pb-BJ00CgluaqZ2LSkH4cAmkZQXzf4Wxy0gWRHLUINT-aqjFVkv0wasPHmp02VVHjq574BDoRVsrMWw9cJP0oh3FR6yVhEwI&oh=00_AQXvoM8FVoEt4Djgy9ZwqCiAv5wkuhRjr9YekhNv0eq1lA&oe=6B2F461E",
       "views": 1479,
       "reach": 901,
       "likes": 35,
@@ -1713,11 +1713,11 @@
       "embed": null
     }
   ],
-  "campaigns_total_views": 344327,
+  "campaigns_total_views": 344441,
   "reels": {
     "skincare": {
       "count": 4,
-      "views": 6711,
+      "views": 6712,
       "avg_views": 1678,
       "engagement_pct": 1.08,
       "platforms": {
@@ -1730,7 +1730,7 @@
           "id": "18064354541534609",
           "permalink": "https://www.instagram.com/reel/Df7y9M2ycvG/",
           "thumb": "thumbs/18064354541534609.jpg",
-          "video": "https://scontent-sjc6-1.cdninstagram.com/o1/v/t16/f2/m84/AQMIdSJBUmmCXViOLHz4Pcovbq-Ukk9WtAiY_Tyno7uV9FULITcqYqrC1c9onRP8zq1pRQGZ6atoQubrBcsORSIZ7dNHaJ1vL_X6TEU.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ohc=rS5t73vFcHEQ7kNvwGkklMA&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQ4OTM3NTE2OTc4NjE4OSwiYXNzZXRfYWdlX2RheXMiOjMzLCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6MjEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=5e449ffafbd620b5&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC8yOTdERDZEOEI3ODM0Q0ExOTFDOUUxRTNCRDQ3MjZCOF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0UzREIzRkM4NDQ4RTRCRjdCMEJEMkY0QUREOUZGNEE4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaaxfXehaWlBRUCKAJDMywXQDVu2RaHKwIYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=6R2J0uhv8G4qWBkXkUlejQ&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U8f5LUZcDvDipA4v9DAjJzECKFby3GGQdYxAMAoSy0CFeoAzt3TnPHKvB59-e0fahqXPHwQ0QxQ2WUK-LtQiUxDQeBPEKxRzBmlKLS4Wqo4scKU936Mhkc_YIfvTCZsZFNce&oh=00_AQUqXeA68teGoWRR6fPVBj4leWEhtENyd34kqiWnIjeTXA&oe=6B2DEF76",
+          "video": "https://scontent-sjc6-1.cdninstagram.com/o1/v/t16/f2/m84/AQMIdSJBUmmCXViOLHz4Pcovbq-Ukk9WtAiY_Tyno7uV9FULITcqYqrC1c9onRP8zq1pRQGZ6atoQubrBcsORSIZ7dNHaJ1vL_X6TEU.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ohc=rS5t73vFcHEQ7kNvwFQT1m6&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQ4OTM3NTE2OTc4NjE4OSwiYXNzZXRfYWdlX2RheXMiOjM0LCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6MjEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=5e449ffafbd620b5&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC8yOTdERDZEOEI3ODM0Q0ExOTFDOUUxRTNCRDQ3MjZCOF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0UzREIzRkM4NDQ4RTRCRjdCMEJEMkY0QUREOUZGNEE4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaaxfXehaWlBRUCKAJDMywXQDVu2RaHKwIYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=U0kgblOC4I9L_91uOjSrTA&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U3MnwlT_3S-l6vUFqhh5Warp2zq8XLSRC7FY9OTxLTl1a--GtrytPyjZyTjw4rAkUhBmgKhfDqacFdRuDRmB7jHKfqaq6aDhGIFkF28_fIBnCV9ZateUURRnyHwAll7H7WqN&oh=00_AQV_SejxGISG2DRz41NMbTPG1AoV98z-iMh5-Mo5YFBtkQ&oe=6B2F40F6",
           "title": "I’ve seen this all over TikTok and now I get the hype 🥹✨ cocoandeve",
           "views": 1868,
           "likes": 43,
@@ -1748,7 +1748,7 @@
           "id": "18383260696300012",
           "permalink": "https://www.instagram.com/reel/DeQZSElt7Xr/",
           "thumb": "thumbs/18383260696300012.jpg",
-          "video": "https://scontent-sjc3-1.cdninstagram.com/o1/v/t16/f2/m84/AQMWc6jYRvlENQ29IZsuQp6nMtao1Le5xOV6sjdvKFs49I8L_WltbjUy8hAV0LR-iXBECv2loVKaXH2tUSLAElDELJ5VNvRRCzBpC6E.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_ohc=IPRMNV2JHfYQ7kNvwETBMl2&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTA4ODY2OTUwMzk0ODU3OCwiYXNzZXRfYWdlX2RheXMiOjc1LCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6MTgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=33d6839a8731694a&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC8wMTFFNTU1OTNBMzI0RDY0QURGMjU0MURFNzM4QzEzNV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0VEQ0EyMTJGOUY1RTQyQzY5MTVCOTE0RjM5ODcyOTc0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbEnPzw84jvAxUCKAJDMywXQDJu2RaHKwIYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=6R2J0uhv8G4qWBkXkUlejQ&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=UyjNczQSt2uBAvaOOEDAOxLdrScZiYoR2T8qhE945_sNZw5C7NHany5XxUKJes7_4Ze_u-sbtND8dScarTgPRUXvTIsHVLZdb5fVI-I4P4Hh_iNywYptNeKE53j2QXAF5j17&oh=00_AQUSpjO8RcrbtaANRhRz0fn-aSvjlK1swlF2-nhE-V0b1w&oe=6B2DF9CA",
+          "video": "https://scontent-sjc3-1.cdninstagram.com/o1/v/t16/f2/m84/AQMWc6jYRvlENQ29IZsuQp6nMtao1Le5xOV6sjdvKFs49I8L_WltbjUy8hAV0LR-iXBECv2loVKaXH2tUSLAElDELJ5VNvRRCzBpC6E.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_ohc=bMf3f0LoEXYQ7kNvwHF7m71&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTA4ODY2OTUwMzk0ODU3OCwiYXNzZXRfYWdlX2RheXMiOjc2LCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6MTgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=33d6839a8731694a&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC8wMTFFNTU1OTNBMzI0RDY0QURGMjU0MURFNzM4QzEzNV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0VEQ0EyMTJGOUY1RTQyQzY5MTVCOTE0RjM5ODcyOTc0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbEnPzw84jvAxUCKAJDMywXQDJu2RaHKwIYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=U0kgblOC4I9L_91uOjSrTA&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=UxW078KzFeZ94XkXzbeXw2LpavBuU52ft_B1ogxtGxowERXhipFRlrSRqKM7r0O_Wgtn2C6kZmToWaosSUZWN042trGAlaSp9OjXi6rWhg62lzXLCDlT2sU-m3wDFxM-zbE1&oh=00_AQX5YOtXCYGZn6QskY0CXIvd31oOScmFTTvWBBA0HHZalQ&oe=6B2F4B4A",
           "title": "My favorite thing right now? My nighttime routine 🤍 skinbetter ",
           "views": 1779,
           "likes": 42,
@@ -1784,9 +1784,9 @@
           "id": "17979391364917270",
           "permalink": "https://www.instagram.com/reel/DexmdiTtMzk/",
           "thumb": "thumbs/17979391364917270.jpg",
-          "video": "https://scontent-sjc6-1.cdninstagram.com/o1/v/t2/f2/m86/AQPplfAKaN48RmgZZJWYdjODcbko2R6dLGrfXPbZbWbw2Vzxhbcu3NPYpR59X2mmL_fHGDCyUaFnaFCbtwRUkIQeNOblvrW8a-llCmQ.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ohc=DNSVD7idaUQQ7kNvwE4at96&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTg4MjYwMzQ4MzExNDk1MywiYXNzZXRfYWdlX2RheXMiOjYyLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MjIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=986457c3bbb47575&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC80QzA3QkQ0QjJCRUU0MzYzOEFDM0UzNkYzNDY0QTY3N192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0IyRjdEOEQwQ0ZGMzQ1NENBQ0EzN0UzRDk0QUJDOTgwX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaSt-n9-I3YBhUCKAJDMywXQDbMzMzMzM0YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=6R2J0uhv8G4qWBkXkUlejQ&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U8ERTdtsNmdiHlPhlXaZ6uFaSf6VDPZR8Jb0K52Kb7EAOfkDKj0FM-JaEXVIankAHHwLu32xoplc9XJQFCx2ndcQtfFijBJONw5TmmlogEmb0QYfNyOccjJZVty8T9WqfsYE&oh=00_AQW-H1R95TYI8enrkyL60c8qxkhK7Orcg6WCJDPDL32jfA&oe=6B2E055F",
+          "video": "https://scontent-sjc6-1.cdninstagram.com/o1/v/t2/f2/m86/AQPplfAKaN48RmgZZJWYdjODcbko2R6dLGrfXPbZbWbw2Vzxhbcu3NPYpR59X2mmL_fHGDCyUaFnaFCbtwRUkIQeNOblvrW8a-llCmQ.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ohc=DNSVD7idaUQQ7kNvwEZ6ICV&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTg4MjYwMzQ4MzExNDk1MywiYXNzZXRfYWdlX2RheXMiOjYzLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MjIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=986457c3bbb47575&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC80QzA3QkQ0QjJCRUU0MzYzOEFDM0UzNkYzNDY0QTY3N192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0IyRjdEOEQwQ0ZGMzQ1NENBQ0EzN0UzRDk0QUJDOTgwX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaSt-n9-I3YBhUCKAJDMywXQDbMzMzMzM0YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=U0kgblOC4I9L_91uOjSrTA&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U9Ka_Wf5GO1SDZRrzooGz1qCDl1dGZtq6qpCKEoHD9QEqfnicJWFhMB0bfvRy_69ppHA3bZCPajjFJ1UZ-pqmqe21lUhUwqTvmVj76YX5c-5irVm2JvaHPhqIy28mhvziYLn&oh=00_AQXwqZOad4T3qx9eOsFcAmA--GYQVzG2JVReJhR7ObFLWA&oe=6B2F1E9F",
           "title": "#AD Staying committed to keeping my skin moisturized all season long 🤎✨ #aveenopartner ave",
-          "views": 1530,
+          "views": 1531,
           "likes": 30,
           "comments": 23,
           "posted": "2026-10-21T23:50:02+0000",
@@ -1804,7 +1804,7 @@
       "count": 2,
       "views": 3904,
       "avg_views": 1952,
-      "engagement_pct": 1.45,
+      "engagement_pct": 1.46,
       "platforms": {
         "instagram": 2,
         "tiktok": 0,
@@ -1815,7 +1815,7 @@
           "id": "18171782536474588",
           "permalink": "https://www.instagram.com/reel/DfifN12tptB/",
           "thumb": "thumbs/18171782536474588.jpg",
-          "video": "https://scontent-sjc3-1.cdninstagram.com/o1/v/t2/f2/m86/AQP-l1-f9hqQVgIeDOASG827xPIEeUsHJd6JL1SNx5sEsRd7rViJYmagc3HXWhdC1ZuYttV1mKoctVJTUnXVne7MxR_kZcZAVoGJQto.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_ohc=snu56GTfFWcQ7kNvwFnLwED&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6OTgzMTk5Njc4MTk3ODYwLCJhc3NldF9hZ2VfZGF5cyI6NDMsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoyNiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=5ec9ba4a7064eda7&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8yMTY4RDc3MzZFRjg0MDM2OUFCMTg2NENFNzFBNzk1RF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzM4RjM5MUI2MjA1RTRGNkZCMUU2MTFCMTdFNUZGRjA3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbIwf-44I2_AxUCKAJDMywXQDpEGJN0vGoYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=6R2J0uhv8G4qWBkXkUlejQ&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U090gt3VBU17GsG5lEYemkdjc6DZXOktpGAneEqMFviwTwCH9iy7WreY8465IbbGm4k8u2pdQJy7kyRnXaYntH4u_St80H2C17tLGJAnElvsIxoPyBWZDde4fhPX6aYwvRtr&oh=00_AQWXm0WzlfX-h7ljEqUf3j1I2kWBouZy4Qv5zUuaP1-ipQ&oe=6B2DD6D5",
+          "video": "https://scontent-sjc3-1.cdninstagram.com/o1/v/t2/f2/m86/AQP-l1-f9hqQVgIeDOASG827xPIEeUsHJd6JL1SNx5sEsRd7rViJYmagc3HXWhdC1ZuYttV1mKoctVJTUnXVne7MxR_kZcZAVoGJQto.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_ohc=snu56GTfFWcQ7kNvwGzc3gs&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6OTgzMTk5Njc4MTk3ODYwLCJhc3NldF9hZ2VfZGF5cyI6NDQsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoyNiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=5ec9ba4a7064eda7&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8yMTY4RDc3MzZFRjg0MDM2OUFCMTg2NENFNzFBNzk1RF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzM4RjM5MUI2MjA1RTRGNkZCMUU2MTFCMTdFNUZGRjA3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbIwf-44I2_AxUCKAJDMywXQDpEGJN0vGoYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=U0kgblOC4I9L_91uOjSrTA&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U9ucCCEzW-a5TBKH3ewr8nQlBTAdvCrNFd4AcQaxouTg-hJlJ8DAMNl5-_7q-XYxidXZkywZCv_wm8l2e2d_FD7Na0v4NzytO3mL30spKUeMlgA-68fx-FzC8t0Ybxaa08Kt&oh=00_AQV_e51y25fq0Rom2gf5P9UmaHVhIGBuPxEgSSQAeLpTXw&oe=6B2F2855",
           "title": "Keep Batiste_US on hand for quick refreshes between all the holiday plans🩵❤️",
           "views": 2140,
           "likes": 67,
@@ -1851,7 +1851,7 @@
     },
     "makeup": {
       "count": 6,
-      "views": 14601,
+      "views": 14603,
       "avg_views": 2434,
       "engagement_pct": 1.58,
       "platforms": {
@@ -1882,7 +1882,7 @@
           "id": "18087291920597136",
           "permalink": "https://www.instagram.com/reel/DW0AAEzja1o/",
           "thumb": "thumbs/18087291920597136.jpg",
-          "video": "https://scontent-sjc6-1.cdninstagram.com/o1/v/t2/f2/m86/AQNXLveskDgw5y9Rno-79ZDsLlyzBR5izFxcYTpI-AUMmxppNYbWLB3NkYApj6hGquapu2wKRnJkQnx951BMvY7AOWd3o4J3Ww6nSuw.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ohc=KlX0T5BJ8P0Q7kNvwHtbOUR&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuMzYwLmRhc2hfYmFzZWxpbmVfM192MSIsInhwdl9hc3NldF9pZCI6MTc4NjE1NTQxNTU2MjE5MzgsImFzc2V0X2FnZV9kYXlzIjoyNjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxNSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=3969ce6e7439a698&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9FRDQ2RjdDMTVFRUQwMjAwM0E5MDlCNEREQTlDMkFCQ192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzVFNEU3Rjc3MkI2RDRDMTEwRkU4NTQ4Q0YyMTBBQjg2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbkuKjppL-6PxUCKAJDMywXQC5U_fO2RaIYEmRhc2hfYmFzZWxpbmVfM192MREAdf4HZeadAQA&_nc_gid=AQFs0gQS_BjfIVEE3shqrw&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=UxejSXBJfDLqmWHieS3zHAPXzaFS6o0ohfxRdWY1J0oHeAM3TI7PN3IOyQK7rsUuyJyi0t7ggmbG1tWVjR4gzOdNtvSb3MgKeVC8zBLrrubijiivbzNskEmpVhcByj5oaG4i&oh=00_AQWDZ3fIC8BPySTPtrdyJC13ppJR2Ogl-vogO506-Dum9Q&oe=6B2DD3B9",
+          "video": "https://scontent-sjc6-1.cdninstagram.com/o1/v/t2/f2/m86/AQNXLveskDgw5y9Rno-79ZDsLlyzBR5izFxcYTpI-AUMmxppNYbWLB3NkYApj6hGquapu2wKRnJkQnx951BMvY7AOWd3o4J3Ww6nSuw.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ohc=KlX0T5BJ8P0Q7kNvwG2cLy_&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuMzYwLmRhc2hfYmFzZWxpbmVfM192MSIsInhwdl9hc3NldF9pZCI6MTc4NjE1NTQxNTU2MjE5MzgsImFzc2V0X2FnZV9kYXlzIjoyNjEsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxNSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=3969ce6e7439a698&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9FRDQ2RjdDMTVFRUQwMjAwM0E5MDlCNEREQTlDMkFCQ192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzVFNEU3Rjc3MkI2RDRDMTEwRkU4NTQ4Q0YyMTBBQjg2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbkuKjppL-6PxUCKAJDMywXQC5U_fO2RaIYEmRhc2hfYmFzZWxpbmVfM192MREAdf4HZeadAQA&_nc_gid=npH39yJrcdKT0gOSgUR-Kg&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U02t4q-KRvKAZvBDYHztNxIfsr6-nZlvr-CgxKCCRzWp4FSJOVez2eI1EjBsPKPn4hB1YwsbB3Zk-bgn8lS7IIcnbMenhUe-mVM6dLiT1D9kpkjsXxmrp7V_fqoIbSVhglbB&oh=00_AQX4uo_D45AUnHCQDeCYbzqko8KiotWxWGyatTYE37LqzA&oe=6B2F2539",
           "title": "Libre ❤️‍🔥",
           "views": 3181,
           "likes": 91,
@@ -1936,7 +1936,7 @@
           "id": "18416785858092480",
           "permalink": "https://www.instagram.com/reel/Df372k_Sx01/",
           "thumb": "thumbs/18416785858092480.jpg",
-          "video": "https://scontent-sjc6-1.cdninstagram.com/o1/v/t16/f2/m84/AQOPOyRdS8qgNUSj_TQcQYAvjdo86r1l5JcdBanqCMgwBnnluHi-TA9Mds3ZcsntufXzic2cu04w3825YsHD_zq6uKDLQP8RV5wjJM0.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ohc=7OGDArwKj1UQ7kNvwGK6Hkd&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQ0ODYzNDk5MDE4OTQwNywiYXNzZXRfYWdlX2RheXMiOjM1LCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6MjAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=cd99d9164c34094a&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9CRjYxQTQ2OTQwQzc0MjE0OUY0NDAwMDgwQ0ZGMUM1NF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzIxQ0RFQ0JCQjE5MDQ1MEFCOTBEOTU1Njc5MTM2MjJDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa-7f7f0-GSBRUCKAJDMywXQDTEGJN0vGoYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=6R2J0uhv8G4qWBkXkUlejQ&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=UwfqRqnGg0-lIrNksgmRd-CrEW3YSqpBODhNw8H96J8CQQ9MpBO5EWE_n7W_k38qLyfK1OHdME0AvKAJDydNHjyk4wmgurknpcc8mK5xldS5c9XfbsUg2_8G9GdjqUJJOYmZ&oh=00_AQVJlljgS0uH1ysWinHR3bJA8vUJhMm6Y--wGVL-NeJ-kQ&oe=6B2DF49E",
+          "video": "https://scontent-sjc6-1.cdninstagram.com/o1/v/t16/f2/m84/AQOPOyRdS8qgNUSj_TQcQYAvjdo86r1l5JcdBanqCMgwBnnluHi-TA9Mds3ZcsntufXzic2cu04w3825YsHD_zq6uKDLQP8RV5wjJM0.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ohc=7OGDArwKj1UQ7kNvwGafwAu&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQ0ODYzNDk5MDE4OTQwNywiYXNzZXRfYWdlX2RheXMiOjM2LCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6MjAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=cd99d9164c34094a&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9CRjYxQTQ2OTQwQzc0MjE0OUY0NDAwMDgwQ0ZGMUM1NF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzIxQ0RFQ0JCQjE5MDQ1MEFCOTBEOTU1Njc5MTM2MjJDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa-7f7f0-GSBRUCKAJDMywXQDTEGJN0vGoYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=U0kgblOC4I9L_91uOjSrTA&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U7RduHrviNcyqRBVMZjeFjY9aWKeFRCDgi53Pb-BJ00CgluaqZ2LSkH4cAmkZQXzf4Wxy0gWRHLUINT-aqjFVkv0wasPHmp02VVHjq574BDoRVsrMWw9cJP0oh3FR6yVhEwI&oh=00_AQXvoM8FVoEt4Djgy9ZwqCiAv5wkuhRjr9YekhNv0eq1lA&oe=6B2F461E",
           "title": "My new favorite scents origenfragrances 🤍✨ Find them at Walmart! 🛍️ ",
           "views": 1479,
           "likes": 35,
@@ -1956,7 +1956,7 @@
           "thumb": "thumbs/17998419165062521.jpg",
           "video": null,
           "title": "The iconic Double Wear foundation just got a new formula and I had to try it!🌸💖",
-          "views": 1466,
+          "views": 1468,
           "likes": 44,
           "comments": 14,
           "posted": "2026-11-21T18:19:11+0000",
@@ -1972,9 +1972,9 @@
     },
     "travel": {
       "count": 5,
-      "views": 75045,
-      "avg_views": 15009,
-      "engagement_pct": 24.7,
+      "views": 75127,
+      "avg_views": 15025,
+      "engagement_pct": 24.74,
       "platforms": {
         "instagram": 5,
         "tiktok": 0,
@@ -1987,8 +1987,8 @@
           "thumb": "thumbs/17951599959070327.jpg",
           "video": null,
           "title": "Amooo enseñar lo bonito que es mi pulgarcito🇸🇻💖",
-          "views": 45832,
-          "likes": 3217,
+          "views": 45904,
+          "likes": 3223,
           "comments": 25,
           "posted": "2026-01-14T01:25:42+0000",
           "type": "REELS",
@@ -2003,7 +2003,7 @@
           "id": "18355447723080767",
           "permalink": "https://www.instagram.com/reel/DNY_pnOSnea/",
           "thumb": "thumbs/18355447723080767.jpg",
-          "video": "https://scontent-sjc3-1.cdninstagram.com/o1/v/t2/f2/m367/AQPRLbaeinCBzij0wyZAnAL-Vr3WjHtGBnWAtrLIhPL83dGnm792fjDw5V9KF85XSnbOCb0UWnokk3pQ8CiabF_ybBDsEOWCf2SvioI.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_ohc=jo2z7HgtPzYQ7kNvwFG_iFt&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTI2ODM4MDAxODA4NzkxMiwiYXNzZXRfYWdlX2RheXMiOjQ5NCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjU0LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=71c12fc77702ac8e&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC81REQ2RjIxQjg3NjU0NzFCOTAzNTM4NjQ1NTUxQ0I2RF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYRmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8zMTcwMzQwMzIzMTM5ODE2XzE2ODU5NTc4Mjg0MDc5NTExOC5tcDQVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAm0N_YxrflwAQVAigCQzMsF0BLIgxJul41GBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=AQFs0gQS_BjfIVEE3shqrw&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=UzzUaVnAP7D-f4cool8IzG_zMKjqrUbiIlczam3wgcmUhOX94FoVq1sB3sIZJeyf8XzvY6ee-9gfqJ_6h2Kkh8Ip5wIsONZ_uKIvCWtbA09w86gY5q6eaLLtC_Pu3Y3z44tw&oh=00_AQW2M_ggxk4Ya_eLhMv5SAT9hReQkv_70q3Vg1FbrpVGhA&oe=6B31C241",
+          "video": "https://scontent-sjc3-1.cdninstagram.com/o1/v/t2/f2/m367/AQPRLbaeinCBzij0wyZAnAL-Vr3WjHtGBnWAtrLIhPL83dGnm792fjDw5V9KF85XSnbOCb0UWnokk3pQ8CiabF_ybBDsEOWCf2SvioI.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_ohc=Q35JbRmqWRwQ7kNvwG_ibCV&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTI2ODM4MDAxODA4NzkxMiwiYXNzZXRfYWdlX2RheXMiOjQ5NSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjU0LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=71c12fc77702ac8e&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC81REQ2RjIxQjg3NjU0NzFCOTAzNTM4NjQ1NTUxQ0I2RF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYRmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8zMTcwMzQwMzIzMTM5ODE2XzE2ODU5NTc4Mjg0MDc5NTExOC5tcDQVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAm0N_YxrflwAQVAigCQzMsF0BLIgxJul41GBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=npH39yJrcdKT0gOSgUR-Kg&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U3qQxK-gIMGYr4ijhZ6Ye86J6Tm4OhOQSOaNYXmwrZSboNTYo7doOJrEHUtDJc5GSDPazsM-T7q1Dsndll6PrXkxWVTnZYi1gUoZMiYOCZoBnjl7G6NsMUkJqAiRPj8boQqJ&oh=00_AQXIqfEfoqwqA6q7XAvJVpxW_txdwVdIoYlB_7iycm4qpA&oe=6B3313C1",
           "title": "Una las experiencias mas increíbles😭💖🐘",
           "views": 9900,
           "likes": 270,
@@ -2023,8 +2023,8 @@
           "thumb": "thumbs/18073954103322987.jpg",
           "video": null,
           "title": "A dream💖",
-          "views": 7656,
-          "likes": 369,
+          "views": 7666,
+          "likes": 370,
           "comments": 82,
           "posted": "2025-09-24T00:41:26+0000",
           "type": "REELS",
@@ -2075,9 +2075,9 @@
     },
     "hospitality": {
       "count": 17,
-      "views": 79943,
-      "avg_views": 4703,
-      "engagement_pct": 4.84,
+      "views": 80058,
+      "avg_views": 4709,
+      "engagement_pct": 4.86,
       "platforms": {
         "instagram": 17,
         "tiktok": 0,
@@ -2088,10 +2088,10 @@
           "id": "18075678866218259",
           "permalink": "https://www.instagram.com/reel/DSTxMCvDQcW/",
           "thumb": "thumbs/18075678866218259.jpg",
-          "video": "https://scontent-sjc3-1.cdninstagram.com/o1/v/t2/f2/m86/AQNA9XcwPIdUIuIXiKMt5t6WTYZFG7OkfG7hZpvIyR264pnYtsitnf0IZ1iDsERZ-w6LNAwL0ppqc19emQPXSLT1AY3qZ0GWYS4sZvk.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_ohc=W9sEmCe9rCoQ7kNvwHAomIz&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTEzOTgzMTQwMTU2NzQyNiwiYXNzZXRfYWdlX2RheXMiOjM3MiwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjE1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=f01fa68ec8fddc24&_nc_vs=HBkcFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xODQzNDRFODc2NTlDODBEMEVDM0M0MEMzQTE1MzlBMV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmhNPa3PWqhgQVAigCQzMsF0Avu2RaHKwIGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=AQFs0gQS_BjfIVEE3shqrw&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=Uxu22DwPtpd16ya_2PZUsgQkXJOd2Y-cQpsRbvZKBDpms6CMzbsXig3ymxONngbTLA2IzOS8rdfy3q6lqMEG1OMs8JYMhGz0ZBGnRfGOE3LJuR3sw1Qr2UWA8UkQSsw9UTG0&oh=00_AQUtZQjdOBDaOgz6UHrD9TdIeuadE9C2ZVauEsCl5z9bgQ&oe=6B2DFD9A",
+          "video": "https://scontent-sjc3-1.cdninstagram.com/o1/v/t2/f2/m86/AQNA9XcwPIdUIuIXiKMt5t6WTYZFG7OkfG7hZpvIyR264pnYtsitnf0IZ1iDsERZ-w6LNAwL0ppqc19emQPXSLT1AY3qZ0GWYS4sZvk.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_ohc=W9sEmCe9rCoQ7kNvwEfMyNQ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTEzOTgzMTQwMTU2NzQyNiwiYXNzZXRfYWdlX2RheXMiOjM3MywidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjE1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=f01fa68ec8fddc24&_nc_vs=HBkcFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xODQzNDRFODc2NTlDODBEMEVDM0M0MEMzQTE1MzlBMV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmhNPa3PWqhgQVAigCQzMsF0Avu2RaHKwIGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=npH39yJrcdKT0gOSgUR-Kg&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U9XDtEKSIFdVJKbkKCcMpOqjuH-zF4PEjd6AcpEVYU3ETkRLjx46qMvDRZrltGOesxguNge4YamSnzDO1GQdOufjC4gc-wlPfuM0v7k6rUGSxYY3wtAik9igRu2xvI_A8Puf&oh=00_AQWWPxjMS5YDnzFHsRaqdvYGpZ9naqqEMQNfPX0Br8CPPA&oe=6B2F4F1A",
           "title": "Dinner & Yap🍝🥂",
-          "views": 30691,
-          "likes": 643,
+          "views": 30776,
+          "likes": 645,
           "comments": 18,
           "posted": "2025-12-16T03:19:07+0000",
           "type": "REELS",
@@ -2124,9 +2124,9 @@
           "id": "17928999480429276",
           "permalink": "https://www.instagram.com/reel/DfbYZ55NBRV/",
           "thumb": "thumbs/17928999480429276.jpg",
-          "video": "https://scontent-sjc3-1.cdninstagram.com/o1/v/t16/f2/m84/AQN_f1s7IXTnGBCHiX4zW6dVCwOyXANT4hw8azhNCEtVLJazaU6rvbltmECw3z-0uGG8PtItc7pUrkWGUGDL5UXkQd228Lt1TzMV5JU.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_ohc=aA1NaZ6hw1AQ7kNvwEnWb2z&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTEzMTUzNTg4OTcyODU3OCwiYXNzZXRfYWdlX2RheXMiOjQ2LCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6MTcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=2d570b216f0a460b&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC82ODlCQzhBMDg2MUE0QkJBQjYzNEU1OTg2MkE2MDVGOF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzU2NENCRTAzQTBEMTRFRTBCRDgzRjg0OTdFOUMzRDJFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaEkZCsh8iCBBUCKAJDMywXQDG7peNT988YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=6R2J0uhv8G4qWBkXkUlejQ&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=UxYQaau6Mr61Y5eExG9z5adop_3wreCYeNeb7DMwRwjhBUwj2q-tftj4eD2t1nE6gI_Zpe5GYQuzxFz5A__2AyfH-pae3hj46hUvQG7yyw2dm1HrR5pA_ebSqRulIVT6j9Rm&oh=00_AQVuV9SYCV-CLnHWsfsKh2eNASzaAS3Gcg8R-jY_d4FJag&oe=6B2DDA3B",
+          "video": "https://scontent-sjc3-1.cdninstagram.com/o1/v/t16/f2/m84/AQN_f1s7IXTnGBCHiX4zW6dVCwOyXANT4hw8azhNCEtVLJazaU6rvbltmECw3z-0uGG8PtItc7pUrkWGUGDL5UXkQd228Lt1TzMV5JU.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_ohc=aA1NaZ6hw1AQ7kNvwHOoiNE&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTEzMTUzNTg4OTcyODU3OCwiYXNzZXRfYWdlX2RheXMiOjQ3LCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6MTcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=2d570b216f0a460b&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC82ODlCQzhBMDg2MUE0QkJBQjYzNEU1OTg2MkE2MDVGOF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzU2NENCRTAzQTBEMTRFRTBCRDgzRjg0OTdFOUMzRDJFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaEkZCsh8iCBBUCKAJDMywXQDG7peNT988YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=U0kgblOC4I9L_91uOjSrTA&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U_iOFgu5koo3VkWI11SvtvWu5FQBFdMnPX2XalX185AbjPan5U6okydMA_kK1bzWoU0k0NFfbgxNw4Fmx9mgOXTY88aGmxiHdwFJBJsfKyLXn59S0xbcd2MJ11Jhjhw5NCtJ&oh=00_AQXJvb9bmL-gK8NEiHH1pNQLKWQd5X5YDr9z3uue_IQj5g&oe=6B2F2BBB",
           "title": "Austin’s newest seafood spot is now open at hoteltrinityatx 🦪✨ Seafood, caviar, and more a",
-          "views": 3791,
+          "views": 3794,
           "likes": 125,
           "comments": 6,
           "posted": "2026-11-07T05:02:14+0000",
@@ -2163,7 +2163,7 @@
           "video": null,
           "title": "My favorite time of the year 🎄✨",
           "views": 3475,
-          "likes": 78,
+          "likes": 77,
           "comments": 11,
           "posted": "2025-12-12T03:03:58+0000",
           "type": "REELS",
@@ -2198,7 +2198,7 @@
           "thumb": "thumbs/18080841944732429.jpg",
           "video": null,
           "title": "I love finding little spots in Austin that make you feel like you’ve traveled somewhere el",
-          "views": 2778,
+          "views": 2787,
           "likes": 77,
           "comments": 22,
           "posted": "2026-11-23T22:10:48+0000",
@@ -2216,7 +2216,7 @@
           "thumb": "thumbs/18132576590494319.jpg",
           "video": null,
           "title": "Pizza night with friends hit different with jetspizza 🍕 Detroit-style pizza, wings, and th",
-          "views": 2753,
+          "views": 2754,
           "likes": 67,
           "comments": 12,
           "posted": "2026-10-31T05:54:30+0000",
@@ -2288,7 +2288,7 @@
           "thumb": "thumbs/18345829393257148.jpg",
           "video": null,
           "title": "Austin’s newest après-ski Christmas pop-up is here! 🎿🎄✨ Foxy’s Après Holiday has festive d",
-          "views": 2359,
+          "views": 2376,
           "likes": 59,
           "comments": 20,
           "posted": "2026-11-30T21:41:09+0000",
@@ -2304,9 +2304,9 @@
     },
     "lifestyle": {
       "count": 11,
-      "views": 189917,
+      "views": 189920,
       "avg_views": 17265,
-      "engagement_pct": 6.77,
+      "engagement_pct": 6.78,
       "platforms": {
         "instagram": 11,
         "tiktok": 0,
@@ -2317,7 +2317,7 @@
           "id": "18121875160887469",
           "permalink": "https://www.instagram.com/reel/DeqL5YbNz5f/",
           "thumb": "thumbs/18121875160887469.jpg",
-          "video": "https://scontent-sjc3-1.cdninstagram.com/o1/v/t16/f2/m84/AQMagRH8iGZ7KsBaIyne-bAvu5o9FTok-zZQd9GYRzfW27SgWRZg2wc6Tl-FFTGAaek43t-8aLEUylhCXMWUJW1i_3cV4J9ffiUhn6k.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_ohc=VlHujUteVpEQ7kNvwG5GnoV&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQ0MjUwMzA1NDY4MDk5NywiYXNzZXRfYWdlX2RheXMiOjY1LCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6MTcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=36e074d6addd93b&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9EQzRDNTEzMkY0Qjk0MTkzODYxMTY5MEUwRTlDQ0QyMF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0EyQkExRjE2REUwMjQ0MDRCQzYyQzk5NkFEOUNEMTdGX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbKjsui3fyPBRUCKAJDMywXQDFMzMzMzM0YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=6R2J0uhv8G4qWBkXkUlejQ&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U4GqWgSmOFkV0xlVbcaIGlD3vaudE1Xo_i6ea6n2AAJakdVPrE5GaItzl4Vt-yeud-JfNzLRvQJaZtpZQx4lyKR77t0JDiwPorhpw14hQy2FNayVMMIj5TqzihqvQGTCJB4m&oh=00_AQWyKPTOWsrBHfZZ_BSWy2rL6eOAZ_gDeNiVOqIqRG2pMg&oe=6B2DD71B",
+          "video": "https://scontent-sjc3-1.cdninstagram.com/o1/v/t16/f2/m84/AQMagRH8iGZ7KsBaIyne-bAvu5o9FTok-zZQd9GYRzfW27SgWRZg2wc6Tl-FFTGAaek43t-8aLEUylhCXMWUJW1i_3cV4J9ffiUhn6k.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_ohc=sQn30hzu3tkQ7kNvwHVteSm&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQ0MjUwMzA1NDY4MDk5NywiYXNzZXRfYWdlX2RheXMiOjY2LCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6MTcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=36e074d6addd93b&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9EQzRDNTEzMkY0Qjk0MTkzODYxMTY5MEUwRTlDQ0QyMF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0EyQkExRjE2REUwMjQ0MDRCQzYyQzk5NkFEOUNEMTdGX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbKjsui3fyPBRUCKAJDMywXQDFMzMzMzM0YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=U0kgblOC4I9L_91uOjSrTA&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=UyuA06JpgGQWShsCkIF0i5LLoyqFFp8sGiJht2q5YzEf33mvLVuyefp7qXdYH-_XTd3mXtcMlyplTRws9vMsAQ_vGxnU_iZxh5DP73QLkDJ-SZGiraYX-WiJxCEMvIF5Q5U_&oh=00_AQVebq8MW0inUGsHPGvmbZl-tZn8DyOp-8bR8Iq9WyVklg&oe=6B2F289B",
           "title": "DND, watching the Victoria’s Secret Fashion Show, and Kylie Jenner made a surprise appeara",
           "views": 128121,
           "likes": 4374,
@@ -2335,10 +2335,10 @@
           "id": "18103875911207861",
           "permalink": "https://www.instagram.com/reel/DdicmzjSTt2/",
           "thumb": "thumbs/18103875911207861.jpg",
-          "video": "https://scontent-sjc6-1.cdninstagram.com/o1/v/t16/f2/m84/AQNKjqPYXkNg8KG2cYT9zzW5xUHQVedJf5R5JMGxgy_28vPfoeRCbvN07usOtM_5kyH0uiPPXCozxnuhd3l1l0hWZPNoGmTCOErDAsQ.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ohc=Zj0UCAmXN2QQ7kNvwGO57wD&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjAzMTUyNTgyMTU2ODk3MywiYXNzZXRfYWdlX2RheXMiOjkzLCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6MTEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=50f75f41c40a37f4&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9GMDQ3MTRBRjk0M0M5ODEwRjcyOUQ4N0Y0MTAzNTM4OV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzVDNERDODFGOUY5NDNGNTg3NEVGOTZENDI4OURBOEEyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaa35LvruqbBxUCKAJDMywXQCe7ZFocrAgYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=6R2J0uhv8G4qWBkXkUlejQ&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U9xoBClPXtM0Uje6w9n9GYitloSQHUKcqrj1_NsCjzOIZ1aO8hwAotl-qCnpxMygHdvb1PUYfaomVctOBiS-Wvf0KEeWF6QbUHQbKuqrHzGe5bKF96IuHAhOzqrfoj8yqjAv&oh=00_AQV0tCFgoWIQYloYyCQTKvYiErndqJaNoZRI2f4jcPCLew&oe=6B2DF534",
+          "video": "https://scontent-sjc6-1.cdninstagram.com/o1/v/t16/f2/m84/AQNKjqPYXkNg8KG2cYT9zzW5xUHQVedJf5R5JMGxgy_28vPfoeRCbvN07usOtM_5kyH0uiPPXCozxnuhd3l1l0hWZPNoGmTCOErDAsQ.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ohc=Zj0UCAmXN2QQ7kNvwGN4_7Z&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjAzMTUyNTgyMTU2ODk3MywiYXNzZXRfYWdlX2RheXMiOjk0LCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6MTEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=50f75f41c40a37f4&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9GMDQ3MTRBRjk0M0M5ODEwRjcyOUQ4N0Y0MTAzNTM4OV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzVDNERDODFGOUY5NDNGNTg3NEVGOTZENDI4OURBOEEyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaa35LvruqbBxUCKAJDMywXQCe7ZFocrAgYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=Y83rKMca2pN52JxsZ5Fefg&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U4orhH1yIr2IdLnWAiNgTUmqt4iPF4DdUQxAjZoEt7oHxP2Dd-74pjb7GY2eMV6N6piCaF_RMTMxJEhsIM40ZwfulT0B_Widea7ZOQndxxKzNauLfcvrTi7OC_0_y6O9O6Xr&oh=00_AQVjvSeHn_wTNxOADA9Z4mc12sYODVaeK4w405nEGJUREQ&oe=6B2F46B4",
           "title": "I’m booked🙇🏼‍♀️ #vspartner #vsf2026 victoriassecret",
-          "views": 41456,
-          "likes": 2533,
+          "views": 41457,
+          "likes": 2534,
           "comments": 10,
           "posted": "2026-09-21T05:50:46+0000",
           "type": "REELS",
@@ -2389,7 +2389,7 @@
           "id": "18128544187711542",
           "permalink": "https://www.instagram.com/reel/DaTDHapSEOy/",
           "thumb": "thumbs/18128544187711542.jpg",
-          "video": "https://scontent-sjc6-1.cdninstagram.com/o1/v/t2/f2/m86/AQO5jgczduxKMm3BuO4zdlqfyGXjSod5c5KsN40jpMf7pAY3eidoEb8bRmJ7jCJQr69ONenUBS5FX4bWkzTxlD9o98pjLUkrfxCwhgc.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ohc=pupdhaJAQbQQ7kNvwFC6iut&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTU0NDQzNTY4MzkyNzIzOSwiYXNzZXRfYWdlX2RheXMiOjE3NCwidmlfdXNlY2FzZV9pZCI6MTIzNzQsImR1cmF0aW9uX3MiOjI5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=ed2cd77025352a31&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9CNTRBNDMyNTBGRDM5OEM2NjY0RUI5QzNEREI5MzhCQV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzgxNDRBNzI3MzY3RjZBNjY3QTI1QTdEMzVFMDdGQ0JBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaOk43F_qm-BRUCKAJDMywXQD2zMzMzMzMYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZazBAQA&_nc_gid=35fy9raIj2BUER6aHtr6VQ&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=UwAaUqBc-fk9oIOfWZhaTvjCENkemjxoLl7N8DlP2UNGd7e4dXupqHIral87V5y_Eir_aK8TeqgSIwItvZgrM1R1T162ifnFnmuMvdj0R8Tk43TqaYhuwd5-CuFfsjpPAw9b&oh=00_AQWftsaMm5mKt0InrflhPiNI6_K5OM9Ks1gmUhfU7v-v_g&oe=6B2DE519",
+          "video": "https://scontent-sjc6-1.cdninstagram.com/o1/v/t2/f2/m86/AQO5jgczduxKMm3BuO4zdlqfyGXjSod5c5KsN40jpMf7pAY3eidoEb8bRmJ7jCJQr69ONenUBS5FX4bWkzTxlD9o98pjLUkrfxCwhgc.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ohc=fpOyUAKb9kkQ7kNvwGgwTj0&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTU0NDQzNTY4MzkyNzIzOSwiYXNzZXRfYWdlX2RheXMiOjE3NSwidmlfdXNlY2FzZV9pZCI6MTIzNzQsImR1cmF0aW9uX3MiOjI5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=ed2cd77025352a31&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9CNTRBNDMyNTBGRDM5OEM2NjY0RUI5QzNEREI5MzhCQV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzgxNDRBNzI3MzY3RjZBNjY3QTI1QTdEMzVFMDdGQ0JBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaOk43F_qm-BRUCKAJDMywXQD2zMzMzMzMYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZazBAQA&_nc_gid=npH39yJrcdKT0gOSgUR-Kg&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U5e4TufMQmB3OV3hJdKnJZx_S_nfSP8D9VOWgRbmEeLgUjCi74Q9b5KY4Ahk3flbkQqYmNSyfdC0-jDQPeBW-7dZaO3kf9GW-MLLCJbzuIXMVZnXM79sfjCx1g8t1COm9dla&oh=00_AQW1MoCkKdr9ODI3TPBb9ACLqx5RA4xz_5xFfn98whkv3w&oe=6B2F3699",
           "title": "#ad My new personality trait is big sunglasses🙂‍↔️✨ ",
           "views": 2655,
           "likes": 75,
@@ -2425,7 +2425,7 @@
           "id": "18121845535929711",
           "permalink": "https://www.instagram.com/reel/Dd2ww69tTaL/",
           "thumb": "thumbs/18121845535929711.jpg",
-          "video": "https://scontent-sjc6-1.cdninstagram.com/o1/v/t2/f2/m86/AQOmVOJwQaB5fTS-sW0d6Pqfg7bGuXP7L2aELvILK5IsS6681ApzkNXXzoj4Ocb_RdYXDmxCsKWAm7ucJ6Z2h46QGiWeKAB0fILhi_4.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ohc=7UbM_LBe0xMQ7kNvwFQPN_L&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTYwODE1NzAxMDcyNjI0OCwiYXNzZXRfYWdlX2RheXMiOjg1LCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6MjEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=df18a925affa971e&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC83M0Y4RUZEM0FENUU0MThBQjAxOUNBNkQ1NDE4OTU0Ql92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0I4QkY4OTFGNDQ0MTREMDU5QjQ5MEQyMjVFRkNFMkUyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbQtfC1h6fbBRUCKAJDMywXQDX3S8an754YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZazBAQA&_nc_gid=6R2J0uhv8G4qWBkXkUlejQ&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U2JGAl5NlRcik5TZq45rvrRJLVCWwXSoIB934QOKGVhWw27ZOsHrRlFnuYVxhNHqfkgx4IMCf1HPDPj1b8kg3Ti7uQ_BonqzOPF5t_kgAhrOScBNS9aoAQgSbrDqbxBftbxa&oh=00_AQVMKxHmKyIk96zehsJDgAbx6asMCu-auRlxBvTh5dv5qA&oe=6B2DE2CA",
+          "video": "https://scontent-sjc6-1.cdninstagram.com/o1/v/t2/f2/m86/AQOmVOJwQaB5fTS-sW0d6Pqfg7bGuXP7L2aELvILK5IsS6681ApzkNXXzoj4Ocb_RdYXDmxCsKWAm7ucJ6Z2h46QGiWeKAB0fILhi_4.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ohc=7UbM_LBe0xMQ7kNvwH9YADZ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTYwODE1NzAxMDcyNjI0OCwiYXNzZXRfYWdlX2RheXMiOjg2LCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6MjEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=df18a925affa971e&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC83M0Y4RUZEM0FENUU0MThBQjAxOUNBNkQ1NDE4OTU0Ql92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0I4QkY4OTFGNDQ0MTREMDU5QjQ5MEQyMjVFRkNFMkUyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbQtfC1h6fbBRUCKAJDMywXQDX3S8an754YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZazBAQA&_nc_gid=U0kgblOC4I9L_91uOjSrTA&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=Uy6HLbdrD6uBLssgCj-M144zrpiJWQzHgHq8-tDVYwPtO_9mzGoShPyqtU-O7CaPuy1ruysNsknVOZsRtbREvE9DQDr07vxncEX1-THHfteyJnlnx0q-xRQnANLpbQVVfbP6&oh=00_AQWnQUAzrvR0EC2WUNchh1UoEQaPjY5Nti8mjL9SUsoIeA&oe=6B2F344A",
           "title": "Unboxing my ZEELOOL x Aimee Song collaboration ✨always the cutest glasses 🤓",
           "views": 2158,
           "likes": 280,
@@ -2443,9 +2443,9 @@
           "id": "17906552874329489",
           "permalink": "https://www.instagram.com/reel/Dd42KINBQ7Z/",
           "thumb": "thumbs/17906552874329489.jpg",
-          "video": "https://scontent-sjc3-1.cdninstagram.com/o1/v/t2/f2/m86/AQM96wvTSEdKM0D6o6so0UZ9l8IvFy-b7pTabsQn1xOL68TYBw35bMIlwGUa1wTfzrXpDNlCcosxav-GHn3Dq4Cp3CMOZzKhdtxqiSs.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_ohc=X9yspLVaqHgQ7kNvwFUMSVJ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTY2NjQyOTk0NDg3OTUxMCwiYXNzZXRfYWdlX2RheXMiOjg1LCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6MjksInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=1cd94a1e91ef47b8&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC84REYyQTZBNzQ3MUU0MzgxQkZDMjhFQUEzMDUwMDhDMF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzU5MEFCQTc1MjY5QjRERDM5NzU0RjlCQTlGMjIzNjdFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACas5sLO_ub1BRUCKAJDMywXQD3dsi0OVgQYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZazBAQA&_nc_gid=6R2J0uhv8G4qWBkXkUlejQ&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U2bdELybz-voqgJRn2VD8MkmY9BNh3AbI0kPEJC--V8oKbgUeVu0RsEfl20mn01oYcwPsZ-dJOxPSjHpImzC2MmxRuK1Y2vPU_vF44YpNG_11ZwJNC-5ey7jDszCYCCc7U3C&oh=00_AQXClJ7vpHTFjmcyw4oElhjXKqRLDr3pFzAqxtqWGeEcyA&oe=6B2DF9A0",
+          "video": "https://scontent-sjc3-1.cdninstagram.com/o1/v/t2/f2/m86/AQM96wvTSEdKM0D6o6so0UZ9l8IvFy-b7pTabsQn1xOL68TYBw35bMIlwGUa1wTfzrXpDNlCcosxav-GHn3Dq4Cp3CMOZzKhdtxqiSs.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_ohc=X9yspLVaqHgQ7kNvwEldz1c&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTY2NjQyOTk0NDg3OTUxMCwiYXNzZXRfYWdlX2RheXMiOjg2LCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6MjksInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=1cd94a1e91ef47b8&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC84REYyQTZBNzQ3MUU0MzgxQkZDMjhFQUEzMDUwMDhDMF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzU5MEFCQTc1MjY5QjRERDM5NzU0RjlCQTlGMjIzNjdFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACas5sLO_ub1BRUCKAJDMywXQD3dsi0OVgQYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZazBAQA&_nc_gid=U0kgblOC4I9L_91uOjSrTA&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U6hns5LPj_tlwd1f8mvjv-yAi3lDGyTZFcnDcdmFh5e6Fml3GMZGBRAmHlRn2MRtX8eEPyfiYNkU3ODkW-GdxQNrAIhzFKVeoC1YZIlwfcBzC2xq0DPO27-WJy3tufl0Y8Sf&oh=00_AQWenOZgXFLNu9iCdVWv6ROGmcSPFkdSHO8K1qes1DPrAA&oe=6B2F4B20",
           "title": "A little something for every mood 🤍 My favorites from the ZEELOOL x Aimee Song collection:",
-          "views": 2084,
+          "views": 2085,
           "likes": 55,
           "comments": 11,
           "posted": "2026-09-29T22:35:06+0000",
@@ -2461,7 +2461,7 @@
           "id": "18104935955035657",
           "permalink": "https://www.instagram.com/reel/Dfly5X2ypHC/",
           "thumb": "thumbs/18104935955035657.jpg",
-          "video": "https://scontent-sjc3-1.cdninstagram.com/o1/v/t2/f2/m86/AQNO1aIy9-hYd2bXYQRD2M95bBduGWZ_azyvT50j9Vh0T3YUz72Lo36vPh0yvQnCeAckIHGs83qeeskKA1dR0XBfS4KReFj9BBkXQw8.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_ohc=1XBjUeVImZYQ7kNvwHeX-RK&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjE4Mzg3MDAzMjUyNDkxMywiYXNzZXRfYWdlX2RheXMiOjQyLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MjUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=a5e44438e50b765d&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC85MTVBNDlBOTNFNTQ0QzU5ODQwNzJCMDgxMEIyQ0YzMl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzA0N0E2NkVCQjFCNjRDQTdCMEQ4NzhERUNFNjAyODA3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbi2bHY-43hBxUCKAJDMywXQDlu2RaHKwIYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=6R2J0uhv8G4qWBkXkUlejQ&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U0QWJnM9qCQn__sRjaRLWl0Ny2YFpDI1MWeq4xGMSdzBi9bgb-Z6pYB23JPZ4HzOotLPmLzP6lP03TZEZYORqwCi8sUfgGtOQvxjm8-yF74sSddY_A7ZUamDmHKyvNvpnm4T&oh=00_AQUHO-Cpmt3sgI3iDJc8QAPdEh9N3xk3HJwGKFaH9HMwDQ&oe=6B2DD38A",
+          "video": "https://scontent-sjc3-1.cdninstagram.com/o1/v/t2/f2/m86/AQNO1aIy9-hYd2bXYQRD2M95bBduGWZ_azyvT50j9Vh0T3YUz72Lo36vPh0yvQnCeAckIHGs83qeeskKA1dR0XBfS4KReFj9BBkXQw8.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_ohc=v6NC6jLbIFMQ7kNvwF-7YSu&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjE4Mzg3MDAzMjUyNDkxMywiYXNzZXRfYWdlX2RheXMiOjQzLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MjUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=a5e44438e50b765d&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC85MTVBNDlBOTNFNTQ0QzU5ODQwNzJCMDgxMEIyQ0YzMl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzA0N0E2NkVCQjFCNjRDQTdCMEQ4NzhERUNFNjAyODA3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbi2bHY-43hBxUCKAJDMywXQDlu2RaHKwIYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=U0kgblOC4I9L_91uOjSrTA&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=UyGRx5EZf5tBi9j9Bnca3fO282wsYtDyuYJHTPCMaCquMva6ka8moWhaBQJNd47Y-aeaGjM-T7sKmHCYGb6EZu2TlJ1JXraKmuMttXSnj47uvz99qtpeJMn7a8GOkON2yWgb&oh=00_AQUHgOKKQkJjwMok2JYdsaIh4hpHOdY-53W-eryBXfQKJA&oe=6B2F250A",
           "title": "Cozy season is here🎄💖vspink #gifted #pinkpartner",
           "views": 1864,
           "likes": 46,
@@ -2479,7 +2479,7 @@
           "id": "17960345822918867",
           "permalink": "https://www.instagram.com/reel/DWaBDX5jcrP/",
           "thumb": "thumbs/17960345822918867.jpg",
-          "video": "https://scontent-sjc3-1.cdninstagram.com/o1/v/t2/f2/m86/AQM_B844Qi7Ed9J8YBeEBqUSJtJjHr52j90kQZVyzkfi9NK8nWBF3Ydg1TUf8A8p24Ir9VhjBg7m6QJxJCutvOTO0Y-5Sseg3MBp-9A.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_ohc=93K8QPFwCMsQ7kNvwHtD10h&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuMzYwLmRhc2hfYmFzZWxpbmVfM192MSIsInhwdl9hc3NldF9pZCI6MTc4NjAwNjQyMDI2MjE5MzgsImFzc2V0X2FnZV9kYXlzIjoyNzAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxNSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=4c9a4257f43402eb&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9GRDRCREY3MUUxOTJDODcwOUI4NjQyM0MxNUVCRDQ5Ql92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzlFNDFDM0VDRjExM0UyRTVDMDA3MTJCRURDNTgzM0IxX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbkj7Tnx-i5PxUCKAJDMywXQC5EGJN0vGoYEmRhc2hfYmFzZWxpbmVfM192MREAdf4HZeadAQA&_nc_gid=AQFs0gQS_BjfIVEE3shqrw&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U-L0xnTxcyBZ61F5uiHkbz50iKTiN0pAyeijrQsA29FTzCQEFKaxt8asPhfYUW_MbKj3OnRqJ-FxhRqI1PILt0lLMYAuH7ZVK_rUAy_Avoi4qsRr6YT9bTtQGQqHE2lTplWf&oh=00_AQWLeTrvlxIxLg0GVanW9o_8yOgdWajQ8bolxb2eHN9v0A&oe=6B2DEA90",
+          "video": "https://scontent-sjc3-1.cdninstagram.com/o1/v/t2/f2/m86/AQM_B844Qi7Ed9J8YBeEBqUSJtJjHr52j90kQZVyzkfi9NK8nWBF3Ydg1TUf8A8p24Ir9VhjBg7m6QJxJCutvOTO0Y-5Sseg3MBp-9A.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_ohc=93K8QPFwCMsQ7kNvwGHfgm4&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuMzYwLmRhc2hfYmFzZWxpbmVfM192MSIsInhwdl9hc3NldF9pZCI6MTc4NjAwNjQyMDI2MjE5MzgsImFzc2V0X2FnZV9kYXlzIjoyNzEsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxNSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=4c9a4257f43402eb&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9GRDRCREY3MUUxOTJDODcwOUI4NjQyM0MxNUVCRDQ5Ql92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzlFNDFDM0VDRjExM0UyRTVDMDA3MTJCRURDNTgzM0IxX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbkj7Tnx-i5PxUCKAJDMywXQC5EGJN0vGoYEmRhc2hfYmFzZWxpbmVfM192MREAdf4HZeadAQA&_nc_gid=npH39yJrcdKT0gOSgUR-Kg&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U0KcRVrvuPb_Rbh-m4BU74fdgvctzOJA5JaV-bVGtCAxFMI-fgyuSHyLnIu4TT783YXRHO2exR_J73-gniW7WLnJarJSI9aV6MlC7nRdrU1j95VFoKuA8Cq3P7WycFHanl7l&oh=00_AQVXVFzukatIvokkFGAWKfJBvFvRoxxEWNDItIwHKI56qg&oe=6B2F3C10",
           "title": "#ad I just got my new Zeelool from their newest collection 😭🤍 obsessed!! Don’t forget to u",
           "views": 1686,
           "likes": 55,
@@ -2499,7 +2499,7 @@
           "thumb": "thumbs/18117295517118965.jpg",
           "video": null,
           "title": "How to style your glasses ❤️ Bowie (Red), Bowie (Tortoise), Isadora (Tortoise) & Ophelia (",
-          "views": 1088,
+          "views": 1089,
           "likes": 17,
           "comments": 5,
           "posted": "2026-11-03T17:26:43+0000",
@@ -2586,6 +2586,37 @@
   ],
   "posts": [
     {
+      "id": "18103721465106812",
+      "type": "REELS",
+      "media_type": "VIDEO",
+      "title": "Celebrating raquelsdiaryy birthday with the girls, doing the most therapeutic activity 🎨🤍",
+      "caption": "Celebrating raquelsdiaryy birthday with the girls, doing the most therapeutic activity 🎨🤍\n\n📍 thelittlebisque.atx\n\n#AustinTX #PotteryPainting #GirlsDay #ThingsToDoInAustin",
+      "permalink": "https://www.instagram.com/reel/DhUXk0pSQmC/",
+      "posted": "2026-12-24T04:45:16+0000",
+      "thumb": "thumbs/18103721465106812.jpg",
+      "video": null,
+      "refreshed": true,
+      "on_profile": true,
+      "_turl": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/970501336_18653814475017055_9205174476132089013_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=py1Vf9zFMxkQ7kNvwH04kHn&_nc_oc=AdrRq1I_RzDF4GVV2h7viZy1J86lqgIb0bI7BJHwgJMJzdLqMfkZdxwBM2qRr-hr2MI&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=U0kgblOC4I9L_91uOjSrTA&_nc_tpa=Q5bMBQLeIiPRTW5hgOrJCTZbfczdw2YAssg1PfJaJhlPlPS_LFw3XBxNL23wP4UAhGFkwzJLB6wXHzB0bQ&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQVvs8jchWnRUg2Ar7-Ygp1xvJ7Slzbpch53fxDDxw2exA&oe=6B332F1C",
+      "shortcode": "DhUXk0pSQmC",
+      "shared_to_feed": true,
+      "likes": 20,
+      "likes_organic": 20,
+      "comments": 9,
+      "views": 889,
+      "reach": 481,
+      "saves": 3,
+      "shares": 0,
+      "interactions": 37,
+      "avg_watch_s": 5.8,
+      "total_watch_min": 50.5,
+      "api": {
+        "likes": 20,
+        "views": 889,
+        "comments": 9
+      }
+    },
+    {
       "id": "18107141576552068",
       "type": "REELS",
       "media_type": "VIDEO",
@@ -2597,23 +2628,23 @@
       "video": null,
       "refreshed": true,
       "on_profile": true,
-      "_turl": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/966321058_18653452291017055_4523563993680317030_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=HflkPIUF2VoQ7kNvwF4z14m&_nc_oc=AdqKBSnz6xyKctaKxwhiu7Fx0JS5a9FiPKQXLxPbby8fBadprW2yrXanpjKC14RV_ms&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=6R2J0uhv8G4qWBkXkUlejQ&_nc_tpa=Q5bMBQJ-bBunIPXbo3Ho7u7QhroCieJd04ZkWdussSzK7Yh7qVX8DRTsQpmEvqbl2ftqOeldmlZEohgPHQ&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQXPyarLxPglYLM01Lwn4S4n6YjJxSJy8RUwk-YAJBir9g&oe=6B31C6CB",
+      "_turl": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/966321058_18653452291017055_4523563993680317030_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=HflkPIUF2VoQ7kNvwHq_d9b&_nc_oc=Adquyyxzm0RBQf0ngG6Id2F5JV1jSRVfLDEQGDCM58pPHw5FjTTybYphc_6Rhbu2ZGc&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=U0kgblOC4I9L_91uOjSrTA&_nc_tpa=Q5bMBQKseftoy-IFqSW_4hpRxFZiOyZiTX6__Z9Q_AoSOozuN0pu7LbFSdlnM1bkrBsrSbYLRLeHPRA5Jg&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQVoVrOoNJy_mFSONqHiFTxP8MMqTCbSegc5RDc_-VtiJw&oe=6B33184B",
       "shortcode": "DhR0OGqND3H",
       "shared_to_feed": true,
-      "likes": 43,
-      "likes_organic": 43,
-      "comments": 10,
-      "views": 1352,
-      "reach": 662,
+      "likes": 50,
+      "likes_organic": 50,
+      "comments": 11,
+      "views": 1967,
+      "reach": 992,
       "saves": 0,
       "shares": 1,
-      "interactions": 58,
-      "avg_watch_s": 9.7,
-      "total_watch_min": 124.8,
+      "interactions": 65,
+      "avg_watch_s": 8.0,
+      "total_watch_min": 171.1,
       "api": {
-        "likes": 43,
-        "views": 1352,
-        "comments": 10
+        "likes": 50,
+        "views": 1967,
+        "comments": 11
       }
     },
     {
@@ -2628,23 +2659,23 @@
       "video": null,
       "refreshed": true,
       "on_profile": true,
-      "_turl": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/966320187_18653024809017055_4633220270222966080_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=UOOS2dfpJUEQ7kNvwG9e2L-&_nc_oc=AdpnRe3c0wABdQ2VrUe6SHoAT-y1DtUaFkTw-bTd1o1CVvu7bye4V3dTRX1TJDdzHJc&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=6R2J0uhv8G4qWBkXkUlejQ&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQUe0YKOWJYkjhNj9xVZG8TCCaOyMVjzDbNbFOsgqaQgJg&oe=6B31D734",
+      "_turl": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/966320187_18653024809017055_4633220270222966080_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=lAGgb6nuEikQ7kNvwF4teKq&_nc_oc=AdogJn_nZu_QTZoruHu09KNSbhEPy4h_d4j3kvrRR1-d1LdLhE73R8bUkzSKNY6NSuw&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=U0kgblOC4I9L_91uOjSrTA&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQWIHr6zY2nDT5cJhucfzTq-KpTLpD1x0nirMdflyLa9RA&oe=6B3328B4",
       "shortcode": "DhOvBRGjRN0",
       "shared_to_feed": null,
-      "likes": 107,
-      "likes_organic": 107,
-      "comments": 26,
-      "views": 3776,
-      "reach": 1121,
+      "likes": 115,
+      "likes_organic": 115,
+      "comments": 41,
+      "views": 4661,
+      "reach": 1424,
       "saves": 3,
-      "shares": 3,
-      "interactions": 145,
+      "shares": 4,
+      "interactions": 170,
       "avg_watch_s": 0.0,
       "total_watch_min": 0.0,
       "api": {
-        "likes": 107,
-        "views": 3776,
-        "comments": 26
+        "likes": 115,
+        "views": 4661,
+        "comments": 41
       }
     },
     {
@@ -2656,26 +2687,26 @@
       "permalink": "https://www.instagram.com/reel/DhBSQ1FNajy/",
       "posted": "2026-12-16T18:57:21+0000",
       "thumb": "thumbs/17915442306305222.jpg",
-      "video": "https://scontent-sjc6-1.cdninstagram.com/o1/v/t16/f2/m84/AQNPm6SIgi6OQC8uMjdQLJ3PVjP1p38CpEyppB93D4_qUJD-UhtOsLVQ7OdNTcS7X9h7N5lcZRPklUAhvHcEZ0HE4RdYwg4QZFJ6k2c.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ohc=aZcH2H7f4IgQ7kNvwFzPU0I&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTU4NjM1ODk2NjYzMzQzOCwiYXNzZXRfYWdlX2RheXMiOjYsInZpX3VzZWNhc2VfaWQiOjEwODI3LCJkdXJhdGlvbl9zIjozMSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=a43db5e8fcdf1cc6&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC85NUU4QTRCNjFDMzQ0OEFBOTRBQzY2MkVCNUQ3NERFM192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzI1MEI0NDZGMzdFODRCNjc5NThCRDAxM0Y1QkFEOEZEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa8j4qrn7LRBRUCKAJDMywXQD9VP3ztkWgYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=6R2J0uhv8G4qWBkXkUlejQ&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U7mmszUjdpaH0anZ5bJLUT5pfV3MTwPZUxmGutXnJfjoNym2VASg4q4mXJpGzEY_g853ELJxXhMh7UVNIlAbImtVZu7682q31vNEjScQrC9ACrmVxF8afOJBBLLt7ufasTK0&oh=00_AQXh0hcVE3B2WqCz6BRhgir4Xc6BSvg-xUs1Kybv4Cka5g&oe=6B2E0372",
+      "video": "https://scontent-sjc6-1.cdninstagram.com/o1/v/t16/f2/m84/AQNPm6SIgi6OQC8uMjdQLJ3PVjP1p38CpEyppB93D4_qUJD-UhtOsLVQ7OdNTcS7X9h7N5lcZRPklUAhvHcEZ0HE4RdYwg4QZFJ6k2c.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ohc=ZAYBXgHhurUQ7kNvwG2y5b4&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTU4NjM1ODk2NjYzMzQzOCwiYXNzZXRfYWdlX2RheXMiOjcsInZpX3VzZWNhc2VfaWQiOjEwODI3LCJkdXJhdGlvbl9zIjozMSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=a43db5e8fcdf1cc6&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC85NUU4QTRCNjFDMzQ0OEFBOTRBQzY2MkVCNUQ3NERFM192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzI1MEI0NDZGMzdFODRCNjc5NThCRDAxM0Y1QkFEOEZEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa8j4qrn7LRBRUCKAJDMywXQD9VP3ztkWgYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=U0kgblOC4I9L_91uOjSrTA&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U_GxCthPpRDhAWXAo2kLqPbY8sH6hOwZGDXNiNCgfM78fbmwlsxv0g3D16Xv0ny7tW3wHNCvptVKymz5kp5JQdTjvU5bKjOsTujbc5tL26qV2Gb-bPJfPvmEeWz7d0k8KTUe&oh=00_AQWDK1WHBrYCg_LHKxUnt99seYGlWfhOClmzOjCj2D7Wqw&oe=6B2F54F2",
       "refreshed": true,
       "on_profile": true,
-      "_turl": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/966320127_18650819512017055_2669646995234917799_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=xJeg_QLNsZ4Q7kNvwEJn-_h&_nc_oc=Ado4RmVaI0X0Oh91-OI2ipqQlkiiutUGnQDe9GRYWywlPpUcwNDNY5uIiZ3pKUaxI6A&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=6R2J0uhv8G4qWBkXkUlejQ&_nc_tpa=Q5bMBQINpgPrO0a_TXpNCWAXnC79vUidi8YX-yUvlx6IYIW_pAAPxkpH6LsFnJxMh577nQ-PBoAmPIFqpQ&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQWqKjhYuM95Z7qjEcq4sgTUhuvpDRCzpofJ78g2N1pkGA&oe=6B31C55C",
+      "_turl": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/966320127_18650819512017055_2669646995234917799_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=xJeg_QLNsZ4Q7kNvwFacGDI&_nc_oc=AdpBpwdzanF6CkuHigiy9_uGHZmsi6wYojE5aJ2SyMelDMlASHQ2-fQTkzw4xSPOfCo&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=U0kgblOC4I9L_91uOjSrTA&_nc_tpa=Q5bMBQIIB23GdiRg96xx1zRbb6cYfKt3UtD-QOnMOGOiyCbtwO2kZI-CRjuibiJlzNTiFiuSRm-wZXKN3g&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQUjKPCW1hRUDb6Zdjlo28uHcZXg-Iq_QX6ONse7fqhi2A&oe=6B3316DC",
       "shortcode": "DhBSQ1FNajy",
       "shared_to_feed": true,
       "likes": 52,
       "likes_organic": 52,
-      "comments": 24,
-      "views": 1561,
-      "reach": 879,
+      "comments": 39,
+      "views": 1591,
+      "reach": 892,
       "saves": 2,
       "shares": 10,
-      "interactions": 92,
-      "avg_watch_s": 7.9,
-      "total_watch_min": 142.5,
+      "interactions": 107,
+      "avg_watch_s": 7.8,
+      "total_watch_min": 145.2,
       "api": {
         "likes": 52,
-        "views": 1561,
-        "comments": 24
+        "views": 1591,
+        "comments": 39
       }
     },
     {
@@ -2687,25 +2718,25 @@
       "permalink": "https://www.instagram.com/reel/Dg9WGEJtkRZ/",
       "posted": "2026-12-15T06:09:48+0000",
       "thumb": "thumbs/18121692241816002.jpg",
-      "video": "https://scontent-sjc6-1.cdninstagram.com/o1/v/t16/f2/m84/AQO7rLNvr3lqDJiZdT-UVOMfczeqXhs7rcfrpo86VaiTF5TXdFzIl6QK4i-AipfgIcjpAKjR9H_vqsd3pbh-f4Ga-mfZi5PJbwXC7g4.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ohc=uvvpzVtWtFkQ7kNvwGiR7bf&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjU5NDMzMzkwNDQxMjQwNSwiYXNzZXRfYWdlX2RheXMiOjgsInZpX3VzZWNhc2VfaWQiOjEwODI3LCJkdXJhdGlvbl9zIjoyNSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=f5ebb1543a54e535&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9CQkMyQjgyRTgwMTA0RjYzOTg0N0Q3QzMxQkY1RjM4QV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzBGNEMzMkVFNTlCQjQzMkJCNzUxNEU2Q0E4RTVBQTY3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbq--jsjeKbCRUCKAJDMywXQDnMzMzMzM0YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=6R2J0uhv8G4qWBkXkUlejQ&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U9Tm2rtk1xs8CfQEFUBg29-upTJxpgXsa9-sDHyhHya1Ts9ilm8UGBcQJ4JSwqqH5DRNJEmzReiI5rdIryVCLuVY7Zwhs3tEmW9XjberscCZkukAf3XmEYsMQueOw1DG5EJj&oh=00_AQWut5jDB-1JciqDuooAeJkSs8ljBxVC0fu-qL5TBMMiaQ&oe=6B2DD5D3",
+      "video": "https://scontent-sjc6-1.cdninstagram.com/o1/v/t16/f2/m84/AQO7rLNvr3lqDJiZdT-UVOMfczeqXhs7rcfrpo86VaiTF5TXdFzIl6QK4i-AipfgIcjpAKjR9H_vqsd3pbh-f4Ga-mfZi5PJbwXC7g4.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ohc=uvvpzVtWtFkQ7kNvwEqwf-G&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjU5NDMzMzkwNDQxMjQwNSwiYXNzZXRfYWdlX2RheXMiOjksInZpX3VzZWNhc2VfaWQiOjEwODI3LCJkdXJhdGlvbl9zIjoyNSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=f5ebb1543a54e535&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9CQkMyQjgyRTgwMTA0RjYzOTg0N0Q3QzMxQkY1RjM4QV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzBGNEMzMkVFNTlCQjQzMkJCNzUxNEU2Q0E4RTVBQTY3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbq--jsjeKbCRUCKAJDMywXQDnMzMzMzM0YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=U0kgblOC4I9L_91uOjSrTA&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=Uz6B1yH9vNLGl7EhrLlrLZi10gzZplP8hH7o6466y5zDbq1vtZ6TQF-NMHyb35LYwWlHhHGJ_9M5s8JDJV7AjsZUBi9794xjltxB2LKEe5IWaxwSof-KJO2XYES9i8Ngr3td&oh=00_AQU3LEwrp2r_LEojnUYLmETHlixsmox7yNN-OKciUQmpLg&oe=6B2F2753",
       "refreshed": true,
       "on_profile": true,
-      "_turl": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/946902245_18649963288017055_3361534412166633191_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=l5oB_V5II4gQ7kNvwE-NbsH&_nc_oc=AdqV4PTQ3Lfe6-icr5LxvKEeMwd6c2yivRqg7oSOaJU6bJTB_0TA84oAgFgujqqy7W0&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=6R2J0uhv8G4qWBkXkUlejQ&_nc_tpa=Q5bMBQI_Vtv0vjHD4loPI9Bx_eNNeUxl7H1VaRD3w1RxoNrykZ5BJk5oFdQM56jn9KQDjhzg_aa2aGQOgA&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQUWWRxb8WUepzzgFOUcsi25N0a6iLryG6s1Z8rKjms_4g&oe=6B31F100",
+      "_turl": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/946902245_18649963288017055_3361534412166633191_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=l5oB_V5II4gQ7kNvwEt1scG&_nc_oc=AdrsK5bDi4P24rnyugDGqEljaCdsGwPOTRZSArV1XnGWL5oCTYJ7kYkeMtM7Da1fkQw&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=U0kgblOC4I9L_91uOjSrTA&_nc_tpa=Q5bMBQLTyrjSslEj-M5z_7pqYjmOoXW6GIy6r829WUtve8wDmxlGHCeXah83ZeS2hgYElBonVmcfNEgDHw&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQXwvKC2JNfM_XDjop7VHE1akdtMieGwUiQtNAHQ40hOGg&oe=6B334280",
       "shortcode": "Dg9WGEJtkRZ",
       "shared_to_feed": true,
       "likes": 68,
       "likes_organic": 68,
       "comments": 14,
-      "views": 1786,
-      "reach": 1136,
+      "views": 1797,
+      "reach": 1145,
       "saves": 1,
       "shares": 1,
       "interactions": 88,
       "avg_watch_s": 6.6,
-      "total_watch_min": 140.4,
+      "total_watch_min": 141.7,
       "api": {
         "likes": 68,
-        "views": 1786,
+        "views": 1797,
         "comments": 14
       }
     },
@@ -2721,14 +2752,14 @@
       "video": null,
       "refreshed": true,
       "on_profile": true,
-      "_turl": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/958231712_18649785940017055_4331244482112815658_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=AzRuoTiPuQUQ7kNvwGhjiJC&_nc_oc=Ado-sYLnMyfI0i1nVohgetUaPGmKYh6_kTUfvOdSYA0hVdD1FPDeF1e6t0f1E4vDvnk&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=6R2J0uhv8G4qWBkXkUlejQ&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQXGiyWd02-9fvyvrSjwm4h95U3fG-bs5fWoPbU8nIJViw&oe=6B31EA57",
+      "_turl": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/958231712_18649785940017055_4331244482112815658_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=9p6zFXBYRYkQ7kNvwH86WR8&_nc_oc=Adr_WN7ACW762PHdJCzImscK0LmjgR0Va7uLtaunEE9iIZodTRgQafJiDmcHPBINHP4&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=U0kgblOC4I9L_91uOjSrTA&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQW45xN-Gx1Vmaz4v_P6-Fem41VWRDfepvjIS-249ILnCA&oe=6B333BD7",
       "shortcode": "Dg8RdmaDXjL",
       "shared_to_feed": null,
       "likes": 263,
       "likes_organic": 263,
       "comments": 55,
-      "views": 5357,
-      "reach": 1586,
+      "views": 5399,
+      "reach": 1601,
       "saves": 16,
       "shares": 6,
       "interactions": 343,
@@ -2736,7 +2767,7 @@
       "total_watch_min": 0.0,
       "api": {
         "likes": 263,
-        "views": 5357,
+        "views": 5399,
         "comments": 55
       }
     },
@@ -2752,14 +2783,14 @@
       "video": null,
       "refreshed": true,
       "on_profile": true,
-      "_turl": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/946721505_18648043585017055_97906449614727420_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=kCu_-mqzYIkQ7kNvwGLHWeV&_nc_oc=AdrXbUFTM19r8rSitcJUQZr23IeYYegRIMZvC2EC9Yqr1qdFDREyA5aoqfeSZYyRyKg&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=6R2J0uhv8G4qWBkXkUlejQ&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQUy-fQO5zDUmlNNQ4MuLTHzguM_ywOby-3ZoHS0ewScJA&oe=6B31CD39",
+      "_turl": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/946721505_18648043585017055_97906449614727420_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=-gfKOUZIwmYQ7kNvwF9nqAm&_nc_oc=Ado6ixo9UvSYNo3tSDYeqNbpzJ_LgXgGxlOk29rluepg1tBgFXrD52PR9E8s1PITWW0&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=U0kgblOC4I9L_91uOjSrTA&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQUugc9CyNIqZ1mfkzq9zQfOBXmpDSGFFbyoekfELZ9f3w&oe=6B331EB9",
       "shortcode": "DgzDjokjeF5",
       "shared_to_feed": null,
       "likes": 179,
       "likes_organic": 179,
       "comments": 31,
-      "views": 4190,
-      "reach": 1256,
+      "views": 4220,
+      "reach": 1267,
       "saves": 2,
       "shares": 1,
       "interactions": 217,
@@ -2767,7 +2798,7 @@
       "total_watch_min": 0.0,
       "api": {
         "likes": 179,
-        "views": 4190,
+        "views": 4220,
         "comments": 31
       }
     },
@@ -2783,22 +2814,22 @@
       "video": null,
       "refreshed": true,
       "on_profile": true,
-      "_turl": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/948788319_18646936768017055_4365330617674810995_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=Xh_LtxqD3hMQ7kNvwEP0H2_&_nc_oc=AdryoSNF5bSTOOcSsCpcDYhUf2jrKYQxum_Zy5VE-U4Py0QHl_JXEKspWGF7ndGzIks&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=6R2J0uhv8G4qWBkXkUlejQ&_nc_tpa=Q5bMBQLcQ6vekF4Z13M4lG9eqnBAm4qhfVHOoIRNiwog4pMUdWJTiCVx4Rtr-0TpmqsXjsaMM45FGm8TQA&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQVTwHYpqpRqmJDuFgkFB0dcUlqW-xqX98Vb8s5bCpUmaw&oe=6B31E839",
+      "_turl": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/948788319_18646936768017055_4365330617674810995_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=g_oqTlPvgVIQ7kNvwEG0zUX&_nc_oc=Adp6NDhKc0yFI-wg7dGa6t01gWACrIlhjvTzyvius3IVbtqnFhlzLpm-ThVK8b666_A&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=U0kgblOC4I9L_91uOjSrTA&_nc_tpa=Q5bMBQLkqdEvxKkigJ4-lIzMWhq2qc1BoDPi44cpDQUdJP-nTdl1M7nw6psK8Km0kCTKQTKW528U2E7KNA&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQUAP19EuoDy_pPiaR4KRovb-JA6SjI8O52VKOPegge8fA&oe=6B3339B9",
       "shortcode": "DgqKN_lNDib",
       "shared_to_feed": true,
       "likes": 60,
       "likes_organic": 60,
       "comments": 19,
-      "views": 2098,
-      "reach": 1131,
+      "views": 2103,
+      "reach": 1138,
       "saves": 6,
       "shares": 3,
       "interactions": 94,
       "avg_watch_s": 7.9,
-      "total_watch_min": 192.4,
+      "total_watch_min": 193.0,
       "api": {
         "likes": 60,
-        "views": 2098,
+        "views": 2103,
         "comments": 19
       }
     },
@@ -2811,25 +2842,25 @@
       "permalink": "https://www.instagram.com/reel/Dgnbm01t_2F/",
       "posted": "2026-12-06T17:54:18+0000",
       "thumb": "thumbs/18103708184429833.jpg",
-      "video": "https://scontent-sjc6-1.cdninstagram.com/o1/v/t2/f2/m86/AQO4GMCMbiLm20Sm0Q7ciZ9UJdLwzXU1B03LO5bgl2OMS4A85BmadqduFV5TPgWKropdH2s9qT1Io3bzBQlIshegIuSCA_Xo7C19Qqc.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ohc=4o46NuD0oFwQ7kNvwEmiUTo&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjAxMzc0MTY1MzM0MjcwNiwiYXNzZXRfYWdlX2RheXMiOjE3LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NTIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=c84ec57dc98e7bbc&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9DMjM2NzQwODI0MDY0NzI0QUMwNkM0MUFDMDBCM0UzQ192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzlDRjRDMUFGQTI4NTRCRTQ4NzNGNUJEMUFGRUVDNTVBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbk59W-mN-TBxUCKAJDMywXQEoEOVgQYk4YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=6R2J0uhv8G4qWBkXkUlejQ&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=UwMSfc8PV71xXYooTlFAaBBY0sHDxBJiTzXPjQxHmUzKCQygTOd2NfMpOBygI9qxTkmiLS3RHgXmdeLegZzvIzlnn7eONRAspIqxBWohpsuJTuNBEL4TjButP_xL0PPi_Mo6&oh=00_AQU9vQ02-Zpf8T-iqEjq5zr_wdiDcUrUQEnsms3oSDpBhg&oe=6B2DF483",
+      "video": "https://scontent-sjc6-1.cdninstagram.com/o1/v/t2/f2/m86/AQO4GMCMbiLm20Sm0Q7ciZ9UJdLwzXU1B03LO5bgl2OMS4A85BmadqduFV5TPgWKropdH2s9qT1Io3bzBQlIshegIuSCA_Xo7C19Qqc.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ohc=lG-iDl0gCOAQ7kNvwECWtv2&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjAxMzc0MTY1MzM0MjcwNiwiYXNzZXRfYWdlX2RheXMiOjE3LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NTIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=c84ec57dc98e7bbc&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9DMjM2NzQwODI0MDY0NzI0QUMwNkM0MUFDMDBCM0UzQ192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzlDRjRDMUFGQTI4NTRCRTQ4NzNGNUJEMUFGRUVDNTVBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbk59W-mN-TBxUCKAJDMywXQEoEOVgQYk4YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=U0kgblOC4I9L_91uOjSrTA&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U4_iOX3lsQlSjuTiuG7n0oI_ww423eg-u308UGlwBy9xfjf9xIsGfPVifKPA8HD6TlipRIUYXS3h7ComdOewBNAuWweeLCyEmLgssLNZwfpSeSqkzqezL6DPJcWyzIx83Vxs&oh=00_AQW8huL6mmHXEr3Kxs8ndoEzNZdn_8HlrPMvkwkz-4E2_A&oe=6B2F4603",
       "refreshed": true,
       "on_profile": true,
-      "_turl": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/949385037_18646697596017055_8725524344122983748_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=8lrGIwvfSHIQ7kNvwFlj5U0&_nc_oc=AdqaF1aGfYwDixgW7mCVO8Nz7HpBH-f-jQDZYuaUqQ-gKzPp8n2bBJiz-7xMHERSaeI&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=6R2J0uhv8G4qWBkXkUlejQ&_nc_tpa=Q5bMBQKYypke7YkvowOFh1Nml8oYPlgVlPK-y1tDI3FYg_ZAR3awcPUYw7Oxfv1eJ7GifAMT33us_sNaWQ&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQWyGkzlDo7QonZwOGd7AmgdBfgb06yekrBBU3dfztsURw&oe=6B31F0E2",
+      "_turl": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/949385037_18646697596017055_8725524344122983748_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=8lrGIwvfSHIQ7kNvwENvAJv&_nc_oc=AdqM03f4_TXhsEedA1NyXk-Sy41V6P3k6AXqVAHZpzz2qfVVePD1OoIEiuZc5aTMgc0&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=U0kgblOC4I9L_91uOjSrTA&_nc_tpa=Q5bMBQIjUDifhsUf_9LWfBkgq5jVXjCprIzRxCdN5gRAtxu0u1N5aOIPc8FV4Hhaj231oTA-LRLOlmzN_Q&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQVmLVHA4iCs-ky6xAImofgD-BMXuNFP6QOlKFZNGHzQbQ&oe=6B334262",
       "shortcode": "Dgnbm01t_2F",
       "shared_to_feed": true,
       "likes": 78,
       "likes_organic": 78,
       "comments": 44,
-      "views": 2158,
-      "reach": 1124,
+      "views": 2161,
+      "reach": 1126,
       "saves": 4,
       "shares": 5,
       "interactions": 138,
-      "avg_watch_s": 10.0,
-      "total_watch_min": 241.1,
+      "avg_watch_s": 9.9,
+      "total_watch_min": 241.5,
       "api": {
         "likes": 78,
-        "views": 2158,
+        "views": 2161,
         "comments": 44
       }
     },
@@ -2842,25 +2873,25 @@
       "permalink": "https://www.instagram.com/reel/Dgg_h2Vul4j/",
       "posted": "2026-12-04T05:56:28+0000",
       "thumb": "thumbs/18121567330800569.jpg",
-      "video": "https://scontent-sjc6-1.cdninstagram.com/o1/v/t16/f2/m84/AQMuECorQx0rmZdl0MXD9KdJjQXjPKIXIPchdMN-amvEs47MLDhDdhZ_Q3tW9_WSo1b2PuZJjrl0HF8v3JeQIhFGlewSPpCa03njCpA.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ohc=E0u6PKcEcKEQ7kNvwGmvt7b&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTA0MzUyMTk0ODc3ODYyOSwiYXNzZXRfYWdlX2RheXMiOjE5LCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6MTAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=4da1f8161c1c6187&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC8wM0EzNTI5NUUyQzM0Q0JBOEU5NkRDMEMwQzYxQzMxRV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0UxOEU0QkY3MjQ4QjQxQTdBRjZFMDgzMzA3NUREOTgyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaKgpSx_MTaAxUCKAJDMywXQCUhysCDEm8YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=6R2J0uhv8G4qWBkXkUlejQ&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U_x8tjYF2F3Nj87_5p2AMnKsYtETB6lmvVfMUn4MW9FkVPvx5Wou2Dy3DKY_HBWQm1IBM0Qj7vcL9ey_uTnkQbztntaEQoBzQGPftcaWPsGUFjgD18aaNkNcv6Wei5JrC9Nm&oh=00_AQWZ3gwfdqEYkV_N-Mcuw_BVy0IQV4ledXeNsbVKuDldnQ&oe=6B2DFB0C",
+      "video": "https://scontent-sjc6-1.cdninstagram.com/o1/v/t16/f2/m84/AQMuECorQx0rmZdl0MXD9KdJjQXjPKIXIPchdMN-amvEs47MLDhDdhZ_Q3tW9_WSo1b2PuZJjrl0HF8v3JeQIhFGlewSPpCa03njCpA.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ohc=E0u6PKcEcKEQ7kNvwH1pNvd&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTA0MzUyMTk0ODc3ODYyOSwiYXNzZXRfYWdlX2RheXMiOjIwLCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6MTAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=4da1f8161c1c6187&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC8wM0EzNTI5NUUyQzM0Q0JBOEU5NkRDMEMwQzYxQzMxRV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0UxOEU0QkY3MjQ4QjQxQTdBRjZFMDgzMzA3NUREOTgyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaKgpSx_MTaAxUCKAJDMywXQCUhysCDEm8YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=U0kgblOC4I9L_91uOjSrTA&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U_ViX5-938IoU-Wlsr5XQkxuY4WWCR9EYUQCEyTNvOicc6YKZ7IJ-EhOYabiFCXDWzLc1lcmrBl4E7qMw5mPw35F52mudhiKCTRCobgN3OCAMtjx1jfCiaZ9SCHTIwtHA6jf&oh=00_AQXHKODZ9HGI5BALH6BjtYO_pQaZBcHvXiQsK_5qqeXfxw&oe=6B2F4C8C",
       "refreshed": true,
       "on_profile": true,
-      "_turl": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/952349419_18646974895017055_858252581408791741_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=PO_dTRDkFcYQ7kNvwFp5MfJ&_nc_oc=AdpcaWqT3dE86waPY6UDltRkn6Ywmcw7VibqDrjui_BeLbvoswwIP66T1biLYwCubNY&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=6R2J0uhv8G4qWBkXkUlejQ&_nc_tpa=Q5bMBQIJbRrVkiTfsucRsa8HcjfKzgERF7wNnANMxWbfrhdVRjrBYtMsvLR7d3bFlnlbXpWLHoOns04Fug&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQVdtxbIn8-PdvFmgFG-DeY8MYXBSwR6dJQeC1d16s6iYA&oe=6B31F975",
+      "_turl": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/952349419_18646974895017055_858252581408791741_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=PO_dTRDkFcYQ7kNvwHuFsqO&_nc_oc=AdrfOJ1VmDFear2ZoWDsyZDtGcEPI63tXD0jCTcQfCjSczzTHA86yVLmxeulKUasWvs&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=U0kgblOC4I9L_91uOjSrTA&_nc_tpa=Q5bMBQIQ7Vt7eUXnbxMlqba7NqQF34-whFjLId1AjxOorhek2eeigL4_SGzYnYrNYsj19L5BjvV2SwuNOw&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQU381olX0ctbQ2aVD_aHh6ico27fH-Mw2L6l0TPPk3xzg&oe=6B3312B5",
       "shortcode": "Dgg_h2Vul4j",
       "shared_to_feed": true,
       "likes": 68,
       "likes_organic": 68,
       "comments": 19,
-      "views": 3670,
-      "reach": 2450,
+      "views": 3676,
+      "reach": 2457,
       "saves": 5,
       "shares": 2,
       "interactions": 97,
       "avg_watch_s": 5.6,
-      "total_watch_min": 234.6,
+      "total_watch_min": 235.2,
       "api": {
         "likes": 68,
-        "views": 3670,
+        "views": 3676,
         "comments": 19
       }
     },
@@ -2876,14 +2907,14 @@
       "video": null,
       "refreshed": true,
       "on_profile": true,
-      "_turl": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/942589945_18646065835017055_8614257344601608741_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=O5gN2OHbHc0Q7kNvwHbHDIY&_nc_oc=Adp6TgpFiBFiVySyf1bXpvmp49EvewLfTqyjnKzOl7hOFlVj5HxjtNXG42zHSMkSizs&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=6R2J0uhv8G4qWBkXkUlejQ&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQXq0Uj8xbsBfnMVw2c7StGj9_oWKIJDUUZvGevknY9jzg&oe=6B31E0E2",
+      "_turl": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/942589945_18646065835017055_8614257344601608741_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=O5gN2OHbHc0Q7kNvwFxfsxk&_nc_oc=AdqfR50cqY3OAOnwx8xMjUCX6tq3sCV138Iagq5cZeluWDX1WIZgWILTCG2NjvmmjZU&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=U0kgblOC4I9L_91uOjSrTA&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQXW83mnx4nQbQRjLMRVc5lBIzAMWMxhDVicGLaDH5ngUw&oe=6B333262",
       "shortcode": "Dgg0sxhjSBr",
       "shared_to_feed": null,
       "likes": 103,
       "likes_organic": 103,
       "comments": 28,
-      "views": 3589,
-      "reach": 1189,
+      "views": 3594,
+      "reach": 1191,
       "saves": 3,
       "shares": 4,
       "interactions": 145,
@@ -2891,7 +2922,7 @@
       "total_watch_min": 0.0,
       "api": {
         "likes": 103,
-        "views": 3589,
+        "views": 3594,
         "comments": 28
       }
     },
@@ -2907,14 +2938,14 @@
       "video": null,
       "refreshed": true,
       "on_profile": true,
-      "_turl": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/940804652_18645693145017055_7741696370636746114_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=poPSFqxHSRgQ7kNvwENUOyt&_nc_oc=Adrey1ugH_necpND1g-dZKSHoICfmmAG81CX2TppDh4JzvBCB6hVYD7_iAx7xCQ6ftE&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=6R2J0uhv8G4qWBkXkUlejQ&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQVaRtPbwQCnI6agd69V8NBnIkO8k-83Di0a2-nocV2-aQ&oe=6B31CB50",
+      "_turl": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/940804652_18645693145017055_7741696370636746114_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=poPSFqxHSRgQ7kNvwFh9rs6&_nc_oc=AdpRhjtMXHfeflZR-eaZgnZikGH59jVNk2QvJOczdCbG8EVO3Hy1dQsaKVHBR-IAul0&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=U0kgblOC4I9L_91uOjSrTA&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQWRRSeTRG8OCmhG9bKkhD-94WqTeeQw_So0wMv63bQV9Q&oe=6B331CD0",
       "shortcode": "Dgc6qETkZmH",
       "shared_to_feed": null,
       "likes": 179,
       "likes_organic": 179,
       "comments": 37,
-      "views": 5650,
-      "reach": 1772,
+      "views": 5655,
+      "reach": 1775,
       "saves": 5,
       "shares": 7,
       "interactions": 237,
@@ -2922,7 +2953,7 @@
       "total_watch_min": 0.0,
       "api": {
         "likes": 179,
-        "views": 5650,
+        "views": 5655,
         "comments": 37
       }
     },
@@ -2938,22 +2969,22 @@
       "video": null,
       "refreshed": true,
       "on_profile": true,
-      "_turl": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/938914881_18645192901017055_225704504542739147_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=CuHcVV9oiFsQ7kNvwFwTP2N&_nc_oc=AdqAD2IE4LmFjpIYhgiG_oRXFDqH5mebQYe_Xy_g2G1ZEnANPty5Ka5VJ5miWPER1Qo&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=6R2J0uhv8G4qWBkXkUlejQ&_nc_tpa=Q5bMBQJjtFM0fIocQ1voWhLy0anVh7xqOKMRU2kstOq58oviEVrjcfhktJknxlsqFNT8nDneb5uVw6gsyg&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQU9I5lxVBnMiG5B4oxV96Kn-Hmhnc6OQI0jW_Q4jh8nVQ&oe=6B31EC78",
+      "_turl": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/938914881_18645192901017055_225704504542739147_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=CuHcVV9oiFsQ7kNvwEesgGC&_nc_oc=AdrNFBGpOZMBjyXYxxWis5rn-HrC5WXNEhaTCItV9lhn70iTK34yKeCz2_pV4241RZw&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=U0kgblOC4I9L_91uOjSrTA&_nc_tpa=Q5bMBQIanveapnFbofulBkl7SLXh7MGPFvE52eZII5jrugu5P6x3QFpZ-LmkUJFuyV4_fM7uRgnfSBmY0w&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQVMzFnxROWXstkUzl5pfWLWCXV4pLaiW1o0tcbv0wgslQ&oe=6B333DF8",
       "shortcode": "DgYZDl2NAED",
       "shared_to_feed": true,
       "likes": 59,
       "likes_organic": 59,
       "comments": 20,
-      "views": 2359,
-      "reach": 1630,
+      "views": 2376,
+      "reach": 1655,
       "saves": 8,
-      "shares": 22,
-      "interactions": 115,
+      "shares": 23,
+      "interactions": 116,
       "avg_watch_s": 6.4,
-      "total_watch_min": 176.2,
+      "total_watch_min": 179.3,
       "api": {
         "likes": 59,
-        "views": 2359,
+        "views": 2376,
         "comments": 20
       }
     },
@@ -2969,22 +3000,22 @@
       "video": null,
       "refreshed": true,
       "on_profile": true,
-      "_turl": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/928221962_18643286932017055_5262213783685863832_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=Z8jNKM8D6CgQ7kNvwFDIFSQ&_nc_oc=Adp4tson0hyEJKk5p6LIbvHNmXEtsg1K9MLDOuDDag9ZSZefGflm2IjJydLK6tq2Zbw&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=6R2J0uhv8G4qWBkXkUlejQ&_nc_tpa=Q5bMBQKdmCx6Vq7WSninK-LR2m1BkC42UPIyh0xMG5MqGHIDRFK5GedhLaJ5p7qDvz8yChVgB1gF-wVkKA&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQVWuFm7Zuxju2k5OxAaUkcbqjsvdlvAtPxNYoPk0ZlHWA&oe=6B31C655",
+      "_turl": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/928221962_18643286932017055_5262213783685863832_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=Z8jNKM8D6CgQ7kNvwHOc1RL&_nc_oc=AdrCMMVBLxVe7HqdcfWD7z-tBDFelJSZQwUZ1UEq8dcj-nS9lDsThhnm8Bec-Xs_2ig&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=U0kgblOC4I9L_91uOjSrTA&_nc_tpa=Q5bMBQKkVHUvShQHNpkicT060jRvdgMtuae5xmU3FmhO93Vp8vDoeLOqwWWB_o_EFi195t3VjlLe7smtBQ&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQVGMic_tU_5dfpYXl3B_3sWTdQwdC8PwjNSKjtpyqBJXw&oe=6B3317D5",
       "shortcode": "DgGa7DEt3Z1",
       "shared_to_feed": true,
       "likes": 77,
       "likes_organic": 77,
       "comments": 22,
-      "views": 2778,
-      "reach": 2066,
+      "views": 2787,
+      "reach": 2068,
       "saves": 5,
       "shares": 11,
       "interactions": 122,
       "avg_watch_s": 6.7,
-      "total_watch_min": 246.0,
+      "total_watch_min": 247.3,
       "api": {
         "likes": 77,
-        "views": 2778,
+        "views": 2787,
         "comments": 22
       }
     },
@@ -3000,14 +3031,14 @@
       "video": null,
       "refreshed": true,
       "on_profile": true,
-      "_turl": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/921751766_18643047667017055_2333775231623480686_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=lM-clzegDp0Q7kNvwHd35R-&_nc_oc=Adpvbevr18tkP7fLr1KvyjStI6SRa3l4NMZN6gE8OLPp6T8OfFWyK_-9xzXVA7TXuBQ&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=6R2J0uhv8G4qWBkXkUlejQ&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQXzWN6kZpH94H1ZqZj3LS_5SCH2lUCWZ5O1pRD1AUg0kA&oe=6B31E450",
+      "_turl": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/921751766_18643047667017055_2333775231623480686_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=A7RrpWVKC4AQ7kNvwHThdcD&_nc_oc=Adp-vhzkR1FuRyWUSUqKQpNxFpbNZk5DkN-A50VXtbMGBPn9uf_uQp6wAHFLCXqVBx0&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=U0kgblOC4I9L_91uOjSrTA&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQWBfOlk1ZTgTrcsehSj9RHSaoKEAelbZBme3ESf4_QerQ&oe=6B3335D0",
       "shortcode": "DgEmDh_DUcQ",
       "shared_to_feed": null,
       "likes": 356,
       "likes_organic": 356,
       "comments": 42,
-      "views": 7419,
-      "reach": 3975,
+      "views": 7421,
+      "reach": 3982,
       "saves": 15,
       "shares": 15,
       "interactions": 433,
@@ -3015,7 +3046,7 @@
       "total_watch_min": 0.0,
       "api": {
         "likes": 356,
-        "views": 7419,
+        "views": 7421,
         "comments": 42
       }
     },
@@ -3028,25 +3059,25 @@
       "permalink": "https://www.instagram.com/reel/DgDv23PyiFz/",
       "posted": "2026-11-22T21:16:18+0000",
       "thumb": "thumbs/18135609508682366.jpg",
-      "video": "https://scontent-sjc6-1.cdninstagram.com/o1/v/t16/f2/m84/AQOWAVmycfTJsRFyGl9QVuudjVzs_v7Z0bxjBbIx0Ur1CWprNEQVBP6yXIDsi8tqRgNWFV69s196UIGc_N0Ukg9B1W8SUnbYkBjGKcs.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ohc=bfUmq_0RkgcQ7kNvwHRXxHx&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTE0MjY4OTY4NTMyNzUyMSwiYXNzZXRfYWdlX2RheXMiOjMwLCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6MjQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=be15ebd7dfa76d47&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC8zOTI1NkExRDE1OTM0QzM3ODU5RjVFNDQxM0FDNjVCRF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzkwMUYyOTZCN0MxODQ2NzY4NTM1QUNDNDc5RkU2NDVDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbCusLMpdGHBBUCKAJDMywXQDhVP3ztkWgYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZazBAQA&_nc_gid=6R2J0uhv8G4qWBkXkUlejQ&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U77cbqP4jwyxcg3Mm9UMKvvkOYgKg5vkXVV6dAKfeGCUmtSgNXyQQalDBJvrixGJEtf1EX5BRdL6HyF-58d9Lf6thE6HmMmQFUvcA7xjlYFncWhHH-fvYkSPJRR9hrR8Fktb&oh=00_AQUrOR8SPpmqH-boEnEF4k4BaJfApZ9uFGM9jE9OVILIow&oe=6B2DF3C3",
+      "video": "https://scontent-sjc6-1.cdninstagram.com/o1/v/t16/f2/m84/AQOWAVmycfTJsRFyGl9QVuudjVzs_v7Z0bxjBbIx0Ur1CWprNEQVBP6yXIDsi8tqRgNWFV69s196UIGc_N0Ukg9B1W8SUnbYkBjGKcs.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ohc=bfUmq_0RkgcQ7kNvwHHF6OH&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTE0MjY4OTY4NTMyNzUyMSwiYXNzZXRfYWdlX2RheXMiOjMxLCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6MjQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=be15ebd7dfa76d47&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC8zOTI1NkExRDE1OTM0QzM3ODU5RjVFNDQxM0FDNjVCRF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzkwMUYyOTZCN0MxODQ2NzY4NTM1QUNDNDc5RkU2NDVDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbCusLMpdGHBBUCKAJDMywXQDhVP3ztkWgYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZazBAQA&_nc_gid=U0kgblOC4I9L_91uOjSrTA&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U7FIdOhyq5PynjxYzv3hhvU7p_IGPK0yKuaKzFAPbvYC4y-LNR57cwF0I6Anh5sIO7ss6xKWDuioOC6_2S7Pxbg5TKRkFKywpZ2VWqb-IFTKhLILJWWdFOQFqg6sqOTVTf1A&oh=00_AQUhGmVJSTGEje2NvsxRfqEf9XgHT05uOVrOw37NdNB7SA&oe=6B2F4543",
       "refreshed": true,
       "on_profile": true,
-      "_turl": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/921013197_18643235347017055_7691438497846497096_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=EyE1MzwIP_gQ7kNvwFjKFnh&_nc_oc=AdpRpQvoU5IHuT9PEyc1UareKGOpi8PFJE1PAkagbzYhZp88vmo3z_DGkacNyQWbIuU&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=6R2J0uhv8G4qWBkXkUlejQ&_nc_tpa=Q5bMBQL6jriiE34czaTPQTdwmNQZEg7_sTBQ-8CcRU1_sbcgF02ipfpn3LzbzDvghoRU710mOC95XYUZSg&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQXUhX9R5_LjLaCfZ5XmbAKaUTQmiyuQEVc8kkjEBBsVMQ&oe=6B31C96A",
+      "_turl": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/921013197_18643235347017055_7691438497846497096_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=1Qgb9h1FPYAQ7kNvwEcgu4L&_nc_oc=AdqIwo9sqrnjdWStZWVl7q59K-tNGhAW8I0c75KDZxrBwUr7zuEhMAOL9k1BRTPVzxY&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=U0kgblOC4I9L_91uOjSrTA&_nc_tpa=Q5bMBQIMCautUq7dgmB_BxfmoTQJ_d1y3TSKWO1-YdmTzmbx35XoOAYtGJJ-PO3QGamIZBib2z0epiZ70w&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQUQVEEOvaZ5g-PjcUo3gnTm-RBxgliq3C0BD2hgN7Tb2w&oe=6B331AEA",
       "shortcode": "DgDv23PyiFz",
       "shared_to_feed": true,
       "likes": 242,
       "likes_organic": 237,
       "comments": 11,
-      "views": 5629,
-      "reach": 4588,
+      "views": 5631,
+      "reach": 4597,
       "saves": 21,
       "shares": 8,
       "interactions": 290,
       "avg_watch_s": 6.4,
-      "total_watch_min": 493.1,
+      "total_watch_min": 493.5,
       "api": {
         "likes": 242,
-        "views": 5629,
+        "views": 5631,
         "comments": 11
       }
     },
@@ -3062,22 +3093,22 @@
       "video": null,
       "refreshed": true,
       "on_profile": true,
-      "_turl": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/924601876_18642984019017055_5219468997255610779_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=DvhWfz_rCcUQ7kNvwGrC3go&_nc_oc=Adqf6HRQZgMVrssUyhBSrlBwsfFqlaAo4fwEfyglswqrBQep9_qCQZLBgPzDVIj439I&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=6R2J0uhv8G4qWBkXkUlejQ&_nc_tpa=Q5bMBQLoO3Qei2pmybltxynXm3BRYEGhQUB140LbtJHDhOOYg2ZSplj3UChtzuilaFPgKEsIbQyxqTioXQ&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQUBdgwvZfnbTlh2mqxRjPBChKVJYIntGrNwAP3DY3r1aw&oe=6B31CF52",
+      "_turl": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/924601876_18642984019017055_5219468997255610779_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=DvhWfz_rCcUQ7kNvwHEueoB&_nc_oc=Adr-3MNN-8cTO0YkZNCytSJ1aEL_UznUUf2nYqy71cdHejMlU5TqOD1W3s5hRGhnXPU&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=U0kgblOC4I9L_91uOjSrTA&_nc_tpa=Q5bMBQLOojrl2dMdecI888CHGadlCv-lCSE_yneXut7Gb8rh-iMO4imotQbkQRsawq58p4DtVMcfi8tp3Q&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQVWVtpYlU8rhB5GAznOa5mqKHLYhQx3rSUBzoL5Q5PNgQ&oe=6B3320D2",
       "shortcode": "DgA23hhyqBq",
       "shared_to_feed": true,
       "likes": 44,
       "likes_organic": 44,
       "comments": 14,
-      "views": 1466,
+      "views": 1468,
       "reach": 1001,
       "saves": 1,
       "shares": 7,
       "interactions": 71,
-      "avg_watch_s": 5.3,
-      "total_watch_min": 90.1,
+      "avg_watch_s": 5.2,
+      "total_watch_min": 90.4,
       "api": {
         "likes": 44,
-        "views": 1466,
+        "views": 1468,
         "comments": 14
       }
     },
@@ -3093,22 +3124,22 @@
       "video": null,
       "refreshed": true,
       "on_profile": true,
-      "_turl": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/918234074_18642977500017055_746408316739939569_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=aUlgHQIrV2MQ7kNvwFeuNMM&_nc_oc=AdqJj1nCs4SRGBX1Q7C8EQCVw43mHYa2Ln-Ba8eTC5vqxEZRz-yy9QfoZrTJdL3gA8g&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=6R2J0uhv8G4qWBkXkUlejQ&_nc_tpa=Q5bMBQJAqosZZrjXHjiaIbHknM4NXAZqjEhvtJ5SrS6PbBMs9qf1BKeJA6nXHQRE2TtyrMAyiEu4AC8j2w&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQVMSgco1m0sMg7qNGR8t5TDJNlgoOdSyvo2tfadpMvZfw&oe=6B31ECBA",
+      "_turl": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/918234074_18642977500017055_746408316739939569_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=aUlgHQIrV2MQ7kNvwG61vAB&_nc_oc=AdrA79eTKJsKBtLeddHlBEz5i38i7OmweUV8h1u_yHBKqJjj-DDtbQFquB4iXkMu8fY&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=U0kgblOC4I9L_91uOjSrTA&_nc_tpa=Q5bMBQJPt91P1R_WuOkAW81h7rmo9VibR9ihG31DuvxKUotlPavI86SlMqAC2d-woOXJmx-q7jKMGtxIow&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQWTGK9ZJBd3N5rMptNIURlUcR6TZWcGZtmt8igWMdJG3A&oe=6B333E3A",
       "shortcode": "Df9L1-AyaYI",
       "shared_to_feed": true,
       "likes": 70,
       "likes_organic": 70,
       "comments": 7,
-      "views": 3727,
+      "views": 3729,
       "reach": 3010,
       "saves": 21,
       "shares": 58,
       "interactions": 162,
       "avg_watch_s": 4.1,
-      "total_watch_min": 214.5,
+      "total_watch_min": 214.7,
       "api": {
         "likes": 70,
-        "views": 3727,
+        "views": 3729,
         "comments": 7
       }
     },
@@ -3121,10 +3152,10 @@
       "permalink": "https://www.instagram.com/reel/Df7y9M2ycvG/",
       "posted": "2026-11-19T19:09:29+0000",
       "thumb": "thumbs/18064354541534609.jpg",
-      "video": "https://scontent-sjc6-1.cdninstagram.com/o1/v/t16/f2/m84/AQMIdSJBUmmCXViOLHz4Pcovbq-Ukk9WtAiY_Tyno7uV9FULITcqYqrC1c9onRP8zq1pRQGZ6atoQubrBcsORSIZ7dNHaJ1vL_X6TEU.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ohc=rS5t73vFcHEQ7kNvwGkklMA&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQ4OTM3NTE2OTc4NjE4OSwiYXNzZXRfYWdlX2RheXMiOjMzLCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6MjEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=5e449ffafbd620b5&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC8yOTdERDZEOEI3ODM0Q0ExOTFDOUUxRTNCRDQ3MjZCOF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0UzREIzRkM4NDQ4RTRCRjdCMEJEMkY0QUREOUZGNEE4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaaxfXehaWlBRUCKAJDMywXQDVu2RaHKwIYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=6R2J0uhv8G4qWBkXkUlejQ&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U8f5LUZcDvDipA4v9DAjJzECKFby3GGQdYxAMAoSy0CFeoAzt3TnPHKvB59-e0fahqXPHwQ0QxQ2WUK-LtQiUxDQeBPEKxRzBmlKLS4Wqo4scKU936Mhkc_YIfvTCZsZFNce&oh=00_AQUqXeA68teGoWRR6fPVBj4leWEhtENyd34kqiWnIjeTXA&oe=6B2DEF76",
+      "video": "https://scontent-sjc6-1.cdninstagram.com/o1/v/t16/f2/m84/AQMIdSJBUmmCXViOLHz4Pcovbq-Ukk9WtAiY_Tyno7uV9FULITcqYqrC1c9onRP8zq1pRQGZ6atoQubrBcsORSIZ7dNHaJ1vL_X6TEU.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ohc=rS5t73vFcHEQ7kNvwFQT1m6&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQ4OTM3NTE2OTc4NjE4OSwiYXNzZXRfYWdlX2RheXMiOjM0LCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6MjEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=5e449ffafbd620b5&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC8yOTdERDZEOEI3ODM0Q0ExOTFDOUUxRTNCRDQ3MjZCOF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0UzREIzRkM4NDQ4RTRCRjdCMEJEMkY0QUREOUZGNEE4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaaxfXehaWlBRUCKAJDMywXQDVu2RaHKwIYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=U0kgblOC4I9L_91uOjSrTA&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U3MnwlT_3S-l6vUFqhh5Warp2zq8XLSRC7FY9OTxLTl1a--GtrytPyjZyTjw4rAkUhBmgKhfDqacFdRuDRmB7jHKfqaq6aDhGIFkF28_fIBnCV9ZateUURRnyHwAll7H7WqN&oh=00_AQV_SejxGISG2DRz41NMbTPG1AoV98z-iMh5-Mo5YFBtkQ&oe=6B2F40F6",
       "refreshed": true,
       "on_profile": true,
-      "_turl": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/914643739_18642021532017055_4909580046302688016_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=xe4FwA4wWhMQ7kNvwHws0Ah&_nc_oc=AdoNgjqf4WsZf7PSINJmDRzx2SGrAwjEK3Tfihw1_yBctU8m12ntDjwxu7C7JW0lzYY&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=6R2J0uhv8G4qWBkXkUlejQ&_nc_tpa=Q5bMBQIf9KQs_6g_Y5f6VBwgK04zB7IN0AszjFOXAsEqMWyujfDDME8W5aYINMiXoQLjFDqv-WWCkmrgOA&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQWwSAoyQYipx6jD11zbUmR-J6PMRv9kXKYYfsWmh5thgA&oe=6B31CA06",
+      "_turl": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/914643739_18642021532017055_4909580046302688016_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=2cyvAMN4v2gQ7kNvwEkScf8&_nc_oc=AdrRSUMW7FbeWF-fen3wl6TYlHVXCUJSblIuFmzjvFP8-9637rcMLAn01Dup_3x27Oc&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=U0kgblOC4I9L_91uOjSrTA&_nc_tpa=Q5bMBQI3-W9khDBauXoH427eyHFHmOF_svLYL57ZwLOFvSiR2qECVO15fuCe8MEQ7SUiHuwCcGtIIV41PQ&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQVk87-POD_7ISvlGoi7koe09DZNhKL9r7Q-cEcZ_kAihA&oe=6B331B86",
       "shortcode": "Df7y9M2ycvG",
       "shared_to_feed": true,
       "likes": 43,
@@ -3152,10 +3183,10 @@
       "permalink": "https://www.instagram.com/reel/Df372k_Sx01/",
       "posted": "2026-11-18T07:13:35+0000",
       "thumb": "thumbs/18416785858092480.jpg",
-      "video": "https://scontent-sjc6-1.cdninstagram.com/o1/v/t16/f2/m84/AQOPOyRdS8qgNUSj_TQcQYAvjdo86r1l5JcdBanqCMgwBnnluHi-TA9Mds3ZcsntufXzic2cu04w3825YsHD_zq6uKDLQP8RV5wjJM0.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ohc=7OGDArwKj1UQ7kNvwGK6Hkd&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQ0ODYzNDk5MDE4OTQwNywiYXNzZXRfYWdlX2RheXMiOjM1LCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6MjAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=cd99d9164c34094a&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9CRjYxQTQ2OTQwQzc0MjE0OUY0NDAwMDgwQ0ZGMUM1NF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzIxQ0RFQ0JCQjE5MDQ1MEFCOTBEOTU1Njc5MTM2MjJDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa-7f7f0-GSBRUCKAJDMywXQDTEGJN0vGoYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=6R2J0uhv8G4qWBkXkUlejQ&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=UwfqRqnGg0-lIrNksgmRd-CrEW3YSqpBODhNw8H96J8CQQ9MpBO5EWE_n7W_k38qLyfK1OHdME0AvKAJDydNHjyk4wmgurknpcc8mK5xldS5c9XfbsUg2_8G9GdjqUJJOYmZ&oh=00_AQVJlljgS0uH1ysWinHR3bJA8vUJhMm6Y--wGVL-NeJ-kQ&oe=6B2DF49E",
+      "video": "https://scontent-sjc6-1.cdninstagram.com/o1/v/t16/f2/m84/AQOPOyRdS8qgNUSj_TQcQYAvjdo86r1l5JcdBanqCMgwBnnluHi-TA9Mds3ZcsntufXzic2cu04w3825YsHD_zq6uKDLQP8RV5wjJM0.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ohc=7OGDArwKj1UQ7kNvwGafwAu&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQ0ODYzNDk5MDE4OTQwNywiYXNzZXRfYWdlX2RheXMiOjM2LCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6MjAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=cd99d9164c34094a&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9CRjYxQTQ2OTQwQzc0MjE0OUY0NDAwMDgwQ0ZGMUM1NF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzIxQ0RFQ0JCQjE5MDQ1MEFCOTBEOTU1Njc5MTM2MjJDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa-7f7f0-GSBRUCKAJDMywXQDTEGJN0vGoYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=U0kgblOC4I9L_91uOjSrTA&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U7RduHrviNcyqRBVMZjeFjY9aWKeFRCDgi53Pb-BJ00CgluaqZ2LSkH4cAmkZQXzf4Wxy0gWRHLUINT-aqjFVkv0wasPHmp02VVHjq574BDoRVsrMWw9cJP0oh3FR6yVhEwI&oh=00_AQXvoM8FVoEt4Djgy9ZwqCiAv5wkuhRjr9YekhNv0eq1lA&oe=6B2F461E",
       "refreshed": true,
       "on_profile": true,
-      "_turl": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/912919206_18641584132017055_3873788599491114967_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=68T4IqHXi5QQ7kNvwFFDopF&_nc_oc=Adr6SU_roe29lvqsfmzVJCY1JbxXTJGnJgW0W17AOWrsOtustW0JmeHPy6wyNobX2S4&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=6R2J0uhv8G4qWBkXkUlejQ&_nc_tpa=Q5bMBQJNv4tl5EFzRozie_R779NdfH_CKPiDzJsvu4mn43040KF7H117-FMJvZPoPq6WYC8YPq7WCC50gg&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQWcvhgJcKY8gPYBkaA2SUnbVFrLoZOXVJ4DKjXIgrDLlw&oe=6B31DC76",
+      "_turl": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/912919206_18641584132017055_3873788599491114967_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=HRX0teaIFxcQ7kNvwE_7LoM&_nc_oc=AdqabKtYd0kYYQwxpV7_Yjvyz9cJyou5gwBWctnO_HErmnUCdXsM0ekU2YRV8GOmxT4&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=U0kgblOC4I9L_91uOjSrTA&_nc_tpa=Q5bMBQLC8puJjDUQQW2ieak2kqyCwPL-nhtMcSU5DJhBBRC_tO3ptUI1i6AVKdtdwlMXw4IPBip1Qhvi3w&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQU4CK3eX-LTK2cFAp3-g2d63l72RvX3t1OH1RZngfjGzw&oe=6B332DF6",
       "shortcode": "Df372k_Sx01",
       "shared_to_feed": true,
       "likes": 35,
@@ -3167,7 +3198,7 @@
       "shares": 1,
       "interactions": 54,
       "avg_watch_s": 5.5,
-      "total_watch_min": 97.8,
+      "total_watch_min": 97.9,
       "api": {
         "likes": 35,
         "views": 1479,
@@ -3186,7 +3217,7 @@
       "video": null,
       "refreshed": true,
       "on_profile": true,
-      "_turl": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/921799583_18643052872017055_6312398967461849168_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=fSTik8hxY-0Q7kNvwGw6WIs&_nc_oc=Adq59bM6A11iQa_GUgLGNZGp8EXUcRbhQfyOFDXD8rgOmoLTm5vDk7TtiRvuHoZbxag&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=6R2J0uhv8G4qWBkXkUlejQ&_nc_tpa=Q5bMBQLy5dqQOMgmSs2mQCZ3UtSpT3iIYQuR6ZDsGjudRKPqsp2XHQ1-YTqxEOB5YCBYXWslYgcdrzNuow&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQWsfN9uYc1Ccm2Gdn_ciuVGQr1qlPEYYP3nSLz9LPuYYg&oe=6B31E246",
+      "_turl": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/921799583_18643052872017055_6312398967461849168_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=fSTik8hxY-0Q7kNvwHBqwxk&_nc_oc=AdpV7mjT7oSgdoU3eYgP0RN9dCJEgLCCHxeO4sIxMdhQIjuQF05CU6pw4QpHMc-0fZU&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=U0kgblOC4I9L_91uOjSrTA&_nc_tpa=Q5bMBQIjouMThrlK0j565Uy0iqGx9DwYfm5iuo9m7mPL7bSgIyVecGtv6pycsaho3ni_U76u87yjIQHWag&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQX_jx5WlTLmaogZ85f2VA7LPnMZlt7lLbCXkAfM9cMghg&oe=6B3333C6",
       "shortcode": "Df3UWoiNz80",
       "shared_to_feed": true,
       "likes": 33,
@@ -3217,7 +3248,7 @@
       "video": null,
       "refreshed": true,
       "on_profile": true,
-      "_turl": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/910601815_18641540356017055_655711935345941374_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=-Q4iUfdVPv8Q7kNvwGtks6T&_nc_oc=AdofrBXmUv7llZbrAC8Ix6SD6wyXG_SP0Tmyn1A_JzraTECR0XfDIP8fUQMPH6xoJZE&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=6R2J0uhv8G4qWBkXkUlejQ&_nc_tpa=Q5bMBQJ81bjZ4Y2kyiFAbjD3W80Dd_qw-PMqjTqALA0RydCF7mpg-11PoG01mctL-3HEGW-F2HMI-kMfbg&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQWx-tiFG0Wcc91ogmtWLVKYml1FttdQG-HaeT-NN6OKEQ&oe=6B31D1E4",
+      "_turl": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/910601815_18641540356017055_655711935345941374_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=TMX7nYyyJDcQ7kNvwHjgcFJ&_nc_oc=AdqjI22oQlbkUkC4xq373NqSJ1NcjnnNPCGA4OAYjYfRvpcx5VBw2i2uIm09_KFtbhg&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=U0kgblOC4I9L_91uOjSrTA&_nc_tpa=Q5bMBQIHaupnnTUpvODeEMPY-IZv4JaRmKe79lPpSmO3ZgyTiV0hhu7JrXPg9LQ5TtHuGMKdl0Go8GeXCA&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQXSJ6HMJheYbZhNUqqNWj17dALpUuK3Wp6LzJC7xOxa8w&oe=6B332364",
       "shortcode": "Df265Zgyv2d",
       "shared_to_feed": true,
       "likes": 28,
@@ -3248,14 +3279,14 @@
       "video": null,
       "refreshed": true,
       "on_profile": true,
-      "_turl": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/907302310_18639694090017055_4184327883394198988_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=0jNh76qJp2EQ7kNvwG0Vv8p&_nc_oc=AdrKvKEacx0i-Fdrj78dPbT977F8BmREYiGRP3r61RH2I4fGkkMc_7rhFGvznV6z5z4&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=6R2J0uhv8G4qWBkXkUlejQ&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQVSylvnch8fZQl_OtNVxNhSgUrwLI29g5TcgqyMceJHxQ&oe=6B31E57B",
+      "_turl": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/907302310_18639694090017055_4184327883394198988_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=hkPrHKUO7dMQ7kNvwG6HrrZ&_nc_oc=AdrRBCkB3pl9jjyuPoUodYOwuqHL5MhJwY5W9ucjaGNcQYTVWmbQbSImLKoSZcRc-4A&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=U0kgblOC4I9L_91uOjSrTA&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQWqtHfgfXDdXGSabZI24jqYkNpdFkkkRPaVF0vrPdrFVw&oe=6B3336FB",
       "shortcode": "DfqmEcnDRZ-",
       "shared_to_feed": null,
       "likes": 97,
       "likes_organic": 97,
       "comments": 18,
-      "views": 5016,
-      "reach": 2796,
+      "views": 5017,
+      "reach": 2800,
       "saves": 1,
       "shares": 7,
       "interactions": 125,
@@ -3263,7 +3294,7 @@
       "total_watch_min": 0.0,
       "api": {
         "likes": 97,
-        "views": 5016,
+        "views": 5017,
         "comments": 18
       }
     },
@@ -3276,10 +3307,10 @@
       "permalink": "https://www.instagram.com/reel/Dfly5X2ypHC/",
       "posted": "2026-11-11T06:05:27+0000",
       "thumb": "thumbs/18104935955035657.jpg",
-      "video": "https://scontent-sjc3-1.cdninstagram.com/o1/v/t2/f2/m86/AQNO1aIy9-hYd2bXYQRD2M95bBduGWZ_azyvT50j9Vh0T3YUz72Lo36vPh0yvQnCeAckIHGs83qeeskKA1dR0XBfS4KReFj9BBkXQw8.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_ohc=1XBjUeVImZYQ7kNvwHeX-RK&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjE4Mzg3MDAzMjUyNDkxMywiYXNzZXRfYWdlX2RheXMiOjQyLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MjUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=a5e44438e50b765d&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC85MTVBNDlBOTNFNTQ0QzU5ODQwNzJCMDgxMEIyQ0YzMl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzA0N0E2NkVCQjFCNjRDQTdCMEQ4NzhERUNFNjAyODA3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbi2bHY-43hBxUCKAJDMywXQDlu2RaHKwIYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=6R2J0uhv8G4qWBkXkUlejQ&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U0QWJnM9qCQn__sRjaRLWl0Ny2YFpDI1MWeq4xGMSdzBi9bgb-Z6pYB23JPZ4HzOotLPmLzP6lP03TZEZYORqwCi8sUfgGtOQvxjm8-yF74sSddY_A7ZUamDmHKyvNvpnm4T&oh=00_AQUHO-Cpmt3sgI3iDJc8QAPdEh9N3xk3HJwGKFaH9HMwDQ&oe=6B2DD38A",
+      "video": "https://scontent-sjc3-1.cdninstagram.com/o1/v/t2/f2/m86/AQNO1aIy9-hYd2bXYQRD2M95bBduGWZ_azyvT50j9Vh0T3YUz72Lo36vPh0yvQnCeAckIHGs83qeeskKA1dR0XBfS4KReFj9BBkXQw8.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_ohc=v6NC6jLbIFMQ7kNvwF-7YSu&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjE4Mzg3MDAzMjUyNDkxMywiYXNzZXRfYWdlX2RheXMiOjQzLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MjUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=a5e44438e50b765d&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC85MTVBNDlBOTNFNTQ0QzU5ODQwNzJCMDgxMEIyQ0YzMl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzA0N0E2NkVCQjFCNjRDQTdCMEQ4NzhERUNFNjAyODA3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbi2bHY-43hBxUCKAJDMywXQDlu2RaHKwIYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=U0kgblOC4I9L_91uOjSrTA&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=UyGRx5EZf5tBi9j9Bnca3fO282wsYtDyuYJHTPCMaCquMva6ka8moWhaBQJNd47Y-aeaGjM-T7sKmHCYGb6EZu2TlJ1JXraKmuMttXSnj47uvz99qtpeJMn7a8GOkON2yWgb&oh=00_AQUHgOKKQkJjwMok2JYdsaIh4hpHOdY-53W-eryBXfQKJA&oe=6B2F250A",
       "refreshed": true,
       "on_profile": true,
-      "_turl": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/902370864_18639719218017055_5465949051407428090_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=GrP7MX2quEwQ7kNvwEU8NUF&_nc_oc=AdooVQJyeNEKAT8hxjLFQbPXdabgKociCIwE-vYu0I4hTjAC_rM-vtqKk0jpnmOM5TA&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=6R2J0uhv8G4qWBkXkUlejQ&_nc_tpa=Q5bMBQJJ8ok6nPG2Hp8IDeyom8cYb8O4_mV7iUkR69jm1Dz99XYh0bk1om0wQglW_6o-8Q4X26s6mEBZbw&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQX28Qc2OtkrGij6zxONDf5dFvgrsJWmxiOY8gdQBczAqg&oe=6B31E01F",
+      "_turl": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/902370864_18639719218017055_5465949051407428090_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=GrP7MX2quEwQ7kNvwFzCtpt&_nc_oc=AdrJVs6wn8GW6bBQ3s8F2vmX3uMV9cgFt2jj-BIo3EwGse2W6Y19Qrohzn366uMCwSo&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=U0kgblOC4I9L_91uOjSrTA&_nc_tpa=Q5bMBQIrtJn-pJTC5jNhn5brrKf0F1RZ-B1drvCrbMo6tb6vV7O-0WpCSqSASEVCICsiJRwJKXI4bAB8VA&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQVhnWnB2IH0w_hd4eZQ48-zMVGh1yzRSksm0tCksZ8L2Q&oe=6B33319F",
       "shortcode": "Dfly5X2ypHC",
       "shared_to_feed": true,
       "likes": 46,
@@ -3296,37 +3327,6 @@
         "likes": 46,
         "views": 1864,
         "comments": 9
-      }
-    },
-    {
-      "id": "18171782536474588",
-      "type": "REELS",
-      "media_type": "VIDEO",
-      "title": "Keep Batiste_US on hand for quick refreshes between all the holiday plans🩵❤️",
-      "caption": "Keep Batiste_US on hand for quick refreshes between all the holiday plans🩵❤️\nShop your favorites at UltaBeauty! #batistepartner",
-      "permalink": "https://www.instagram.com/reel/DfifN12tptB/",
-      "posted": "2026-11-09T23:15:15+0000",
-      "thumb": "thumbs/18171782536474588.jpg",
-      "video": "https://scontent-sjc3-1.cdninstagram.com/o1/v/t2/f2/m86/AQP-l1-f9hqQVgIeDOASG827xPIEeUsHJd6JL1SNx5sEsRd7rViJYmagc3HXWhdC1ZuYttV1mKoctVJTUnXVne7MxR_kZcZAVoGJQto.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_ohc=snu56GTfFWcQ7kNvwFnLwED&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6OTgzMTk5Njc4MTk3ODYwLCJhc3NldF9hZ2VfZGF5cyI6NDMsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoyNiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=5ec9ba4a7064eda7&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8yMTY4RDc3MzZFRjg0MDM2OUFCMTg2NENFNzFBNzk1RF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzM4RjM5MUI2MjA1RTRGNkZCMUU2MTFCMTdFNUZGRjA3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbIwf-44I2_AxUCKAJDMywXQDpEGJN0vGoYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=6R2J0uhv8G4qWBkXkUlejQ&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U090gt3VBU17GsG5lEYemkdjc6DZXOktpGAneEqMFviwTwCH9iy7WreY8465IbbGm4k8u2pdQJy7kyRnXaYntH4u_St80H2C17tLGJAnElvsIxoPyBWZDde4fhPX6aYwvRtr&oh=00_AQWXm0WzlfX-h7ljEqUf3j1I2kWBouZy4Qv5zUuaP1-ipQ&oe=6B2DD6D5",
-      "refreshed": true,
-      "on_profile": true,
-      "_turl": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/906490033_18639719047017055_3211855819010615126_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=_hdfX392MKoQ7kNvwG6eRDc&_nc_oc=AdoH97Sp52FHXj-E1jShhVA8ePN4t2jl8Go3q-d-xX3KithRloStIfo2sxPQy7tXl34&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=6R2J0uhv8G4qWBkXkUlejQ&_nc_tpa=Q5bMBQLwohYxVCJ0ozczPCal7cJEVIGwzjnMTF8wRnEwINnYry-kLZT6nZmFWgs-QcZqeazaoCTvz6kAyw&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQV5LxKKztravS7Dpv_14q2nTtfY9DXEV6DBg2lU4uyW8A&oe=6B31E67A",
-      "shortcode": "DfifN12tptB",
-      "shared_to_feed": true,
-      "likes": 67,
-      "likes_organic": 67,
-      "comments": 21,
-      "views": 2140,
-      "reach": 1223,
-      "saves": 1,
-      "shares": 10,
-      "interactions": 102,
-      "avg_watch_s": 6.8,
-      "total_watch_min": 169.5,
-      "api": {
-        "likes": 67,
-        "views": 2140,
-        "comments": 21
       }
     }
   ]
